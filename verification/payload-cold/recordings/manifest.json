@@ -1,0 +1,188 @@
+{
+  "study": "Public 100 g point-payload cold acquisition to the known feasible stationary posture at node 73",
+  "platforms": {
+    "source_pair": "CPython on Ubuntu 24.04 with ROS 2 Jazzy in WSL1, on the Windows lab PC",
+    "windows_live": "Compiled Windows controller with a causal WSL1 Linux Pinocchio plant",
+    "qnx_ssh_interrupted": "Compiled QNX 8.0 controller with a causal WSL1 Linux Pinocchio plant",
+    "qnx_live": "Compiled QNX controller with a causal WSL1 Linux Pinocchio plant"
+  },
+  "pinned_source_urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+  "prior_stationary_certificate_sha256": "d3f81f064085c7716a94d3ff6cc75b47ef62df0df99e549ad3754c2862f9a4d0",
+  "original_qnx_image_sha256": "a35a323d64341eb643f3fd5f7a8467f57eab20bc868d99fd1dd240fcda04d716",
+  "original_windows_image_sha256": "d34d9ee3167fae7eb677e0980d24b058a2155247870da6ef087c355855dafbbb",
+  "qnx_tcp_stdio_transport_sha256": "809d56cf6abcf8fa1bcf469508e2ad622cccfd09df49501a9b40b926ee37eb32",
+  "files": {
+    "audit.py": {
+      "bytes": 9416,
+      "sha256": "c62eac8edd99b69c6f95bcf8ed1ac68fd4eba72bd52bbb48f2299b3b6a365703"
+    },
+    "audit_live.py": {
+      "bytes": 6883,
+      "sha256": "af137a353907f8e5c2d9e6d723a9cae8a11dc3d8cb3bf8834bb5fcc8c69ecc9c"
+    },
+    "live_plant.py": {
+      "bytes": 5643,
+      "sha256": "e33826ea8a768c417698d2d6c9f5944c58d082c4abd79f3b35120443061c7e6e"
+    },
+    "native/build-native.cmd": {
+      "bytes": 840,
+      "sha256": "9144e4dd91f5401ce1ff766d0884bc43005f62c96eb76850d83f875e39f0759e"
+    },
+    "native/build-transport.cmd": {
+      "bytes": 315,
+      "sha256": "8baa7c4d758bc8dc5cafa24cc5554aab8820eb5aef27ff0bdb7355a1cd01575d"
+    },
+    "native/native-fixture-60s.tar.gz": {
+      "bytes": 566493,
+      "sha256": "3676c07528e05cc62c88219091d4458776873b3e384a441159ca84cf4b17ca7d",
+      "verification_run": "outage-arm-referee/20261129T025403Z-42c1bc241c"
+    },
+    "native/native_parameters.hpp": {
+      "bytes": 462,
+      "sha256": "eaab4613146f4b34f23838b6ecfb73be82366ff739da721a8f5dcdf49b5e4858"
+    },
+    "native/native_park.cpp": {
+      "bytes": 2452,
+      "sha256": "2805c86b0f63f7aaac6e90b3cd6b4a29267c6f27583e2fbea3e7d9e9e01aadaf"
+    },
+    "native/README.md": {
+      "bytes": 2434,
+      "sha256": "773d23f896518c510f9e02c7dede8c483ff2071aa7bd2cd90cb5056c84ddda05"
+    },
+    "native/tcp_stdio_bridge.c": {
+      "bytes": 1299,
+      "sha256": "6a371b5c3bf31d84abe301c5c5bae83bd396f5904f31ebe785efff6bb6db9307"
+    },
+    "native/verify_native_fixture.py": {
+      "bytes": 2671,
+      "sha256": "4c1b68187999d402fb6aeb87b5d86fe60fd42f958057df15d4be36cbce4b129e"
+    },
+    "native/windows-bulk.json": {
+      "bytes": 859,
+      "sha256": "aaf48305e89be6797031b6617e647a9dcbf0d36c598d573cc9236c5d20c2883d",
+      "archive_run": "outage-payload-entry/20261129T024342Z-eb40abe279"
+    },
+    "protocol.json": {
+      "bytes": 1750,
+      "sha256": "8966fdf1bdf7694496e789950c49e80235cc9d689c10a0d30ef8097b02847f42"
+    },
+    "README.md": {
+      "bytes": 8965,
+      "sha256": "213d2852708722c7d371cc5509956201b3f92f14264d9f0fdab8e60f567de96c"
+    },
+    "recordings/independent-qnx-live-60s.json": {
+      "bytes": 2477,
+      "sha256": "fb9ec671584e06dd80b8ff5a44bf4aa155f59fe616f0c3c9859c597d9f56ffa8",
+      "archive_run": "outage-payload-entry/20261129T031417Z-8caba2a576"
+    },
+    "recordings/independent-qnx-ssh-15s.json": {
+      "bytes": 2476,
+      "sha256": "c96ddf6bcbdc2ab51c72477d42ede00440dff140661a3bc08a76f4c62a5123e8",
+      "archive_run": "outage-payload-entry/20261129T031133Z-7ce1286963"
+    },
+    "recordings/independent-qnx-ssh-longest.json": {
+      "bytes": 2479,
+      "sha256": "8a3a5cfcecdf0fdc78de65b97a6ba1a6633bdc010317d78bf9939ae4744a3849",
+      "archive_run": "outage-payload-entry/20261129T031234Z-1b9fb5a0fe"
+    },
+    "recordings/independent-qnx-teardown.json": {
+      "bytes": 1227,
+      "sha256": "983b60d03e4977dadfc81b5d9695424a1b5382109b541de1c532138e14ee2b3e"
+    },
+    "recordings/independent-source-300s.json": {
+      "bytes": 2622,
+      "sha256": "df3fd859cc065a928dc97575e37cfa8a384bc07a359d9e2df9c9a8987448bf51",
+      "archive_run": "outage-payload-entry/20261129T025355Z-ef6a0fd96d"
+    },
+    "recordings/independent-source-60s.json": {
+      "bytes": 2614,
+      "sha256": "69bf222809a6a03a824708900e575eed965e19d6bde21e09ffe3f0f5d5a86923",
+      "archive_run": "outage-payload-entry/20261129T023559Z-2b41bc07e8"
+    },
+    "recordings/independent-windows-live-60s.json": {
+      "bytes": 2026,
+      "sha256": "f19640c0906b2799c7716b13d4c3af4926dfd081bfbae4c403d01f644a0bc71d",
+      "archive_run": "outage-payload-entry/20261129T024853Z-cd7aa21b0a"
+    },
+    "recordings/portable-linux-qa.json": {
+      "bytes": 3317,
+      "sha256": "89e226ca30026ca9a77a223394afdb2f483450160c3ee7882453acc4eac13035"
+    },
+    "recordings/portable-offline-qa.json": {
+      "bytes": 489,
+      "sha256": "0d6a9f46d3037e1113b0ae5270ff8ffd9f3cae8faebdf3ad17e5c475b76a4e1e"
+    },
+    "recordings/qnx-live-60s-attempt.json": {
+      "bytes": 368,
+      "sha256": "6eff8d32298f40fd56452e9870b54525e5183ee7b9555d03a4537ce0660c238d",
+      "archive_run": "outage-payload-entry/20261129T031118Z-5e39f6c272"
+    },
+    "recordings/qnx-live-60s-system.txt": {
+      "bytes": 16,
+      "sha256": "943e51f9e69610216f67d998a023e6169d9d8f4305f5ee8767c3eea5c97ef012",
+      "archive_run": "outage-payload-entry/20261129T031118Z-5e39f6c272"
+    },
+    "recordings/qnx-live-60s-transport.json": {
+      "bytes": 220,
+      "sha256": "3d2dd941675f70a37bbfc9e0bbf99ef30c37372f6b154aff5141c9221de6ad21",
+      "archive_run": "outage-payload-entry/20261129T031118Z-5e39f6c272"
+    },
+    "recordings/qnx-live-60s.tar.gz": {
+      "bytes": 2433626,
+      "sha256": "4204dbfddf2343bea92de5e80575cfadf4c2a50fa7ca5a65e2b4242657702506",
+      "archive_run": "outage-payload-entry/20261129T031118Z-5e39f6c272"
+    },
+    "recordings/qnx-ssh-interrupted-attempt.json": {
+      "bytes": 229,
+      "sha256": "375d082cddecc410308d0795a1587d7563165ff3edbcdee0758d024f760ee149"
+    },
+    "recordings/qnx-ssh-interrupted-transport.json": {
+      "bytes": 269,
+      "sha256": "c5eafc928e5234c307485ba61ff5de1877504ecd04b2956c9bb79fb04ba9e0cc",
+      "archive_run": "outage-payload-entry/20261129T030832Z-9139b42dda"
+    },
+    "recordings/qnx-ssh-interrupted.tar.gz": {
+      "bytes": 1397325,
+      "sha256": "186429ca4dae1ca9fed77c682a074a43a2a061ab44ec4048978f45c5764a9fe7",
+      "archive_run": "outage-payload-entry/20261129T030832Z-9139b42dda"
+    },
+    "recordings/referee-source-300s.json": {
+      "bytes": 3086,
+      "sha256": "fdbf15086cf159b98f5eaaf1b1745780805f019e428295ee1086a24bb519cd9a",
+      "archive_run": "outage-arm-referee/20261129T025420Z-a739290dc9"
+    },
+    "recordings/referee-windows-live-60s.json": {
+      "bytes": 1794,
+      "sha256": "5456e9d216aa6a2f13d5a75b9abebbaabf6fa6c158b86440610ad7c57ac2e44e",
+      "archive_run": "outage-arm-referee/20261129T025218Z-d95c0873e3"
+    },
+    "recordings/referee-windows-origins.json": {
+      "bytes": 1818,
+      "sha256": "765f7869269f8c47551e6648ec3e2f5e322f076dbbf4e69c69a18467523efec9",
+      "archive_run": "outage-arm-referee/20261129T025403Z-42c1bc241c"
+    },
+    "recordings/source-paired-300s.tar.gz": {
+      "bytes": 36970466,
+      "sha256": "2b81a875a28ac1c545274c78c36f394c91a26d23772e24046d586c4807068081",
+      "archive_run": "outage-payload-entry/20261129T022805Z-0d5c17c12e"
+    },
+    "recordings/windows-live-60s-transport.json": {
+      "bytes": 218,
+      "sha256": "725356a36d1d05ff279e66ff9efcade7f4fbfa8328e8556ae008091ff915399a",
+      "archive_run": "outage-payload-entry/20261129T024712Z-fb6f2839ab"
+    },
+    "recordings/windows-live-60s.tar.gz": {
+      "bytes": 2422315,
+      "sha256": "8d71d46fd42d5ea1c88fbdd5ff92794d25b3ec19dcd149b1cde1e35331debdd7",
+      "archive_run": "outage-payload-entry/20261129T024712Z-fb6f2839ab"
+    },
+    "stationary-certificate.json": {
+      "bytes": 11174,
+      "sha256": "d3f81f064085c7716a94d3ff6cc75b47ef62df0df99e549ad3754c2862f9a4d0"
+    },
+    "trial.py": {
+      "bytes": 14242,
+      "sha256": "e6bf779ac1fa807068fbe872e3fc1142d557d1d78b4ef2d0fd24b4e321e057c4"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "issued_utc": "2026-11-29T02:45:24.423003+00:00",
+  "artifact": "held-transfer-native-aggregate.json",
+  "artifact_sha256": "1faae747aef06281664a4014580f1450ae7cd12d79d13daa706dd8402b5b6301",
+  "case_manifest_sha256": "f07f18d632a79eb563104dd907136b786f1e5b2ef98f83981bb174ce02f501c1",
+  "grading_program_sha256": "1ac99da3af9eba1f0a3b906dfa55871a15af0d438c43f643504ccd979169dc57",
+  "assessment_sha256": "a51f35859c599aaf8b35606b9e7799446f79909e0aa23a10b458b2801c17af12",
+  "signer": "qnx-outage-arm-referee",
+  "namespace": "qnx-hold-position-receipt",
+  "public_key_fingerprint": "SHA256:sKJgMkYw1Os3q/JFx2qQfDqgpurM/P8el4ukJ90UQ0Q",
+  "signature_format": "OpenSSH SSHSIG using Ed25519",
+  "key_scope": "Locally generated referee signing key for this study."
+}

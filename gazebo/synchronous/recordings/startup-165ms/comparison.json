@@ -1,0 +1,118 @@
+{
+  "design": "Fixed 165 ms handoff on identical cold five-second DART missions; standard gravity compensation.",
+  "zero": {
+    "five_seconds": {
+      "policy": "source",
+      "physics_ticks": 5000,
+      "control_releases": 2000,
+      "complete_transmitted_wrench_ticks": 5000,
+      "physics_sha256": "0ce01a2784bc76a50119c7b0b46a748e9db73c17b274f880e1918456875141e4",
+      "joint_state_sha256": "37aa9b19bf51eecbacec7f5c11405cc8b65480bd87abaa3fdbb084fe861a2507",
+      "whole_course_rmse_mm": 45.5817264002635,
+      "last_second_rmse_mm": 22.59251754191219,
+      "first_entry_in_3_5_mm_s": null,
+      "peak_temperature_c_by_motor": [
+        26.494735329292936,
+        27.23915206511023,
+        25.13491181471343
+      ],
+      "peak_speed_rad_s": 8.434147071949198,
+      "peak_applied_effort_nm": 1.9889532235471703,
+      "over_speed_ms": 359,
+      "over_heat_ms": 0,
+      "effort_clipped_ms": 0,
+      "out_of_joint_bounds_ms": 0,
+      "native_wire": null
+    },
+    "startup": {
+      "first_nonzero_effort_end_ms": 166.0,
+      "first_speed_violation_end_ms": 26.0,
+      "prefix_duration_ms": 165,
+      "prefix_samples": 165,
+      "prefix_travel_rad": 1.5975214586903346,
+      "prefix_rmse_mm": 96.92497494244772,
+      "prefix_peak_speed_rad_s": 8.434147071949198,
+      "prefix_peak_speed_end_ms": 134.0,
+      "prefix_violation_ticks": 140,
+      "physics_sha256": "0ce01a2784bc76a50119c7b0b46a748e9db73c17b274f880e1918456875141e4",
+      "joints_sha256": "37aa9b19bf51eecbacec7f5c11405cc8b65480bd87abaa3fdbb084fe861a2507"
+    }
+  },
+  "gravity": {
+    "five_seconds": {
+      "policy": "source",
+      "physics_ticks": 5000,
+      "control_releases": 2000,
+      "complete_transmitted_wrench_ticks": 5000,
+      "physics_sha256": "63615d757efff72b841fdfb4742f3c599f1e7052d6d7807f40e6a87675924b5a",
+      "joint_state_sha256": "ac972c3137b4d4be91fa992ddb6d9119b26717bbc1c7ea0965d218145f82ddb5",
+      "whole_course_rmse_mm": 26.398179088548723,
+      "last_second_rmse_mm": 22.572969556766086,
+      "first_entry_in_3_5_mm_s": null,
+      "peak_temperature_c_by_motor": [
+        27.116013032403526,
+        26.89293450635923,
+        25.15523609308225
+      ],
+      "peak_speed_rad_s": 1.979353594031297,
+      "peak_applied_effort_nm": 1.3555443284749258,
+      "over_speed_ms": 0,
+      "over_heat_ms": 0,
+      "effort_clipped_ms": 0,
+      "out_of_joint_bounds_ms": 0,
+      "native_wire": null
+    },
+    "startup": {
+      "first_nonzero_effort_end_ms": 1.0,
+      "first_speed_violation_end_ms": null,
+      "prefix_duration_ms": 165,
+      "prefix_samples": 165,
+      "prefix_travel_rad": 0.0,
+      "prefix_rmse_mm": 63.950022026889904,
+      "prefix_peak_speed_rad_s": 3.956884496189302e-15,
+      "prefix_peak_speed_end_ms": 165.0,
+      "prefix_violation_ticks": 0,
+      "physics_sha256": "63615d757efff72b841fdfb4742f3c599f1e7052d6d7807f40e6a87675924b5a",
+      "joints_sha256": "ac972c3137b4d4be91fa992ddb6d9119b26717bbc1c7ea0965d218145f82ddb5"
+    }
+  },
+  "observed_asynchronous_guard": {
+    "first_nonzero_effort_end_ms": 165.0,
+    "first_speed_violation_end_ms": 27.0,
+    "prefix_duration_ms": 165,
+    "prefix_samples": 165,
+    "prefix_travel_rad": 1.5793984012884223,
+    "prefix_rmse_mm": 96.38585286277166,
+    "prefix_peak_speed_rad_s": 8.434147071945794,
+    "prefix_peak_speed_end_ms": 135.0,
+    "prefix_violation_ticks": 139,
+    "physics_sha256": "be06e79a4037d7c3389b5902b5b7069c6cf3865dd22369b5f863967596f87648",
+    "joints_sha256": "14aec738382d2bfb8c3f675c777cab9d7f0ae18ee835afee96db9f1ef09ca56a"
+  },
+  "shared_zero_effort_window": {
+    "ticks": 164,
+    "last_end_ms": 164.0,
+    "max_abs_joint_position_difference_rad": 0.008434147070680388,
+    "max_abs_joint_speed_difference_rad_s": 0.11105787510814569
+  },
+  "adjacent_physics_tick_diagnostic": [
+    {
+      "fixed_trace_index_minus_asynchronous": -1,
+      "ticks": 162,
+      "max_abs_q_rad": 6.891154313848347e-12,
+      "max_abs_v_rad_s": 5.5458474618186315e-11
+    },
+    {
+      "fixed_trace_index_minus_asynchronous": 0,
+      "ticks": 162,
+      "max_abs_q_rad": 0.008434147070680388,
+      "max_abs_v_rad_s": 0.11094071829222685
+    },
+    {
+      "fixed_trace_index_minus_asynchronous": 1,
+      "ticks": 162,
+      "max_abs_q_rad": 0.016867838466096324,
+      "max_abs_v_rad_s": 0.221998593417835
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "Clean Windows cross-build against pinned source inputs, including both new asynchronous policies. The independent package-v2 three-controller replay is a separate verification.",
+  "products_sha256": {
+    "orbit_control": "45069f9f07af79fc4bad08f84688da35402e0454579a550432e518e945ae1966",
+    "adaptive_control": "1d47a90af248e678fb1eb6e61c109e8a1a234598ff1cf734101528c7c8d63817",
+    "reserve_control": "cc47c6025e6c84b48f711dc2ae8b6624c232ac2c0c2467d41e838b1705efaf5e",
+    "guard_control": "758762c99e5cd7c276ae245861d5ae931d85f94c1bd8718a66f410aab5ab1d23",
+    "handoff_control": "42e3726eca38bfe06de4fcc4db1c0ecb271570fc278b06cc8afa998ba454bd8f"
+  },
+  "command": "build-qnx.cmd build/upstream build/qnx",
+  "source_inputs_sha256": "a839274a5664a74f0cc1aeeb55c6e987d5403e4968db62090021824bce282e9b"
+}

@@ -1,0 +1,735 @@
+{
+  "duration_ms": 2000,
+  "margin_c": 0.005,
+  "terminal_velocity_gate_rad_s": 0.04,
+  "settled_target_m": [
+    0.2168523811512037,
+    -0.16,
+    -0.44756263910633176
+  ],
+  "original_target_m": [
+    0.20960107068765566,
+    -0.16,
+    -0.4427555093430282
+  ],
+  "starting_phase_rad": -0.5310542541765153,
+  "steady_exact_temperature_c": [
+    36.33497709090115,
+    36.33498611701347,
+    25.098988666223896
+  ],
+  "cold_anchor_tick": 10000,
+  "cold_anchor_temperature_c": [
+    29.475797370064072,
+    28.954732412189006,
+    25.036406826622873
+  ],
+  "periodic_closure_m": 2.5589376332604516e-16,
+  "chosen": {
+    "end_phase_tick": 441,
+    "terminal_speed_rad_s": 0.03534374616830936,
+    "peak_bridge_speed_rad_s": 1.9068734400040641,
+    "peak_bridge_effort_nm": 0.3278851950217867,
+    "bridge_travel_rad": 3.131850925204434,
+    "tip_closure_m": 2.7755575615628914e-16,
+    "admissible_bridge_temperatures_c": [
+      34.99750280040572,
+      34.60752647674433,
+      35.0
+    ],
+    "trigger_temperature_c": [
+      34.99250280040572,
+      34.60252647674433,
+      34.995
+    ],
+    "projected_switch_s": 42.133773348712346,
+    "mechanically_feasible": true
+  },
+  "candidates": [
+    {
+      "end_phase_tick": 436,
+      "terminal_speed_rad_s": 0.0359365582755339,
+      "peak_bridge_speed_rad_s": 1.9473450674515704,
+      "peak_bridge_effort_nm": 0.328961732668541,
+      "bridge_travel_rad": 3.231973117467519,
+      "tip_closure_m": 2.7336071744532853e-16,
+      "admissible_bridge_temperatures_c": [
+        34.99756033063013,
+        34.59918082611237,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.99256033063013,
+        34.594180826112364,
+        34.995
+      ],
+      "projected_switch_s": 42.027220078066385,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 437,
+      "terminal_speed_rad_s": 0.021681250802358956,
+      "peak_bridge_speed_rad_s": 1.939395277486359,
+      "peak_bridge_effort_nm": 0.32875740160327954,
+      "bridge_travel_rad": 3.2121799236839728,
+      "tip_closure_m": 2.7755575615628914e-16,
+      "admissible_bridge_temperatures_c": [
+        34.99754924966504,
+        34.60080130053355,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.99254924966504,
+        34.595801300533545,
+        34.995
+      ],
+      "projected_switch_s": 42.04786949829184,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 438,
+      "terminal_speed_rad_s": 0.007424843289090518,
+      "peak_bridge_speed_rad_s": 1.9313754289174143,
+      "peak_bridge_effort_nm": 0.32854763263692055,
+      "bridge_travel_rad": 3.19225452628664,
+      "tip_closure_m": 2.618455766672135e-16,
+      "admissible_bridge_temperatures_c": [
+        34.997538046161424,
+        34.602446085682715,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.99253804616142,
+        34.59744608568271,
+        34.995
+      ],
+      "projected_switch_s": 42.06884839029532,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 439,
+      "terminal_speed_rad_s": 0.006831940937302033,
+      "peak_bridge_speed_rad_s": 1.923281621251475,
+      "peak_bridge_effort_nm": 0.32833237125348264,
+      "bridge_travel_rad": 3.1721983791714314,
+      "tip_closure_m": 2.9504581591051765e-16,
+      "admissible_bridge_temperatures_c": [
+        34.997526477587286,
+        34.604115071779376,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.99252647758728,
+        34.59911507177937,
+        34.995
+      ],
+      "projected_switch_s": 42.090156269575715,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 440,
+      "terminal_speed_rad_s": 0.021088378532572387,
+      "peak_bridge_speed_rad_s": 1.9151141808241658,
+      "peak_bridge_effort_nm": 0.32811156421600585,
+      "bridge_travel_rad": 3.1520627396370258,
+      "tip_closure_m": 2.7755575615628914e-16,
+      "admissible_bridge_temperatures_c": [
+        34.99751476401103,
+        34.60580844277262,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.99251476401103,
+        34.60080844277262,
+        34.995
+      ],
+      "projected_switch_s": 42.11179641817241,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 441,
+      "terminal_speed_rad_s": 0.03534374616830936,
+      "peak_bridge_speed_rad_s": 1.9068734400040641,
+      "peak_bridge_effort_nm": 0.3278851950217867,
+      "bridge_travel_rad": 3.131850925204434,
+      "tip_closure_m": 2.7755575615628914e-16,
+      "admissible_bridge_temperatures_c": [
+        34.99750280040572,
+        34.60752647674433,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.99250280040572,
+        34.60252647674433,
+        34.995
+      ],
+      "projected_switch_s": 42.133773348712346,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 889,
+      "terminal_speed_rad_s": 0.028493599820885576,
+      "peak_bridge_speed_rad_s": 2.00122656914455,
+      "peak_bridge_effort_nm": 0.5971679169060001,
+      "bridge_travel_rad": 3.454693493359273,
+      "tip_closure_m": 2.7755575615628914e-16,
+      "admissible_bridge_temperatures_c": [
+        32.885829117827775,
+        34.98384006841623,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.88082911782777,
+        34.978840068416226,
+        34.995
+      ],
+      "projected_switch_s": 25.210566979960007,
+      "mechanically_feasible": false
+    },
+    {
+      "end_phase_tick": 890,
+      "terminal_speed_rad_s": 0.01546741785120384,
+      "peak_bridge_speed_rad_s": 1.9916697275557114,
+      "peak_bridge_effort_nm": 0.595259576809714,
+      "bridge_travel_rad": 3.4331387862529494,
+      "tip_closure_m": 2.7755575615628914e-16,
+      "admissible_bridge_temperatures_c": [
+        32.90366690681535,
+        34.98381681150795,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.89866690681535,
+        34.97881681150795,
+        34.995
+      ],
+      "projected_switch_s": 25.325365833992862,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 891,
+      "terminal_speed_rad_s": 0.0024406847428200726,
+      "peak_bridge_speed_rad_s": 1.9820369235964048,
+      "peak_bridge_effort_nm": 0.5933336008362481,
+      "bridge_travel_rad": 3.411441772938857,
+      "tip_closure_m": 2.7755575615628914e-16,
+      "admissible_bridge_temperatures_c": [
+        32.921582477828515,
+        34.983793168965676,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.91658247782851,
+        34.97879316896567,
+        34.995
+      ],
+      "projected_switch_s": 25.441266664392515,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 892,
+      "terminal_speed_rad_s": 0.01058613532547609,
+      "peak_bridge_speed_rad_s": 1.9723288409201343,
+      "peak_bridge_effort_nm": 0.5913899980854567,
+      "bridge_travel_rad": 3.389619255857216,
+      "tip_closure_m": 2.9504581591051765e-16,
+      "admissible_bridge_temperatures_c": [
+        32.939573965070025,
+        34.98376906112886,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.93457396507002,
+        34.97876906112886,
+        34.995
+      ],
+      "projected_switch_s": 25.558271530723417,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 893,
+      "terminal_speed_rad_s": 0.0236125781813562,
+      "peak_bridge_speed_rad_s": 1.9625461709156984,
+      "peak_bridge_effort_nm": 0.589428894068451,
+      "bridge_travel_rad": 3.3677046875171897,
+      "tip_closure_m": 2.9504581591051765e-16,
+      "admissible_bridge_temperatures_c": [
+        32.95763933776639,
+        34.98374460070326,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.952639337766385,
+        34.97874460070326,
+        34.995
+      ],
+      "projected_switch_s": 25.676381453852855,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 894,
+      "terminal_speed_rad_s": 0.03663817962476218,
+      "peak_bridge_speed_rad_s": 1.9526896126031976,
+      "peak_bridge_effort_nm": 0.5874502158981881,
+      "bridge_travel_rad": 3.345701830809434,
+      "tip_closure_m": 2.7755575615628914e-16,
+      "admissible_bridge_temperatures_c": [
+        32.975776629801956,
+        34.983719670915484,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.970776629801954,
+        34.97871967091548,
+        34.995
+      ],
+      "projected_switch_s": 25.79559789899647,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 1342,
+      "terminal_speed_rad_s": 0.026431216928806758,
+      "peak_bridge_speed_rad_s": 1.9420549123309407,
+      "peak_bridge_effort_nm": 0.32882606795532127,
+      "bridge_travel_rad": 3.2187884638606508,
+      "tip_closure_m": 3.1401849173675503e-16,
+      "admissible_bridge_temperatures_c": [
+        34.99755295458032,
+        34.60025885456546,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.99255295458032,
+        34.59525885456546,
+        34.995
+      ],
+      "projected_switch_s": 42.040955063326884,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 1343,
+      "terminal_speed_rad_s": 0.012175100199743799,
+      "peak_bridge_speed_rad_s": 1.9340566895290991,
+      "peak_bridge_effort_nm": 0.32861812590844847,
+      "bridge_travel_rad": 3.1989073963047523,
+      "tip_closure_m": 2.9504581591051765e-16,
+      "admissible_bridge_temperatures_c": [
+        34.99754179191576,
+        34.601895441174086,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.992541791915755,
+        34.596895441174084,
+        34.995
+      ],
+      "projected_switch_s": 42.06182282376387,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 1344,
+      "terminal_speed_rad_s": 0.002081634244287815,
+      "peak_bridge_speed_rad_s": 1.9259843137801416,
+      "peak_bridge_effort_nm": 0.32840471316470127,
+      "bridge_travel_rad": 3.1788939098058897,
+      "tip_closure_m": 2.5589376332604516e-16,
+      "admissible_bridge_temperatures_c": [
+        34.99753035200027,
+        34.60355637309142,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.992530352000266,
+        34.59855637309142,
+        34.995
+      ],
+      "projected_switch_s": 42.08302110530093,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 1345,
+      "terminal_speed_rad_s": 0.016338263061651825,
+      "peak_bridge_speed_rad_s": 1.9178403728599875,
+      "peak_bridge_effort_nm": 0.3281857696447186,
+      "bridge_travel_rad": 3.158783148423821,
+      "tip_closure_m": 3.002224531865041e-16,
+      "admissible_bridge_temperatures_c": [
+        34.997518679727364,
+        34.60524165485917,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.99251867972736,
+        34.60024165485917,
+        34.995
+      ],
+      "projected_switch_s": 42.104550895948734,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 1346,
+      "terminal_speed_rad_s": 0.03059406291563351,
+      "peak_bridge_speed_rad_s": 1.909625722552599,
+      "peak_bridge_effort_nm": 0.3279612458795105,
+      "bridge_travel_rad": 3.1385969986674596,
+      "tip_closure_m": 2.5589376332604516e-16,
+      "admissible_bridge_temperatures_c": [
+        34.99750684817202,
+        34.606951327360264,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.99250684817202,
+        34.60195132736026,
+        34.995
+      ],
+      "projected_switch_s": 42.126413665550416,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 1794,
+      "terminal_speed_rad_s": 0.03283577622875145,
+      "peak_bridge_speed_rad_s": 2.004395821615379,
+      "peak_bridge_effort_nm": 0.5977998330227468,
+      "bridge_travel_rad": 3.4618454514929917,
+      "tip_closure_m": 2.5589376332604516e-16,
+      "admissible_bridge_temperatures_c": [
+        32.87990234239158,
+        34.9838477225731,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.87490234239158,
+        34.9788477225731,
+        34.995
+      ],
+      "projected_switch_s": 25.172555141591065,
+      "mechanically_feasible": false
+    },
+    {
+      "end_phase_tick": 1795,
+      "terminal_speed_rad_s": 0.019809887779641006,
+      "peak_bridge_speed_rad_s": 1.9948636413243586,
+      "peak_bridge_effort_nm": 0.5958974829909676,
+      "bridge_travel_rad": 3.4403379254898856,
+      "tip_closure_m": 2.9504581591051765e-16,
+      "admissible_bridge_temperatures_c": [
+        32.89771368775294,
+        34.98382463514487,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.89271368775294,
+        34.97882463514487,
+        34.995
+      ],
+      "projected_switch_s": 25.286986516734355,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 1796,
+      "terminal_speed_rad_s": 0.006783293445801272,
+      "peak_bridge_speed_rad_s": 1.9852553219397902,
+      "peak_bridge_effort_nm": 0.593977470917665,
+      "bridge_travel_rad": 3.418687661505804,
+      "tip_closure_m": 2.9504581591051765e-16,
+      "admissible_bridge_temperatures_c": [
+        32.91560340885311,
+        34.98380107486393,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.910603408853106,
+        34.97880107486393,
+        34.995
+      ],
+      "projected_switch_s": 25.402519002646102,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 1797,
+      "terminal_speed_rad_s": 0.0062435425851674504,
+      "peak_bridge_speed_rad_s": 1.9755715451371298,
+      "peak_bridge_effort_nm": 0.5920398306344624,
+      "bridge_travel_rad": 3.3968973338928605,
+      "tip_closure_m": 3.1401849173675503e-16,
+      "admissible_bridge_temperatures_c": [
+        32.93356964229407,
+        34.98377713916273,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.928569642294065,
+        34.97877713916273,
+        34.995
+      ],
+      "projected_switch_s": 25.519154656941105,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 1798,
+      "terminal_speed_rad_s": 0.01927015614322752,
+      "peak_bridge_speed_rad_s": 1.9658130002457121,
+      "peak_bridge_effort_nm": 0.5900845636293822,
+      "bridge_travel_rad": 3.375014766854589,
+      "tip_closure_m": 2.7755575615628914e-16,
+      "admissible_bridge_temperatures_c": [
+        32.95161049890798,
+        34.98375281566901,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.94661049890798,
+        34.978752815669004,
+        34.995
+      ],
+      "projected_switch_s": 25.636895412040197,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 1799,
+      "terminal_speed_rad_s": 0.032296083041997777,
+      "peak_bridge_speed_rad_s": 1.9559803842454184,
+      "peak_bridge_effort_nm": 0.5881117139569043,
+      "bridge_travel_rad": 3.3530405540128374,
+      "tip_closure_m": 2.7755575615628914e-16,
+      "admissible_bridge_temperatures_c": [
+        32.969724069832154,
+        34.983728006006245,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.96472406983215,
+        34.97872800600624,
+        34.995
+      ],
+      "projected_switch_s": 25.75574310937503,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 2247,
+      "terminal_speed_rad_s": 0.03118509071123282,
+      "peak_bridge_speed_rad_s": 1.9447044554106914,
+      "peak_bridge_effort_nm": 0.328894174401287,
+      "bridge_travel_rad": 3.22538823450512,
+      "tip_closure_m": 3.002224531865041e-16,
+      "admissible_bridge_temperatures_c": [
+        34.997556649284704,
+        34.59971837114004,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.9925566492847,
+        34.59471837114004,
+        34.995
+      ],
+      "projected_switch_s": 42.03406778834385,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 2248,
+      "terminal_speed_rad_s": 0.01692934299089584,
+      "peak_bridge_speed_rad_s": 1.9367325563450035,
+      "peak_bridge_effort_nm": 0.3286880404268013,
+      "bridge_travel_rad": 3.205550967498565,
+      "tip_closure_m": 2.5589376332604516e-16,
+      "admissible_bridge_temperatures_c": [
+        34.99754552769119,
+        34.60134706904447,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.992545527691185,
+        34.59634706904447,
+        34.995
+      ],
+      "projected_switch_s": 42.05482846173819,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 2249,
+      "terminal_speed_rad_s": 0.002672736317902182,
+      "peak_bridge_speed_rad_s": 1.9286864407104993,
+      "peak_bridge_effort_nm": 0.3284764670457331,
+      "bridge_travel_rad": 3.1855811313858404,
+      "tip_closure_m": 2.7755575615628914e-16,
+      "admissible_bridge_temperatures_c": [
+        34.99753421613462,
+        34.6029998227265,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.992534216134615,
+        34.5979998227265,
+        34.995
+      ],
+      "projected_switch_s": 42.075915659508595,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 2250,
+      "terminal_speed_rad_s": 0.011584005972401131,
+      "peak_bridge_speed_rad_s": 1.9205664309895896,
+      "peak_bridge_effort_nm": 0.3282593844104278,
+      "bridge_travel_rad": 3.1654969879077965,
+      "tip_closure_m": 3.236828524569469e-16,
+      "admissible_bridge_temperatures_c": [
+        34.997522585643566,
+        34.6046769469059,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.99252258564356,
+        34.599676946905895,
+        34.995
+      ],
+      "projected_switch_s": 42.09733431676557,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 2251,
+      "terminal_speed_rad_s": 0.02584016053822413,
+      "peak_bridge_speed_rad_s": 1.91237285560919,
+      "peak_bridge_effort_nm": 0.3280367406248463,
+      "bridge_travel_rad": 3.1453368150013756,
+      "tip_closure_m": 2.5589376332604516e-16,
+      "admissible_bridge_temperatures_c": [
+        34.99751083049791,
+        34.6063785745333,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        34.992510830497906,
+        34.6013785745333,
+        34.995
+      ],
+      "projected_switch_s": 42.11908707587465,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 2699,
+      "terminal_speed_rad_s": 0.037179205472235306,
+      "peak_bridge_speed_rad_s": 2.0075565393806727,
+      "peak_bridge_effort_nm": 0.5984305644665917,
+      "bridge_travel_rad": 3.468987212617673,
+      "tip_closure_m": 2.618455766672135e-16,
+      "admissible_bridge_temperatures_c": [
+        32.873979278131024,
+        34.983855356814686,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.86897927813102,
+        34.978855356814684,
+        34.995
+      ],
+      "projected_switch_s": 25.13463209903409,
+      "mechanically_feasible": false
+    },
+    {
+      "end_phase_tick": 2700,
+      "terminal_speed_rad_s": 0.024153650986139186,
+      "peak_bridge_speed_rad_s": 1.9980490793443844,
+      "peak_bridge_effort_nm": 0.5965340565087722,
+      "bridge_travel_rad": 3.447526572413963,
+      "tip_closure_m": 2.9504581591051765e-16,
+      "admissible_bridge_temperatures_c": [
+        32.89176411723956,
+        34.98383238736542,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.88676411723956,
+        34.978832387365415,
+        34.995
+      ],
+      "projected_switch_s": 25.248696977857847,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 2701,
+      "terminal_speed_rad_s": 0.0111272358011203,
+      "peak_bridge_speed_rad_s": 1.988465303923344,
+      "peak_bridge_effort_nm": 0.5946198836804388,
+      "bridge_travel_rad": 3.4259241698644374,
+      "tip_closure_m": 3.387999773988765e-16,
+      "admissible_bridge_temperatures_c": [
+        32.909627967057496,
+        34.983808960683874,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.90462796705749,
+        34.97880896068387,
+        34.995
+      ],
+      "projected_switch_s": 25.363862381286413,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 2702,
+      "terminal_speed_rad_s": 0.0018995758813602779,
+      "peak_bridge_speed_rad_s": 1.9788080429713102,
+      "peak_bridge_effort_nm": 0.5926880748384118,
+      "bridge_travel_rad": 3.4041816306311663,
+      "tip_closure_m": 2.9504581591051765e-16,
+      "admissible_bridge_temperatures_c": [
+        32.92756896541979,
+        34.983785197269114,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.922568965419785,
+        34.97878519726911,
+        34.995
+      ],
+      "projected_switch_s": 25.480130361636018,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 2703,
+      "terminal_speed_rad_s": 0.014926319888810154,
+      "peak_bridge_speed_rad_s": 1.9690757358477768,
+      "peak_bridge_effort_nm": 0.5907386492856451,
+      "bridge_travel_rad": 3.3823285689495353,
+      "tip_closure_m": 2.9504581591051765e-16,
+      "admissible_bridge_temperatures_c": [
+        32.945585236876184,
+        34.98376095606962,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.94058523687618,
+        34.978760956069614,
+        34.995
+      ],
+      "projected_switch_s": 25.59750292849355,
+      "mechanically_feasible": true
+    },
+    {
+      "end_phase_tick": 2704,
+      "terminal_speed_rad_s": 0.027952532043590404,
+      "peak_bridge_speed_rad_s": 1.959269022832055,
+      "peak_bridge_effort_nm": 0.5887716310205307,
+      "bridge_travel_rad": 3.360383674830086,
+      "tip_closure_m": 2.7755575615628914e-16,
+      "admissible_bridge_temperatures_c": [
+        32.96367487335422,
+        34.983736321307376,
+        35.0
+      ],
+      "trigger_temperature_c": [
+        32.95867487335422,
+        34.97873632130737,
+        34.995
+      ],
+      "projected_switch_s": 25.715981918192774,
+      "mechanically_feasible": true
+    }
+  ],
+  "hashes": {
+    "urdf": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+    "model": "0079560432885db72689ead45de5366ab0187b94879af259ee5fdaf38fb7b817",
+    "adaptive_prefix": "ea22deb47adf6772c8e586c84827809b829ecf0a94ad8d020c54f05952ead82b"
+  }
+}

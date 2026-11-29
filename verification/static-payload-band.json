@@ -1,0 +1,133 @@
+{
+  "target_index": 73,
+  "phase_cells": 65536,
+  "mass_domain_kg": [
+    0,
+    0.5
+  ],
+  "corners": {
+    "favorable": {
+      "rating_nm": [
+        0.25191256830601066,
+        0.2519125683060112
+      ],
+      "certainly_feasible_mass_kg": [
+        [
+          0.038678514049640525,
+          0.1573558849399387
+        ]
+      ],
+      "possibly_feasible_mass_kg": [
+        [
+          0.03833692711526285,
+          0.15738254392968973
+        ]
+      ],
+      "certified_poses": [
+        {
+          "phase_numerator_at_denominator_2N": 119981,
+          "admissible_mass_kg": [
+            0.038678514049640525,
+            0.15308844589833784
+          ]
+        },
+        {
+          "phase_numerator_at_denominator_2N": 118785,
+          "admissible_mass_kg": [
+            0.15283755970301988,
+            0.15724925825157454
+          ]
+        },
+        {
+          "phase_numerator_at_denominator_2N": 118757,
+          "admissible_mass_kg": [
+            0.15723584534965435,
+            0.1573558849399387
+          ]
+        }
+      ]
+    },
+    "nominal": {
+      "rating_nm": [
+        0.24796084828711235,
+        0.2479608482871128
+      ],
+      "certainly_feasible_mass_kg": [
+        [
+          0.05808433840072997,
+          0.15380389973790615
+        ]
+      ],
+      "possibly_feasible_mass_kg": [
+        [
+          0.05770644145930797,
+          0.15382953770583827
+        ]
+      ],
+      "certified_poses": [
+        {
+          "phase_numerator_at_denominator_2N": 119975,
+          "admissible_mass_kg": [
+            0.05808433840072997,
+            0.1504496318516968
+          ]
+        },
+        {
+          "phase_numerator_at_denominator_2N": 119005,
+          "admissible_mass_kg": [
+            0.15023870508843867,
+            0.1537168735402661
+          ]
+        },
+        {
+          "phase_numerator_at_denominator_2N": 118981,
+          "admissible_mass_kg": [
+            0.15358235635210052,
+            0.15380389973790615
+          ]
+        }
+      ]
+    },
+    "adverse": {
+      "rating_nm": [
+        0.2440476190476188,
+        0.24404761904761926
+      ],
+      "certainly_feasible_mass_kg": [
+        [
+          0.07738014806048518,
+          0.15033139633393572
+        ]
+      ],
+      "possibly_feasible_mass_kg": [
+        [
+          0.0769659950926647,
+          0.15035605530861135
+        ]
+      ],
+      "certified_poses": [
+        {
+          "phase_numerator_at_denominator_2N": 119969,
+          "admissible_mass_kg": [
+            0.07738014806048518,
+            0.1478361280286889
+          ]
+        },
+        {
+          "phase_numerator_at_denominator_2N": 119225,
+          "admissible_mass_kg": [
+            0.14775914545836338,
+            0.15026235266870985
+          ]
+        },
+        {
+          "phase_numerator_at_denominator_2N": 119205,
+          "admissible_mass_kg": [
+            0.1502618865419436,
+            0.15033139633393572
+          ]
+        }
+      ]
+    }
+  }
+}

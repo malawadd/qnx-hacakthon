@@ -1,0 +1,9 @@
+{
+  "stage": "/tmp/payload-live-844389352fb9",
+  "binary_sha256": "a35a323d64341eb643f3fd5f7a8467f57eab20bc868d99fd1dd240fcda04d716",
+  "platform": "qnx",
+  "physical_course_seconds": 60,
+  "transport_wall_limit_s": 220,
+  "transport": "Scoped TCP with TCP_NODELAY",
+  "tcp_bridge_sha256": "809d56cf6abcf8fa1bcf469508e2ad622cccfd09df49501a9b40b926ee37eb32"
+}

@@ -1,0 +1,18 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "pinocchio": "4.1.0",
+  "nq": 3,
+  "nv": 3,
+  "stack": {
+    "/opt/ros/jazzy/lib/python3.12/site-packages/pinocchio/__init__.py": "143596c0a5d7aacdc1643d2247ed1ed7817c858b0970510ae5e90e2bb9804034",
+    "/tmp/kic-acceleration-audit-v38/python/quadprog.cpython-312-x86_64-linux-gnu.so": "8d0772e3d3b7d70011abb1a6943464c4e87994002cca49e62875e5ba6ecf4201",
+    "/tmp/qnx-round-kic-tsid-v1/opt/ros/jazzy/lib/python3.12/site-packages/tsid/__init__.py": "44e7c1baeee1ad31462ff6bb785dfce062a094cb0cfdd67ae4b302f7271ee056",
+    "/tmp/kic-acceleration-audit-v38/audit_controller.py": "a642ef1235e1286c291657a3570318e294f0a89e562a475c61371ae319ebb41d",
+    "/tmp/kic-acceleration-audit-v38/src/control/whole_body_controller/whole_body_controller/wbc_node.py": "b640d8d27f73ae4ee5744baab8a8a0ac111328a74d281c1e84d73aaab952563d",
+    "/tmp/kic-acceleration-audit-v38/src/control/whole_body_controller/whole_body_controller/utils/temperature_node.py": "8d0281c91b4c958221affd56e542cb32d22e29e5f17ffc537ec0f9f2faae0c32"
+  },
+  "urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+  "frame_count": 12,
+  "stage": "/tmp/kic-acceleration-audit-v38",
+  "overlay": "/tmp/qnx-round-kic-tsid-v1/opt/ros/jazzy"
+}

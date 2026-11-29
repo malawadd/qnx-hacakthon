@@ -1,0 +1,95 @@
+{
+  "runtime": "qnx",
+  "cases": [
+    {
+      "case": "qnx-adaptive-static-cold",
+      "native_binary_sha256": "45caed8b52f39c2bd62b089897262d28b41034079eaa3c2e24323c4d4c1435bf",
+      "physics_sha256": "322c0b400f2221625d735857f5771b68f232bf82f48f1ee177bb1794be242a49",
+      "seconds": 300,
+      "decisions": 120000,
+      "regenerated_requests": 120002,
+      "requests_exact": true,
+      "physical_ticks_exact": true,
+      "horizons": {
+        "5": {
+          "qualification": true,
+          "physical_ticks": 5000,
+          "original_point_rmse_mm": 27.851428522631945,
+          "original_point_final_second_rmse_mm": 1.85553921847421e-12,
+          "peak_temperature_c": 27.740730781687397,
+          "modeled_temperature_margin_c": 7.259269218312603,
+          "peak_abs_joint_speed_rad_s": 1.9999864056386212,
+          "peak_applied_effort_nm": 1.2678161413849052,
+          "aggregate_joint_travel_rad": 3.018148291361468,
+          "absolute_mechanical_joint_work_j": 0.5126228991217021,
+          "applied_squared_torque_integral_nm2_s": 0.7202600124586028,
+          "qualified_seconds_in_band_mm": {
+            "3.5": 4.09,
+            "8.7": 4.204,
+            "9.0": 4.208,
+            "10.0": 4.222
+          },
+          "violation_ticks": {
+            "temperature": 0,
+            "velocity": 0,
+            "clipping": 0,
+            "effort": 0,
+            "position": 0
+          }
+        },
+        "60": {
+          "qualification": true,
+          "physical_ticks": 60000,
+          "original_point_rmse_mm": 9.145880389841397,
+          "original_point_final_second_rmse_mm": 9.128934228745395,
+          "peak_temperature_c": 34.99732983797372,
+          "modeled_temperature_margin_c": 0.002670162026277012,
+          "peak_abs_joint_speed_rad_s": 1.9999864056386212,
+          "peak_applied_effort_nm": 1.2678161413849052,
+          "aggregate_joint_travel_rad": 3.1074605115783998,
+          "absolute_mechanical_joint_work_j": 0.5257675412857276,
+          "applied_squared_torque_integral_nm2_s": 7.959532989421354,
+          "qualified_seconds_in_band_mm": {
+            "3.5": 45.235,
+            "8.7": 45.728,
+            "9.0": 45.798,
+            "10.0": 59.222
+          },
+          "violation_ticks": {
+            "temperature": 0,
+            "velocity": 0,
+            "clipping": 0,
+            "effort": 0,
+            "position": 0
+          }
+        },
+        "300": {
+          "qualification": true,
+          "physical_ticks": 300000,
+          "original_point_rmse_mm": 9.132325976620882,
+          "original_point_final_second_rmse_mm": 9.128934228745395,
+          "peak_temperature_c": 34.99999586216566,
+          "modeled_temperature_margin_c": 4.1378343382802996e-06,
+          "peak_abs_joint_speed_rad_s": 1.9999864056386212,
+          "peak_applied_effort_nm": 1.2678161413849052,
+          "aggregate_joint_travel_rad": 3.1074605115783998,
+          "absolute_mechanical_joint_work_j": 0.5257675412857276,
+          "applied_squared_torque_integral_nm2_s": 36.69095547407399,
+          "qualified_seconds_in_band_mm": {
+            "3.5": 45.235,
+            "8.7": 45.728,
+            "9.0": 45.798,
+            "10.0": 299.222
+          },
+          "violation_ticks": {
+            "temperature": 0,
+            "velocity": 0,
+            "clipping": 0,
+            "effort": 0,
+            "position": 0
+          }
+        }
+      }
+    }
+  ]
+}

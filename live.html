@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hold Position · Live QNX station</title>
+<style>
+:root{color-scheme:light;--paper:#f5f6ef;--ink:#172f34;--green:#006d64;--line:#c6d4cb;--muted:#486265}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:32px clamp(18px,5vw,64px)}header{display:flex;justify-content:space-between;gap:16px;align-items:center;border-top:4px solid var(--ink);padding-top:14px}h1,h2,p,dl{margin:0}h1{font:clamp(40px,6vw,68px)/1 Georgia,serif;letter-spacing:-.055em}h2{font:26px/1.2 Georgia,serif}a{color:var(--green)}.lead{font:clamp(19px,3vw,25px)/1.4 Georgia,serif;margin:22px 0}
+form{display:flex;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:20px}label{display:grid;gap:4px;font-size:13px}select,input,button{font:inherit;padding:8px 12px;border:1px solid #94aaa1;border-radius:3px;color:var(--ink);background:#fffefa}button{color:#fff;background:var(--ink);cursor:pointer}button:disabled{opacity:.55}a:focus-visible,select:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:3px}.panel{background:#fffefa;border:1px solid var(--line);padding:20px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.top span,.note,dt{color:var(--muted)}canvas{display:block;width:100%;height:clamp(210px,35vh,320px)}dl{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;border-top:1px solid var(--line);padding-top:12px}dt{font-size:12px}dd{margin:0;font-size:clamp(16px,2.5vw,26px);font-weight:600;font-variant-numeric:tabular-nums}.note{font-size:14px;margin:12px 0}#result{margin-top:14px;padding-left:12px;border-left:3px solid var(--green)}#result:empty{display:none}@media(max-width:560px){dl{grid-template-columns:repeat(2,1fr)}header{align-items:start}header a{font-size:14px}.panel{padding:13px}}
+</style></head><body><main>
+<header><h1>Hold Position</h1><a href="/replay/">Recorded comparison</a></header>
+<p class="lead">Run a fresh positioning mission with a QNX controller and the simulated research arm.</p>
+<form id="run"><label>Controller<select id="policy"><option value="direct-phase">Periodic hold</option><option value="adaptive-static">Adaptive park</option><option value="matched-reserve">Reserve then move</option></select></label><label>Mission duration (s)<input id="seconds" type="number" min="1" max="300" value="5" required></label><button id="submit" type="submit">Start mission</button></form>
+<section class="panel"><div class="top"><h2>Live arm</h2><span id="status" role="status">Connecting…</span></div><canvas id="arm" aria-label="Freshly simulated arm posture and commanded tool position"></canvas>
+<dl><div><dt>Mission time</dt><dd id="time">—</dd></div><div><dt>Tool error</dt><dd id="error">—</dd></div><div><dt>Hottest driver</dt><dd id="heat">—</dd></div><div><dt>Joint travel</dt><dd id="travel">—</dd></div></dl></section>
+<p class="note">The cross marks the requested tool position. The arm waits for each native torque reply before the next scheduled update. Mission time advances with the simulation.</p>
+<p id="result" aria-live="polite"></p>
+</main><script>
+"use strict";
+const byId=id=>document.getElementById(id);
+let observation=null;
+function paint(){
+ const canvas=byId("arm"),w=canvas.clientWidth,h=canvas.clientHeight,dpr=window.devicePixelRatio||1;
+ canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
+ const ctx=canvas.getContext("2d");ctx.scale(dpr,dpr);
+ const scale=Math.min((w-38)/.86,(h-20)/.68),point=(x,z)=>[w*.43+(x-.19)*scale,10-z*scale];
+ function segment(a,b,color,width){ctx.beginPath();ctx.strokeStyle=color;ctx.lineWidth=width;ctx.moveTo(...a);ctx.lineTo(...b);ctx.stroke();}
+ for(let height=0;height>=-.61;height-=.10){const y=point(0,height)[1];segment([12,y],[w-12,y],"#e0e8e1",1);}
+ if(!observation){ctx.fillStyle="#486265";ctx.font="15px system-ui";ctx.textAlign="center";ctx.fillText("Waiting for the first native control samples",w/2,h/2);return;}
+ let x=.19,z=0,angle=0;const joints=[point(x,z)];
+ for(const q of observation.q){angle+=q;x+=.19*Math.sin(angle);z-=.19*Math.cos(angle);joints.push(point(x,z));}
+ for(let j=0;j<3;j++){segment(joints[j],joints[j+1],"#006d64",7);ctx.fillStyle="#172f34";ctx.beginPath();ctx.arc(...joints[j],5,0,2*Math.PI);ctx.fill();}
+ const [tx,ty]=point(observation.target_m[0],observation.target_m[2]);segment([tx-6,ty],[tx+6,ty],"#a34827",2);segment([tx,ty-6],[tx,ty+6],"#a34827",2);
+}
+function show(data){
+ const s=data.state;byId("status").textContent=({ready:"Ready",running:"Running on QNX",complete:"Mission complete",failed:"Run failed"})[s];
+ byId("submit").disabled=s==="running";observation=data.observation||null;
+ for(const [id,key,n,unit] of [["time","seconds",2," s"],["error","error_mm",3," mm"],["heat","hottest_c",3," °C"],["travel","travel_rad",2," rad"]]){
+   byId(id).textContent=observation?observation[key].toFixed(n)+unit:"—";
+ }
+ const r=data.score;
+ byId("result").textContent=r?r.decisions.toLocaleString()+" native decisions. Whole-mission RMS error "+r.rmse_mm.toFixed(3)+" mm. Final-second RMS error "+r.last_second_rmse_mm.toFixed(3)+" mm. Sampled violations in milliseconds — speed "+r.violations.speed_ms+", heat "+r.violations.temperature_ms+", torque clipping "+r.violations.clipping_ms+", position "+r.violations.position_ms+".":(data.detail||"");paint();
+}
+async function poll(){try{const r=await fetch("/api/status",{cache:"no-store"});if(!r.ok)throw Error();show(await r.json());}catch{byId("status").textContent="Station disconnected";}finally{setTimeout(poll,600);}}
+byId("run").addEventListener("submit",async event=>{event.preventDefault();byId("submit").disabled=true;try{const r=await fetch("/api/run",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({policy:byId("policy").value,seconds:Number(byId("seconds").value)})});const data=await r.json();if(!r.ok)throw Error(data.error||"Run failed");show(data);}catch(e){byId("result").textContent=e.message;byId("submit").disabled=false;}});
+window.addEventListener("resize",paint);paint();poll();
+</script></body></html>

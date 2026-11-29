@@ -1,0 +1,29 @@
+{
+  "specification": {
+    "source_wave_sha256": "da50ca806620129d73d864df96b1357fc548794e2a1c1ca452544f8be07421ea",
+    "urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+    "node": 73,
+    "center_m": [
+      0.20960107068765566,
+      -0.16,
+      -0.4427555093430282
+    ],
+    "half_width_um": 100,
+    "period_ms": 3040,
+    "quadratic_fraction": 0.0
+  },
+  "sources": [
+    {
+      "file": "region-100um-8tiles-3040ms-32sub-block-v1.jsonl",
+      "sha256": "c93b27ee72d0e9929f93acad8fddbdfc2dbcfd50311bee48490f6c2c4c2d72de",
+      "cells_checked": 64
+    }
+  ],
+  "full_cover": true,
+  "missing_normalized_boxes": [],
+  "tiles_proved": 64,
+  "total_tiles": 64,
+  "maximum_accepted_temperature_c": 34.99710772598497,
+  "maximum_accepted_speed_rad_s": 1.9999998449166438,
+  "maximum_accepted_effort_nm": 0.6524158172378419
+}

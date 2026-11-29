@@ -1,0 +1,58 @@
+{
+  "mode": "fitted-ss-epi",
+  "seconds": 5,
+  "physics_ticks": 5000,
+  "controller_updates": 2000,
+  "target_m": [
+    0.20960107068765566,
+    -0.16,
+    -0.4427555093430282
+  ],
+  "thermal_model": {
+    "name": "identified-driver-static-hold",
+    "alpha": 0.0451,
+    "beta": 1.848,
+    "ambient_c": 25.0,
+    "cap_c": 35.0
+  },
+  "source_sha256": {
+    "arm.urdf": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+    "wbc_node.py": "b640d8d27f73ae4ee5744baab8a8a0ac111328a74d281c1e84d73aaab952563d",
+    "control_tasks_ss_epi.py": "5eae4832b8cbd7af991b8a46b3ae4f5879873940480d3ad20a5fd895267a2a5b",
+    "whole_body_controller.py": "762b6b9453fdca97b1da9aa2664383956fa342449fc5e88bc53183a4cec3051b",
+    "hierarchical_qp.py": "797e2dd0eb1bb6e11b90707e592397fa9ddf8cac4dc1e6d99152146da2553518"
+  },
+  "source_release": "03bb8817ecaa8c4adbadf67b9f69136495f78cde",
+  "hierarchical_qp_revision": "2139fa438300ac0fa14ad514f18a175319a93bab",
+  "gain_configuration": {
+    "kp": 1000.0,
+    "kd": 10.0,
+    "ki": 0.0,
+    "nc": 3,
+    "dt_s": 0.05,
+    "single_shooting": true,
+    "epigraph": true,
+    "hqp": true,
+    "cbf": false
+  },
+  "versions": {
+    "pinocchio": "4.1.0",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "qpsolvers": "4.3.2",
+    "quadprog": "0.1.12",
+    "PyYAML": "6.0.1"
+  },
+  "whole_course_rmse_mm": 24.059369810826606,
+  "last_second_rmse_mm": 22.60365078204943,
+  "peak_temperature_c_by_motor": [
+    26.977969829140388,
+    26.956899273827094,
+    25.155063019593616
+  ],
+  "peak_speed_rad_s": 1.9545227675951047,
+  "peak_applied_effort_nm": 1.3400423740461191,
+  "overspeed_ms": 0,
+  "over_temperature_ms": 0,
+  "effort_clipped_ms": 0
+}

@@ -1,0 +1,72 @@
+{
+  "recording_archive_sha256": "2b81a875a28ac1c545274c78c36f394c91a26d23772e24046d586c4807068081",
+  "protocol_sha256": "8966fdf1bdf7694496e789950c49e80235cc9d689c10a0d30ef8097b02847f42",
+  "seconds": 300,
+  "source_urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+  "pinocchio_version": "4.1.0",
+  "scope": "Recorded loaded source plant. Independent all-tick RNEA, geometry, heat and scheduled stationary feedback checks.",
+  "arms": {
+    "released-ss-epi": {
+      "physics_ticks": 300000,
+      "releases": 120000,
+      "trace_uncompressed_sha256": "01d42da0006e75f50156618738ab1ff467431a82a28c6d95decefd8ec459c27f",
+      "whole_rmse_mm": 99.39738574682335,
+      "last_second_rmse_mm": 83.14922987576091,
+      "max_speed_rad_s": 4.917509688810244,
+      "peak_temperature_c": 35.00000000000871,
+      "peak_applied_effort_nm": 2.0686438400539284,
+      "travel_rad": 809.0752865440278,
+      "mechanical_work_j": 163.48463449711318,
+      "absolute_effort_nm_s": 182.91608337511641,
+      "speed_violation_ticks": 17685,
+      "temperature_violation_ticks": 0,
+      "effort_clip_ticks": 0,
+      "position_violation_ticks": 0,
+      "entry_3_5_mm": {
+        "first_s": 57.675000000000004,
+        "sustained_s": null
+      },
+      "park_entry": {
+        "first_s": null,
+        "sustained_s": null
+      },
+      "last_second_peak_park_error_rad": 3.2847226837490293,
+      "last_second_peak_speed_rad_s": 2.326347306611133,
+      "inverse_dynamics_max_effort_discrepancy_nm": 1.968269991436955e-11,
+      "stationary_controller_effort_discrepancy_nm": null,
+      "max_heat_reconstruction_error_c": 5.059064278611913e-12,
+      "max_geometric_error_m": 2.220446049250313e-16
+    },
+    "stationary-entry": {
+      "physics_ticks": 300000,
+      "releases": 120000,
+      "trace_uncompressed_sha256": "e6f9578e25d277258a5611f829016b3b7669d51f0ce178890c87dbe293a1a066",
+      "whole_rmse_mm": 5.662924068209681,
+      "last_second_rmse_mm": 1.6674149056900666e-12,
+      "max_speed_rad_s": 0.6319108768114362,
+      "peak_temperature_c": 34.820160145094306,
+      "peak_applied_effort_nm": 0.7041406607104147,
+      "travel_rad": 3.020782888688358,
+      "mechanical_work_j": 0.5955388978426535,
+      "absolute_effort_nm_s": 196.0574503777652,
+      "speed_violation_ticks": 0,
+      "temperature_violation_ticks": 0,
+      "effort_clip_ticks": 0,
+      "position_violation_ticks": 0,
+      "entry_3_5_mm": {
+        "first_s": 3.432,
+        "sustained_s": 3.432
+      },
+      "park_entry": {
+        "first_s": 4.731,
+        "sustained_s": 4.731
+      },
+      "last_second_peak_park_error_rad": 1.2212453270876722e-14,
+      "last_second_peak_speed_rad_s": 4.852464125217392e-14,
+      "inverse_dynamics_max_effort_discrepancy_nm": 1.1746825734348931e-11,
+      "stationary_controller_effort_discrepancy_nm": 2.4424906541753444e-15,
+      "max_heat_reconstruction_error_c": 4.796163466380676e-12,
+      "max_geometric_error_m": 2.220446049250313e-16
+    }
+  }
+}

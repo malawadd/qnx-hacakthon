@@ -1,0 +1,43 @@
+{
+  "runtime": "QNX 8.0.0 x86pc",
+  "model_sha256": "2f7ba2193bc0b4d8884f04840b7e5f50a0b0227375154b431784aa306b554641",
+  "executable_sha256": "bed302b917997223395b8d19104685ceaed45fea3f80bb250342db7a99c08e5a",
+  "planned_seconds": 300,
+  "physical_ticks": 300000,
+  "decisions": 120000,
+  "original_point_m": [
+    0.20960107068765566,
+    -0.16,
+    -0.4427555093430282
+  ],
+  "wire_target_m": [
+    0.20960107068765566,
+    -0.16,
+    -0.4427555093430282
+  ],
+  "native_outcome": "complete",
+  "qualified_source_score": true,
+  "artifact_sha256": {
+    "course.json": "4bb92f6402fcb27c17cac0cde458ddb0490ce9507e0fbd879147a574cc2247cd",
+    "point_finite-static.bin.gz": "a6a61eb3d8435029e71280bdcd8eb9cb461a1e0a98c81775cd3da428d95d6931",
+    "native.jsonl.gz": "0c976f6c5abfb22d436154d07b201d2f2f35b21378cec89dbe43c170fd7a2fad",
+    "native.requests.bin.gz": "e8d410eecf85def12c8016fdad4be91993a9c4faae7642d62c842b4f71d8e5f4",
+    "native.replies.bin.gz": "f1e3bdab73d706c5a7923f13fdf14d6edf56de432126307fa418519c9a182a17"
+  },
+  "clock": {
+    "samples": 120000,
+    "native_compute": {
+      "p50_ms": 0.084857,
+      "p95_ms": 0.1958543499999999,
+      "p99_ms": 0.5291758699999995,
+      "maximum_ms": 80.587013
+    },
+    "host_roundtrip": {
+      "p50_ms": 2.3119,
+      "p95_ms": 7.602779999999981,
+      "p99_ms": 25.80067299999991,
+      "maximum_ms": 516.8819
+    },
+    "clock_scope": "Wall compute and host transit, with an ideally synchronized model clock"
+  }
+}

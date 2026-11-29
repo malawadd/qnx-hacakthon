@@ -1,0 +1,107 @@
+{
+  "zip_sha256": "fadc52268d7d1a0574ad3e3bc73f66e31330eaab776fa27e90e4093ae9580d04",
+  "manifest_members_verified": 277,
+  "public_pdf_sha256": "2300d947c9a236bd2f30b52b437d422d0dbf89624da13566273286c62597cd93",
+  "offline_actual_QNX_replay": [
+    {
+      "width": 1440,
+      "selected": [
+        "Delay-aware periodic holdNative QNX 8",
+        "Original periodic holdNative QNX 8 \u00b7 last command at 0.440 s"
+      ],
+      "toolError": "Whole-mission RMS tool error was 41.915 mm for Delay-aware periodic hold and 37.917 mm for Original periodic hold.",
+      "speed": "The 2 rad/s limit was exceeded for 0.181 s by Delay-aware periodic hold and 0.365 s by Original periodic hold.",
+      "requests": [
+        "release/hold-position-study/replay/index.html",
+        "release/hold-position-study/replay/evidence.js",
+        "release/hold-position-study/replay/field-evidence.js",
+        "release/hold-position-study/replay/index.html?course=gazebo",
+        "release/hold-position-study/replay/evidence.js",
+        "release/hold-position-study/replay/field-evidence.js"
+      ]
+    },
+    {
+      "width": 390,
+      "selected": [
+        "Delay-aware periodic holdNative QNX 8",
+        "Original periodic holdNative QNX 8 \u00b7 last command at 0.440 s"
+      ],
+      "toolError": "Whole-mission RMS tool error was 41.915 mm for Delay-aware periodic hold and 37.917 mm for Original periodic hold.",
+      "speed": "The 2 rad/s limit was exceeded for 0.181 s by Delay-aware periodic hold and 0.365 s by Original periodic hold.",
+      "requests": [
+        "release/hold-position-study/replay/index.html",
+        "release/hold-position-study/replay/evidence.js",
+        "release/hold-position-study/replay/field-evidence.js",
+        "release/hold-position-study/replay/index.html?course=gazebo",
+        "release/hold-position-study/replay/evidence.js",
+        "release/hold-position-study/replay/field-evidence.js"
+      ]
+    }
+  ],
+  "independent_raw_field_regrades": {
+    "qnx-guard-5s": {
+      "scored_physics_ticks": 5000,
+      "complete_contiguous_requested_horizon": true,
+      "whole_course_tool_rmse_mm": 41.915165069185306,
+      "maximum_joint_speed_rad_s": 8.434147071945794,
+      "delivered_effort_thermal_model_peak_c": 27.227990336021314,
+      "observed_thermal_topic_peak_at_control_callbacks_c": 26.585365276081106,
+      "over_effort_ms": 0,
+      "over_speed_ms": 181,
+      "over_position_ms": 0,
+      "over_temperature_ms": 0,
+      "source_control_callbacks": 1408,
+      "last_command_elapsed_ms": 4999
+    },
+    "qnx-periodic-5s": {
+      "scored_physics_ticks": 5000,
+      "complete_contiguous_requested_horizon": true,
+      "whole_course_tool_rmse_mm": 37.91739543869434,
+      "maximum_joint_speed_rad_s": 2.6650952170986573,
+      "delivered_effort_thermal_model_peak_c": 28.15138601497649,
+      "observed_thermal_topic_peak_at_control_callbacks_c": 25.276932931085543,
+      "over_effort_ms": 0,
+      "over_speed_ms": 365,
+      "over_position_ms": 0,
+      "over_temperature_ms": 0,
+      "source_control_callbacks": 100,
+      "last_command_elapsed_ms": 439
+    },
+    "published-applied-feedback-60s": {
+      "scored_physics_ticks": 60000,
+      "complete_contiguous_requested_horizon": true,
+      "whole_course_tool_rmse_mm": 64.71874044427392,
+      "maximum_joint_speed_rad_s": 6.126215852852727,
+      "delivered_effort_thermal_model_peak_c": 36.64828959381146,
+      "observed_thermal_topic_peak_at_control_callbacks_c": 34.999999999998046,
+      "over_effort_ms": 0,
+      "over_speed_ms": 10426,
+      "over_position_ms": 0,
+      "over_temperature_ms": 17388,
+      "source_control_callbacks": 15416,
+      "last_command_elapsed_ms": 42564
+    }
+  },
+  "pdf_visual_review": {
+    "pages": 8,
+    "unchanged_v3_renders": [
+      "page-2.png",
+      "page-3.png",
+      "page-4.png",
+      "page-5.png"
+    ],
+    "v3_truncated_Figure_3_title_corrected": true,
+    "all_new_rendered_pages_inspected": true
+  },
+  "film": {
+    "mp4_sha256": "115e84634b9e5741b71f74e733cb20e42845fef7132b021b61cb73024854533e",
+    "same_mp4_as_fully_decoded_v3": true,
+    "fully_decoded_v3_frame_count": 2434
+  },
+  "public_projection": {
+    "source_audit_sha256": "b06265d71c22dc2c3bb72b0c7c75fb41ec5f208a8838ff429419efd564832839",
+    "archived_source": "qnx-discovery/build/outage-arm-referee/judge-material-check-v5/v5-independent-consumer-QA.json",
+    "relative_path_root": "qnx repository root",
+    "change": "Replaced the twelve local file URLs with repository-relative replay paths, preserving query strings and recorded request order."
+  }
+}

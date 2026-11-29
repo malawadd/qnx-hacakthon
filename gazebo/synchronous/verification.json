@@ -1,0 +1,165 @@
+{
+  "relocated_offline_regrade": {
+    "environment": "Isolated CPython invocation against a copied release subtree with no research checkout on the import path",
+    "fixtures_verified": {
+      "released-ss-epi-60s": {
+        "physics_ticks": 60000,
+        "releases": 24000,
+        "over_speed_ms": 962
+      },
+      "windows-canonical-5s": {
+        "physics_ticks": 5000,
+        "releases": 2000,
+        "over_speed_ms": 7
+      },
+      "windows-travel-world-gravity-15s": {
+        "physics_ticks": 15000,
+        "releases": 6000,
+        "over_speed_ms": 0
+      },
+      "windows-adaptive-parking-5s": {
+        "physics_ticks": 5000,
+        "releases": 2000,
+        "over_speed_ms": 0
+      },
+      "qnx-travel-world-gravity-15s-prefix": {
+        "physics_ticks": 15000,
+        "releases": 6000,
+        "over_speed_ms": 0
+      }
+    }
+  },
+  "standalone_qnx_rebuild": {
+    "entry_point": "../../native/travel/build-qnx.cmd",
+    "compiler_family": "QNX SDP 8, gcc_ntox86_64",
+    "frozen_image_sha256": "bc7e07bae1c336dce1bdfae5b8340c288cb227c7254d254ebe1fd075fbb4bde4",
+    "rebuilt_image_sha256": "bc7e07bae1c336dce1bdfae5b8340c288cb227c7254d254ebe1fd075fbb4bde4",
+    "byte_identical": true
+  },
+  "relocated_physical_smoke": {
+    "environment": "A copied release subtree in the installed ROS Jazzy and Gazebo Harmonic environment, using the released runner and ROS package discovery",
+    "seconds": 1,
+    "physics_ticks": 1000,
+    "controller_releases": 400,
+    "matched_the_recorded_60_second_source_prefix_byte_for_byte": true,
+    "physics_sha256": "ff1ab16db9d4d9e8beeca3946da7486594a8e68e21639c8dd22d51385b4f51eb",
+    "joint_state_sha256": "4c324b71876fdafe1f46edff5b874a497257bf7ee1a9ebc75ffebf3290e810f0"
+  },
+  "native_windows_matched_15_second_tapes": {
+    "maximum_q_difference_rad": 2.220446049250313e-16,
+    "maximum_v_difference_rad_s": 1.7763568394002505e-15,
+    "maximum_effort_difference_nm": 2.3314683517128287e-15
+  },
+  "compact_fixture_source_omission": {
+    "released-ss-epi-60s": {
+      "removed_robot_world_members": 3,
+      "portable_archive_sha256": "7311903d1e2f534802e60c4e8b8b9206dfc6c56a6b91a20b1f3cc1d7bbe24252",
+      "unchanged_signed_and_wire_members": {
+        "course/joints.bin": "df7de2a6e3932a8ab38709ee3dfa63d7979fa349f6f6dd43eee5fd300ff7e3de",
+        "course/physics.bin": "016969e4f972f5774192e1051a1db6071a1a0238176ac8801a1f280637531f59"
+      }
+    },
+    "windows-canonical-5s": {
+      "removed_robot_world_members": 3,
+      "portable_archive_sha256": "ec886d62e0a8b1f22c130e81af3823848caa42ca5bf427489e560099e035726b",
+      "unchanged_signed_and_wire_members": {
+        "course/joints.bin": "515d3fc5dbf80e5bbe43413c5b7baf9ff4586430252d28080fc117523b1b0879",
+        "course/native.replies.bin.gz": "3a8d7f2d531d0ab9b0d8b30d44a2cf197c3b7a8d97167f7b61457fb1894f04d4",
+        "course/native.requests.bin.gz": "f395b17a1bdd618abed74b3e834e5cffae828c196193bfd39afd08028b927002",
+        "course/physics.bin": "f1b14199df76beb44164124e236435de4ffdae80aa6a06a8a6b1c6ba04b4cf88"
+      }
+    },
+    "windows-travel-world-gravity-15s": {
+      "removed_robot_world_members": 3,
+      "portable_archive_sha256": "2ec85a09218f22805b0469ce2fad19fe35bbc8d19261baa22617f73f128b178c",
+      "unchanged_signed_and_wire_members": {
+        "course/joints.bin": "bbea8df63fd1cd175d83cf4a65fc1ae53b99b1d19355c3e3da44b0493341e7d2",
+        "course/native.replies.bin.gz": "02e442c37b56634a1aa1bdf1b867fb3c3487a27331de99f11ba012078ebe84f7",
+        "course/native.requests.bin.gz": "ee591759c53a36de877d163ee796a3b60fef801686617fcd9c1f8610d8e025f2",
+        "course/physics.bin": "11254daa98d313a003d6f0b6d94ad77d96a78b4e37ca96778d64d2f9040e6aec"
+      }
+    },
+    "windows-adaptive-parking-5s": {
+      "removed_robot_world_members": 3,
+      "portable_archive_sha256": "94b2b935f502ca1eef1f5e73009e3033cb0b5abcb3d7b626fa324acdd5ffdad6",
+      "unchanged_signed_and_wire_members": {
+        "course/joints.bin": "2c3b0fd50b3c5dfbf33c5d3f19e5da9bdff5257202214f98fa017158681b2c49",
+        "course/native.replies.bin.gz": "c1cc04a71f9e3fa92165ea2b748a0b36d95052fd6b2aea3ec457c3b76678fa07",
+        "course/native.requests.bin.gz": "6919f10d75629fa4c03fc330b3e840cb85f291a14b0e8279165f71bc038ec556",
+        "course/physics.bin": "b8f00cd705efc7cee5d7ed291210a6f184f9fd65aecc16a78c11749fa2619d69"
+      }
+    },
+    "qnx-travel-world-gravity-15s-prefix": {
+      "removed_robot_world_members": 0,
+      "portable_archive_sha256": "cb133c9dc52f59dc7a973d5ef4fbf0f73bcb68a7ff4facc6f2df65e44305e0f2",
+      "unchanged_signed_and_wire_members": {
+        "course/joints.bin": "bbde3cbdd091b188b48ad6ee0800675d284d7fa7acb99f3dab1b172ff6b0b06a",
+        "course/native.replies.bin.gz": "f1f925bda58cc4cc7e67d0c20c58451276e1613eb12918eecb32815045eacbed",
+        "course/native.requests.bin.gz": "d357b1dba96d187d6d3e0103b40d6b4bcdaba95178b13c594f8d54fee58223b6",
+        "course/physics.bin": "d19744dc021fff938549c1b90575490ab385b8923250444b715a6cc8b1047d95"
+      }
+    },
+    "qnx-travel-world-gravity-30s-prefix": {
+      "removed_robot_world_members": 0,
+      "portable_archive_sha256": "cb296d8be95d8cffa9d7b96359f573e82429ee220d2840499795a233beac237d",
+      "unchanged_signed_and_wire_members": {
+        "course/joints.bin": "c32c6e3b661f3bfa87aa794d7127ad18cfdc53cbcd6d96f6bd98ddedfcf9dd42",
+        "course/native.replies.bin.gz": "d01f5e026ee7f887daa1621de53fb60c786ff8f752bc7415745742c6cea8b200",
+        "course/native.requests.bin.gz": "facc07e0c55316c0d5a018852902ab24be8a1f0beeb6127ece59e811649b0379",
+        "course/physics.bin": "0c2f9b323298b006ac00d40b779e4493b302cc8037de831f7477b7d4ecf3560b"
+      }
+    }
+  },
+  "final_relocated_offline_regrade": {
+    "fixtures": {
+      "released-ss-epi-60s": {
+        "physics_ticks": 60000,
+        "releases": 24000,
+        "over_speed_ms": 962
+      },
+      "windows-canonical-5s": {
+        "physics_ticks": 5000,
+        "releases": 2000,
+        "over_speed_ms": 7
+      },
+      "windows-travel-world-gravity-15s": {
+        "physics_ticks": 15000,
+        "releases": 6000,
+        "over_speed_ms": 0
+      },
+      "windows-adaptive-parking-5s": {
+        "physics_ticks": 5000,
+        "releases": 2000,
+        "over_speed_ms": 0
+      },
+      "qnx-travel-world-gravity-15s-prefix": {
+        "physics_ticks": 15000,
+        "releases": 6000,
+        "over_speed_ms": 0
+      },
+      "qnx-travel-world-gravity-30s-prefix": {
+        "physics_ticks": 30000,
+        "releases": 12000,
+        "over_speed_ms": 0
+      },
+      "windows-adaptive-parking-world-gravity-60s": {
+        "physics_ticks": 60000,
+        "releases": 24000,
+        "over_speed_ms": 0
+      },
+      "qnx-travel-world-gravity-60s": {
+        "physics_ticks": 60000,
+        "releases": 24000,
+        "over_speed_ms": 0
+      }
+    },
+    "replay_horizon_s": 60,
+    "replay_controllers": [
+      "qnx-travel-world-gravity-60s",
+      "released-ss-epi-60s",
+      "windows-adaptive-parking-world-gravity-60s"
+    ],
+    "replay_export_sha256": "ec9d561e880e31efee8f6b92d873dddd712521341abeb23411183b66212986c9",
+    "all_archives_exclude_authored_or_generated_robot_world_files": true
+  }
+}

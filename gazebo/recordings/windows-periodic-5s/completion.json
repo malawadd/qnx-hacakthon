@@ -1,0 +1,10 @@
+{
+  "requested_s": 5,
+  "controller_callbacks": 1515,
+  "mission_sim_origin_ns": 4000000,
+  "final_command_ms": 4999,
+  "maximum_command_gap_ms": 23,
+  "route": "ROS joint states and thermal topic through native worker to Gazebo joint-group effort command",
+  "finished": true,
+  "policy": "direct-phase"
+}

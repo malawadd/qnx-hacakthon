@@ -1,0 +1,42 @@
+[
+  {
+    "title": "One target, two controllers",
+    "text": "The tool has to stay on the cross for five minutes. The arm on the left keeps moving its joints. The arm on the right spends its initial thermal reserve, then parks. Both are the same simulated robot. Both controllers ran on Q N X."
+  },
+  {
+    "title": "Why move at all?",
+    "text": "A motionless joint still supplies gravity torque. At this target, every stationary posture within three and a half millimeters eventually overheats in the published driver model. We found a three second joint cycle that keeps the tool at the same point and stays within the modeled temperature limit."
+  },
+  {
+    "title": "What the robot did",
+    "text": "Here are the recorded missions. Each includes the cold start and every control decision. The moving strategy reduced whole mission tracking error from eight point eight nine millimeters to two point three one. Both finished below thirty five degrees Celsius. Each controller issued one hundred twenty thousand torque decisions."
+  },
+  {
+    "title": "What it cost",
+    "text": "Accuracy cost motion. Summed across the three joints, the moving arm traveled eight hundred twenty three radians. The parking arm traveled just over three. The temperature measurements on this screen come from a model. The original physical calibration had about one degree of error."
+  },
+  {
+    "title": "What QNX actually ran",
+    "text": "The original Pinocchio simulator supplied the state. A native message sent it to the controller inside the Q N X guest, and the reply drove the next movement. The median computation took about a tenth of a millisecond. Some updates exceeded their deadline. You can rebuild both controllers and replay the measured decisions from the source package."
+  },
+  {
+    "title": "The published controller",
+    "text": "We ran the original researchers' controller on the same cold start. It respected the temperature limit. Its five minute tracking error was about seventy one millimeters, and its joints exceeded the speed limit for almost twenty one seconds. You can run the published solver from our source package."
+  },
+  {
+    "title": "An independent warm start",
+    "text": "An independent reviewer chose a warm start and kept it hidden until both controllers were frozen. Periodic holding scored about zero point one eight millimeters of error. Adaptive parking scored about eight point nine three. Both respected the limits. The accuracy cost joint motion. The hardware still needs a separate experiment."
+  },
+  {
+    "title": "The temperature the controller missed",
+    "text": "In the original Gazebo simulator, the published controller saw a safe temperature. But the effort actually delivered to the joints crossed the modeled heat limit after forty one seconds. We reconstructed every physics step. Correcting for elapsed time exposed the crossing."
+  },
+  {
+    "title": "Holding under both heating laws",
+    "text": "At the hottest calibration, the moving arm holds a point eight point four millimeters from the target. Every stationary posture within nine point one millimeters overheats. This also holds for every fixed torque loss exponent from one to two."
+  },
+  {
+    "title": "One minute in Gazebo",
+    "text": "In Gazebo, Q N X cut tracking error to four millimeters. Parking scored eight. The published controller scored thirty nine."
+  }
+]

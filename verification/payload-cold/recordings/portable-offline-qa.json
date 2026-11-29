@@ -1,0 +1,9 @@
+{
+  "check": "Relocated offline runner regraded full original 60 s and 300 s source pair and 60 s Windows live bridge without pinned software",
+  "audit_sha256": {
+    "source_60": "6b49afae46d5c199763e9eb956ad8a19c1ac6261fda104f912d2dd47ed502264",
+    "source_300": "063af27533be84d199c2a102d5250714c2605136add2a9106ac211d8a3650022",
+    "windows_live_60": "5dc1b3b5239e558903befa0f3db47edc9258f6c5b0c0a798e26aa93e57702646"
+  },
+  "matches_independent_laboratory_audits": true
+}

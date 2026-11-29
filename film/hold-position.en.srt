@@ -1,0 +1,171 @@
+1
+00:00:00,000 --> 00:00:04,410
+The tool has to stay on the cross for five minutes.
+
+2
+00:00:04,410 --> 00:00:08,018
+The arm on the left keeps moving its joints.
+
+3
+00:00:08,018 --> 00:00:12,828
+The arm on the right spends its initial thermal reserve, then parks.
+
+4
+00:00:12,828 --> 00:00:15,234
+Both are the same simulated robot.
+
+5
+00:00:15,234 --> 00:00:18,040
+Both controllers ran on QNX.
+
+6
+00:00:18,667 --> 00:00:20,883
+A motionless joint still supplies gravity torque.
+
+7
+00:00:20,883 --> 00:00:26,900
+At this target, every stationary posture within three and a half millimeters eventually overheats in the published driver model.
+
+8
+00:00:26,900 --> 00:00:33,867
+We found a three second joint cycle that keeps the tool at the same point and stays within the modeled temperature limit.
+
+9
+00:00:34,467 --> 00:00:36,361
+Here are the recorded missions.
+
+10
+00:00:36,361 --> 00:00:39,770
+Each includes the cold start and every control decision.
+
+11
+00:00:39,770 --> 00:00:46,966
+The moving strategy reduced whole mission tracking error from eight point eight nine millimeters to two point three one.
+
+12
+00:00:46,966 --> 00:00:49,618
+Both finished below thirty five degrees Celsius.
+
+13
+00:00:49,618 --> 00:00:53,027
+Each controller issued one hundred twenty thousand torque decisions.
+
+14
+00:00:53,667 --> 00:00:54,788
+Accuracy cost motion.
+
+15
+00:00:54,788 --> 00:01:00,018
+Summed across the three joints, the moving arm traveled eight hundred twenty three radians.
+
+16
+00:01:00,018 --> 00:01:02,634
+The parking arm traveled just over three.
+
+17
+00:01:02,634 --> 00:01:06,370
+The temperature measurements on this screen come from a model.
+
+18
+00:01:06,370 --> 00:01:10,107
+The original physical calibration had about one degree of error.
+
+19
+00:01:10,733 --> 00:01:13,025
+The original Pinocchio simulator supplied the state.
+
+20
+00:01:13,025 --> 00:01:19,900
+A native message sent it to the controller inside the QNX guest, and the reply drove the next movement.
+
+21
+00:01:19,900 --> 00:01:23,173
+The median computation took about a tenth of a millisecond.
+
+22
+00:01:23,173 --> 00:01:24,810
+Some updates exceeded their deadline.
+
+23
+00:01:24,810 --> 00:01:29,393
+You can rebuild both controllers and replay the measured decisions from the source package.
+
+24
+00:01:30,000 --> 00:01:34,047
+We ran the original researchers' controller on the same cold start.
+
+25
+00:01:34,047 --> 00:01:35,887
+It respected the temperature limit.
+
+26
+00:01:35,887 --> 00:01:43,981
+Its five minute tracking error was about seventy one millimeters, and its joints exceeded the speed limit for almost twenty one seconds.
+
+27
+00:01:43,981 --> 00:01:47,660
+You can run the published solver from our source package.
+
+28
+00:01:48,267 --> 00:01:54,384
+An independent reviewer chose a warm start and kept it hidden until both controllers were frozen.
+
+29
+00:01:54,384 --> 00:01:58,590
+Periodic holding scored about zero point one eight millimeters of error.
+
+30
+00:01:58,590 --> 00:02:01,649
+Adaptive parking scored about eight point nine three.
+
+31
+00:02:01,649 --> 00:02:03,178
+Both respected the limits.
+
+32
+00:02:03,178 --> 00:02:05,090
+The accuracy cost joint motion.
+
+33
+00:02:05,090 --> 00:02:07,767
+The hardware still needs a separate experiment.
+
+34
+00:02:08,400 --> 00:02:13,364
+In the original Gazebo simulator, the published controller saw a safe temperature.
+
+35
+00:02:13,364 --> 00:02:20,396
+But the effort actually delivered to the joints crossed the modeled heat limit after forty one seconds.
+
+36
+00:02:20,396 --> 00:02:22,464
+We reconstructed every physics step.
+
+37
+00:02:22,464 --> 00:02:25,360
+Correcting for elapsed time exposed the crossing.
+
+38
+00:02:26,000 --> 00:02:34,430
+At the hottest calibration, the moving arm holds a point eight point four millimeters from the target.
+
+39
+00:02:34,430 --> 00:02:38,893
+Every stationary posture within nine point one millimeters overheats.
+
+40
+00:02:38,893 --> 00:02:45,340
+This also holds for every fixed torque loss exponent from one to two.
+
+41
+00:02:46,000 --> 00:02:50,268
+In Gazebo, QNX cut tracking error to four millimeters.
+
+42
+00:02:50,268 --> 00:02:51,432
+Parking scored eight.
+
+43
+00:02:51,432 --> 00:02:53,760
+The published controller scored thirty nine.

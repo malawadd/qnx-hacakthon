@@ -1,0 +1,125 @@
+{
+  "source_sha256": {
+    "urdf": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+    "frontier": "0c3087beeac0a95efb87a81dc71acd8a0aa1820d7d9e91bf46249d07a06f4206",
+    "exact": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7"
+  },
+  "recorded_payload_table_sha256": "0d4f17dcf05077e0aa0d4ab8bffc3d9fe734656d7d2b73fea5672caaade35cc4",
+  "scope": "Independent 1 ms samples of prescribed fixed-tip steady orbits and fixed point masses centered at EE.",
+  "pinocchio_version": "4.1.0",
+  "exact_target": {
+    "period_s": 3.023,
+    "kinematics": {
+      "tip_closure_m": 1.6653345369377348e-16,
+      "max_speed_rad_s": 1.9996546955821275
+    },
+    "tested_fixed_payloads": [
+      {
+        "payload_grams": 0,
+        "absolute_peak_c_by_motor": [
+          34.93161901470533,
+          34.93001550490372,
+          25.933524494974613
+        ],
+        "squared_peak_c_by_motor": [
+          45.68966273333624,
+          36.06337897903872,
+          25.089873178099115
+        ],
+        "peak_effort_nm": 0.6427593634084492,
+        "planar_vs_loaded_rnea_max_nm": 0.0,
+        "passes_both_sampled_thermal_limits": false
+      },
+      {
+        "payload_grams": 100,
+        "absolute_peak_c_by_motor": [
+          34.51469433237209,
+          34.48417453522922,
+          31.650009351752654
+        ],
+        "squared_peak_c_by_motor": [
+          44.20043281918714,
+          36.68556685580673,
+          29.532465242689895
+        ],
+        "peak_effort_nm": 0.623530713063859,
+        "planar_vs_loaded_rnea_max_nm": 3.1409675554927574e-10,
+        "passes_both_sampled_thermal_limits": false
+      },
+      {
+        "payload_grams": 500,
+        "absolute_peak_c_by_motor": [
+          34.27041011024905,
+          39.26312500658579,
+          54.515965581944926
+        ],
+        "squared_peak_c_by_motor": [
+          39.48740699601349,
+          50.222827436121804,
+          114.22802895205425
+        ],
+        "peak_effort_nm": 0.8419129730057093,
+        "planar_vs_loaded_rnea_max_nm": 1.5704829381402163e-09,
+        "passes_both_sampled_thermal_limits": false
+      }
+    ]
+  },
+  "robust_offset": {
+    "period_s": 2.716,
+    "kinematics": {
+      "tip_closure_m": 1.6653345369377348e-16,
+      "max_speed_rad_s": 1.9995071497095245
+    },
+    "tested_fixed_payloads": [
+      {
+        "payload_grams": 0,
+        "absolute_peak_c_by_motor": [
+          34.96846796842823,
+          34.84551665358624,
+          25.991754667737915
+        ],
+        "squared_peak_c_by_motor": [
+          34.97034398163362,
+          34.899332138023965,
+          25.09900741535028
+        ],
+        "peak_effort_nm": 0.28807773881050514,
+        "planar_vs_loaded_rnea_max_nm": 0.0,
+        "passes_both_sampled_thermal_limits": true
+      },
+      {
+        "payload_grams": 100,
+        "absolute_peak_c_by_motor": [
+          33.899131923219436,
+          33.711669600112856,
+          32.06524030717643
+        ],
+        "squared_peak_c_by_motor": [
+          32.95276364554115,
+          33.11488908682585,
+          30.009142314148935
+        ],
+        "peak_effort_nm": 0.2901534654098464,
+        "planar_vs_loaded_rnea_max_nm": 2.7974728089574796e-10,
+        "passes_both_sampled_thermal_limits": true
+      },
+      {
+        "payload_grams": 500,
+        "absolute_peak_c_by_motor": [
+          29.621787742384214,
+          30.879470918105778,
+          56.359188516703064
+        ],
+        "squared_peak_c_by_motor": [
+          27.169402176049047,
+          30.024601233112076,
+          123.65062887601262
+        ],
+        "peak_effort_nm": 0.8174836585499619,
+        "planar_vs_loaded_rnea_max_nm": 1.3987369318346765e-09,
+        "passes_both_sampled_thermal_limits": false
+      }
+    ]
+  },
+  "endpoint_argument": "For a fixed pose trajectory, rigid-body inverse dynamics is affine in an added point mass. The gravity contribution is independent of any feedback assumption. For any fixed normalized power p in [1,2], the load is convex in the fixed mass. Absolute torque is likewise convex. A positive periodic thermal filter bounds every intermediate mass by the corresponding endpoint mixture. Continuous endpoint certificates therefore imply continuous intermediate-mass feasibility on that orbit, at the same coefficient corner, from ambient or an appropriate common phase bound."
+}

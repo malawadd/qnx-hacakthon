@@ -1,0 +1,9 @@
+{
+  "requested_s": 60,
+  "controller_callbacks": 15416,
+  "mission_sim_origin_ns": 3000000,
+  "final_command_ms": 42562,
+  "maximum_command_gap_ms": 13,
+  "finished": true,
+  "policy": "released-fitted-ss-epi"
+}

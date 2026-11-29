@@ -1,0 +1,1 @@
+Good "qnx-hold-position-receipt" signature for qnx-outage-arm-referee with ED25519 key SHA256:sKJgMkYw1Os3q/JFx2qQfDqgpurM/P8el4ukJ90UQ0Q

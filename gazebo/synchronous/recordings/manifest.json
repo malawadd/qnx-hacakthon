@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "fixtures": {
+    "released-ss-epi-60s": {
+      "model": "author-model.json",
+      "seconds": 60,
+      "parking": false,
+      "receipt": "20261128T235238Z-d8ac667abe",
+      "archive_sha256": "7311903d1e2f534802e60c4e8b8b9206dfc6c56a6b91a20b1f3cc1d7bbe24252",
+      "model_sha256": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+      "plant_distribution": "Provenance digests only. Recreate plant inputs from the author's pinned installation."
+    },
+    "windows-canonical-5s": {
+      "model": "author-model.json",
+      "seconds": 5,
+      "parking": false,
+      "receipt": "20261128T235214Z-31211e407d",
+      "archive_sha256": "ec886d62e0a8b1f22c130e81af3823848caa42ca5bf427489e560099e035726b",
+      "model_sha256": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+      "plant_distribution": "Provenance digests only. Recreate plant inputs from the author's pinned installation."
+    },
+    "windows-travel-world-gravity-15s": {
+      "model": "../../native/travel/model.json",
+      "seconds": 15,
+      "parking": false,
+      "receipt": "20261129T002112Z-a44572e88a",
+      "archive_sha256": "2ec85a09218f22805b0469ce2fad19fe35bbc8d19261baa22617f73f128b178c",
+      "model_sha256": "01bcbb392d2ab9e7961253a31fa942c094357c20c5efc694557c2539221e7ead",
+      "plant_distribution": "Provenance digests only. Recreate plant inputs from the author's pinned installation."
+    },
+    "windows-adaptive-parking-5s": {
+      "model": "author-model.json",
+      "seconds": 5,
+      "parking": true,
+      "receipt": "20261129T003616Z-65574ab98c",
+      "archive_sha256": "94b2b935f502ca1eef1f5e73009e3033cb0b5abcb3d7b626fa324acdd5ffdad6",
+      "model_sha256": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+      "plant_distribution": "Provenance digests only. Recreate plant inputs from the author's pinned installation."
+    },
+    "qnx-travel-world-gravity-15s-prefix": {
+      "model": "../../native/travel/model.json",
+      "seconds": 15,
+      "parking": false,
+      "receipt": "20261129T014208Z-5595bc2e0a",
+      "archive_sha256": "cb133c9dc52f59dc7a973d5ef4fbf0f73bcb68a7ff4facc6f2df65e44305e0f2",
+      "model_sha256": "01bcbb392d2ab9e7961253a31fa942c094357c20c5efc694557c2539221e7ead",
+      "record_kind": "completed_prefix",
+      "full_planned_seconds": 60,
+      "physics_sha256": "d19744dc021fff938549c1b90575490ab385b8923250444b715a6cc8b1047d95",
+      "joint_state_sha256": "bbde3cbdd091b188b48ad6ee0800675d284d7fa7acb99f3dab1b172ff6b0b06a",
+      "plant_distribution": "Provenance digests only. Recreate plant inputs from the author's pinned installation."
+    },
+    "qnx-travel-world-gravity-30s-prefix": {
+      "model": "../../native/travel/model.json",
+      "seconds": 30,
+      "parking": false,
+      "receipt": "20261129T015653Z-77e5b1a92e",
+      "archive_sha256": "cb296d8be95d8cffa9d7b96359f573e82429ee220d2840499795a233beac237d",
+      "model_sha256": "01bcbb392d2ab9e7961253a31fa942c094357c20c5efc694557c2539221e7ead",
+      "record_kind": "completed_prefix",
+      "full_planned_seconds": 60,
+      "physics_sha256": "0c2f9b323298b006ac00d40b779e4493b302cc8037de831f7477b7d4ecf3560b",
+      "joint_state_sha256": "c32c6e3b661f3bfa87aa794d7127ad18cfdc53cbcd6d96f6bd98ddedfcf9dd42",
+      "plant_distribution": "Provenance digests only. Recreate plant inputs from the author's pinned installation."
+    },
+    "windows-adaptive-parking-world-gravity-60s": {
+      "model": "author-model.json",
+      "seconds": 60,
+      "parking": true,
+      "receipt": "20261129T014140Z-1cfff82796",
+      "archive_sha256": "9d2a52e8f1370d17d38b8834ab61604af6ff6f29a891b3c92c436a4b3bc39dad",
+      "model_sha256": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+      "record_kind": "complete_course",
+      "full_planned_seconds": 60,
+      "physics_sha256": "6e075f4cff9f8a456dbdd68cdadd260d56aede3fd2da5af527599d32a3c48eb3",
+      "joint_state_sha256": "f6b69ea93d5806d4a05f1763fe4c9bc5299b37e703b09501eb3b04c523f5c707",
+      "plant_distribution": "Provenance digests only. Recreate plant inputs from the author's pinned installation."
+    },
+    "qnx-travel-world-gravity-60s": {
+      "model": "../../native/travel/model.json",
+      "seconds": 60,
+      "parking": false,
+      "receipt": "20261129T012254Z-c5c81d00c7",
+      "archive_sha256": "6aef6700e811abae0c04ae6b83313da8f112f4470cc3e4417327e34810c92ee9",
+      "model_sha256": "01bcbb392d2ab9e7961253a31fa942c094357c20c5efc694557c2539221e7ead",
+      "record_kind": "complete_course",
+      "full_planned_seconds": 60,
+      "physics_sha256": "f53943abdb44cfca213da4aa9f76eee500a67eb8fd43771c18a18299ca3afef2",
+      "joint_state_sha256": "92da2cef210548877bbffdc01c370e0f73d06539d8427816dcf6b8b35de4260f",
+      "plant_distribution": "Provenance digests only. Recreate plant inputs from the author's pinned installation."
+    }
+  }
+}

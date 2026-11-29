@@ -1,0 +1,57 @@
+{
+  "source_zip_sha256": "0a0a34887d1a4f5eecd8a48501631e75201a4f3c189b4a4cf23fdd7d2f403a88",
+  "method": "Clean extraction, verified pinned upstream download, QNX SDP x86-64 SDK build",
+  "verified_zip_payload_files": 116,
+  "release_inputs": {
+    "build-qnx.cmd": "883d50a167d60f3f916b5bb47fa02d8d1d951b06bc2ed375c325599d526f21d9",
+    "fetch_inputs.py": "d968ef6b591b1cf46767db23634982729dd4fc54ef68905553cbd38682b836e7",
+    "model/adaptive-park.json": "58bb9647d461afa2859c14c924d1dd30e23f611cde178e167e729474d4b4d618",
+    "model/harmonic_robot.hpp": "86836c21fe2d0f1aeed97e86104929eafb840760e56495ece9a72bdf727571ad",
+    "model/model.json": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+    "native/adaptive_control.cpp": "09a24689625d953ba79347fa1ef95fd178d80883d2cc1e6e4c88186323db1b2e",
+    "native/guest_stdio.hpp": "15638e61589299ba1d1f96dea4bcf02bf30cca2b4e17d605e63f795875f71e0c",
+    "native/harmonic_hold.hpp": "fb00e230820e0c4ed6756cfbe61a376ea2974f8f2d32e37d003a36e4e3c2c3ec",
+    "native/orbit_control.cpp": "f57ee1d2b56e2ee269b207bbdfd6f3d50283a13c0d23894656f2e1d0302ba2ee",
+    "native/reserve/harmonic_hold.hpp": "f60c37081bd09d3cd357d563ab08b3f5d093d78278f9c8a354f1f23bbff0353c",
+    "native/reserve/orbit_control.cpp": "7fd563ce18cb10183e46a0cc04eb84a75cc30effac3121cdd927dbbf7287c257",
+    "native/reserve/periodic-reserve.json": "42fa6fb4a75fd94354273481f6b361407ed5799d339be60b7d7500a3b94995ff",
+    "native/reserve/reserve_periodic.hpp": "ddd600cea758f230c4ca2458b6b6a37e55e52c5daae074e0493d87bbbb3576a1"
+  },
+  "upstream": {
+    "urdf": "https://raw.githubusercontent.com/ddebenedittis/optimal_control_temperature_constraints/fc83c519defbb95b53f2a2bc159b32d7bc8a9f21/src/robot/arm_description/urdf/arm.urdf",
+    "quadprog": "https://files.pythonhosted.org/packages/0d/dc/7c435d10d5d2cfaf74b9c737b71b45be3fac74decac38c498f981e5f24ad/quadprog-0.1.12.tar.gz",
+    "hypot": "https://raw.githubusercontent.com/indigobio/core-math-binary64/2c6f4d95cdf0bce9218a25c466d4437cc1864ad1/src/hypot/hypot.c",
+    "sha256": {
+      "arm.urdf": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+      "original-hypot.c": "71d47330651a699e1b2791d7654cd4683f55b203bcc425b5b48f2fa2a5b379d0",
+      "portable-norm.c": "b1c113bdfa56af23f008d95ab0e6fc0db5d7dafddd83e8da658123d55afd3fea",
+      "LICENSE": "c03cea027b4b40e4402fabd08557736727ec3d5bc54ad64ab6472de432198cad",
+      "quadprog/linear-algebra.c": "27f943602e02c15ef2ccd55e83cd3b22b92ff93c15420d0ef90f552db54abdff",
+      "quadprog/qr-update.c": "325a824a29d598439410cfe7ce60323f2bdeb1ab32b4ea7619f6788ae07f164f",
+      "quadprog/solve.QP.c": "6b48863b75cb61f0caf7b6ea9225a3910bcc1c69900d5379550664825800b23b"
+    }
+  },
+  "products": {
+    "orbit_control": {
+      "actual_sha256": "45069f9f07af79fc4bad08f84688da35402e0454579a550432e518e945ae1966",
+      "tape_binary_sha256": "45069f9f07af79fc4bad08f84688da35402e0454579a550432e518e945ae1966",
+      "exact_match": true,
+      "bytes": 55840,
+      "elf64_x86_64": true
+    },
+    "adaptive_control": {
+      "actual_sha256": "1d47a90af248e678fb1eb6e61c109e8a1a234598ff1cf734101528c7c8d63817",
+      "tape_binary_sha256": "1d47a90af248e678fb1eb6e61c109e8a1a234598ff1cf734101528c7c8d63817",
+      "exact_match": true,
+      "bytes": 55992,
+      "elf64_x86_64": true
+    },
+    "reserve_control": {
+      "actual_sha256": "cc47c6025e6c84b48f711dc2ae8b6624c232ac2c0c2467d41e838b1705efaf5e",
+      "tape_binary_sha256": "cc47c6025e6c84b48f711dc2ae8b6624c232ac2c0c2467d41e838b1705efaf5e",
+      "exact_match": true,
+      "bytes": 60656,
+      "elf64_x86_64": true
+    }
+  }
+}

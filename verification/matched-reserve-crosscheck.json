@@ -1,0 +1,97 @@
+{
+  "qnx": {
+    "compressed_sha256": "9c0d1dd3094aa39ebae98da64d7a59228e31d8f51331e40c444d187c98df8990",
+    "physical_bytes_sha256": "fde2e35e027b3a4d3b80f37ac4bb652f9154463d1c3da69e11e16534c65b1f83",
+    "runtime": {
+      "guest": "QNX 8.0.0 x86pc",
+      "sha256": "cc47c6025e6c84b48f711dc2ae8b6624c232ac2c0c2467d41e838b1705efaf5e",
+      "source_stage": "/tmp/kic-acceleration-audit-v38",
+      "course_stage": "/tmp/kic-qnx-periodic-4b93e699292049c09914095c1d4aa4be",
+      "members": {
+        "orbit_course.py": "6e3c08eca72e6f795b2dbd3505e4c315d0b3f33168805ed4bfa05d204f307a59",
+        "orbit_ros.py": "086c299b26dc5fb288b65cb7a4e9edafdb71014d7e6e711a2aa5052169f1b2b5",
+        "orbit_client.py": "6733080791903b227d3b5802372a31ef236eb5e10d16da7b07437a68fb81a1e4",
+        "moving_plant.py": "2112e8cd1e36d9c43ced060bd9fc03e82e9815e3254bde4ae1a7fc5a038fe54f",
+        "tsid_controller.py": "4617bdaf65d6150d6619dab77f243f48a1a1a6a2757838071d288e97c21e2ed2",
+        "manifest.json": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7"
+      }
+    },
+    "decisions": 120000,
+    "physics_ticks": 300000,
+    "whole_rmse_mm": 2.3047616474912376,
+    "last_second_rmse_mm": 0.14987583672194044,
+    "peak_heat_c": 34.995636652101204,
+    "peak_speed_rad_s": 1.999555951349441,
+    "joint_travel_rad": [
+      210.46080309265193,
+      355.13702092099845,
+      108.1015620825532
+    ],
+    "aggregate_travel_rad": 673.6993860962035,
+    "temperature_ms": 0,
+    "speed_ms": 0,
+    "clipping_ms": 0,
+    "heat_at_or_above_34p99_ms": 293
+  },
+  "windows": {
+    "compressed_sha256": "28043366f4a42bb59f3bcf22087f052cca1b4cf9f65f115b0430cdff3e2c8c5b",
+    "physical_bytes_sha256": "7463c790e3a9ef9757887cea922ca4c952fb54ddc596a1f650b013359212dfb9",
+    "runtime": {
+      "guest": "Windows host",
+      "sha256": "3f513042b7d4c59a8cc37fe016f5bd8687141847cb59a17949e8bcd57163ec64",
+      "source_stage": "/tmp/kic-acceleration-audit-v38",
+      "course_stage": "/tmp/kic-qnx-periodic-efaaceb0f34741bcbc35333770cfcafd",
+      "members": {
+        "orbit_course.py": "6e3c08eca72e6f795b2dbd3505e4c315d0b3f33168805ed4bfa05d204f307a59",
+        "orbit_ros.py": "086c299b26dc5fb288b65cb7a4e9edafdb71014d7e6e711a2aa5052169f1b2b5",
+        "orbit_client.py": "6733080791903b227d3b5802372a31ef236eb5e10d16da7b07437a68fb81a1e4",
+        "moving_plant.py": "2112e8cd1e36d9c43ced060bd9fc03e82e9815e3254bde4ae1a7fc5a038fe54f",
+        "tsid_controller.py": "4617bdaf65d6150d6619dab77f243f48a1a1a6a2757838071d288e97c21e2ed2",
+        "manifest.json": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7"
+      }
+    },
+    "decisions": 120000,
+    "physics_ticks": 300000,
+    "whole_rmse_mm": 2.3047616474912376,
+    "last_second_rmse_mm": 0.1498758367219415,
+    "peak_heat_c": 34.995636652101204,
+    "peak_speed_rad_s": 1.999555951349441,
+    "joint_travel_rad": [
+      210.4608030926521,
+      355.13702092099845,
+      108.1015620825532
+    ],
+    "aggregate_travel_rad": 673.6993860962037,
+    "temperature_ms": 0,
+    "speed_ms": 0,
+    "clipping_ms": 0,
+    "heat_at_or_above_34p99_ms": 293
+  },
+  "physical_state_bytes_identical": false,
+  "largest_absolute_column_difference": [
+    1.1102230246251565e-16,
+    4.440892098500626e-16,
+    2.220446049250313e-16,
+    7.216449660063518e-16,
+    2.4424906541753444e-15,
+    1.5543122344752192e-15,
+    2.6645352591003757e-15,
+    1.2906342661267445e-15,
+    1.0408340855860843e-16,
+    2.6645352591003757e-15,
+    1.2906342661267445e-15,
+    1.0408340855860843e-16,
+    1.4210854715202004e-14,
+    7.105427357601002e-15,
+    0.0,
+    2.7755575615628914e-16,
+    0.0,
+    1.6653345369377348e-16,
+    0.0,
+    0.0,
+    0.0,
+    1.0658141036401503e-14,
+    0.0,
+    0.0
+  ]
+}

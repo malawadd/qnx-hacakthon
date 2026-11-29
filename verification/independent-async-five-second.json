@@ -1,0 +1,152 @@
+{
+  "canonical": {
+    "requested_s": 5,
+    "scored_physics_ticks": 5000,
+    "complete_contiguous_requested_horizon": true,
+    "field_clock_origin_ns": 1000000,
+    "first_and_last_scored_physics_clock_ns": [
+      2000000,
+      5001000000
+    ],
+    "first_scored_post_step_q_rad": [
+      -0.5999596573243438,
+      0.5999221051703032,
+      0.6000195590606698
+    ],
+    "whole_course_tool_rmse_mm": 37.91739543869434,
+    "peak_tool_error_mm": 68.26161549745868,
+    "last_recorded_second_rmse_mm": 41.70021677768313,
+    "maximum_joint_speed_rad_s": 2.6650952170986573,
+    "maximum_actuator_boundary_effort_nm": 1.1698586792573828,
+    "total_absolute_joint_travel_rad": 11.991530114934461,
+    "delivered_effort_thermal_model_peak_c": 28.15138601497649,
+    "delivered_effort_thermal_model_first_cap_crossing_s": null,
+    "observed_thermal_topic_peak_at_control_callbacks_c": 25.276932931085543,
+    "first_received_thermal_topic_cap_crossing_at_control_callbacks_s": null,
+    "joint_effort_source": "Gazebo JointForceCmd before each signed DART physics step",
+    "physics_ticks_with_full_engine_reaction_and_wrench_channels": [
+      0,
+      5000
+    ],
+    "over_temperature_ms": 0,
+    "over_speed_ms": 365,
+    "over_effort_ms": 0,
+    "over_position_ms": 0,
+    "source_control_callbacks": 100,
+    "expected_control_callbacks_over_full_window": 2000,
+    "first_command_elapsed_ms": 3,
+    "last_command_elapsed_ms": 439,
+    "last_measured_actuator_effort_change_ms": 547,
+    "scored_physics_ms_after_final_recorded_controller_callback": 4561,
+    "scored_physics_ms_since_last_actuator_effort_change": 4453,
+    "longest_constant_actuator_effort_ms": 4454,
+    "longest_constant_actuator_effort_start_ms": 547,
+    "first_actuator_effort_change_after_longest_hold_ms": null,
+    "max_sim_command_gap_ms": 21,
+    "max_sim_command_gap_endpoints_ms": [
+      218,
+      239
+    ],
+    "max_joint_state_age_ms": 22.0,
+    "max_thermal_receipt_age_ms": 21.0,
+    "reported_thermal_state": "Fitted source observer on the asynchronous ROS effort command topic",
+    "source_observer_publications": {
+      "publication_count": 267,
+      "peak_published_c": 25.277574253253714,
+      "first_published_cap_crossing_s": null,
+      "last_published_sim_ns": 440000000,
+      "publication_tape_was_live": false,
+      "incomplete_member_or_row_encountered": false
+    },
+    "native_platform": "QNX 8.0.0 x86pc",
+    "native_sha256": "45069f9f07af79fc4bad08f84688da35402e0454579a550432e518e945ae1966",
+    "gazebo_reported_controller_completion": false,
+    "native_wire_request_count": 101,
+    "native_wire_reply_count": 101,
+    "native_wire_operations": {
+      "5": 1,
+      "15": 1,
+      "4": 99
+    },
+    "successful_native_motion_replies": 100,
+    "successful_native_motion_replies_recorded_as_ros_commands": 100,
+    "maximum_native_compute_ns": 131256935,
+    "median_native_compute_ns": 159387.5,
+    "observed_gazebo_ros_clock_ns": 440000000
+  },
+  "delay_speed_guard": {
+    "requested_s": 5,
+    "scored_physics_ticks": 5000,
+    "complete_contiguous_requested_horizon": true,
+    "field_clock_origin_ns": 1000000,
+    "first_and_last_scored_physics_clock_ns": [
+      2000000,
+      5001000000
+    ],
+    "first_scored_post_step_q_rad": [
+      -0.5999596573243438,
+      0.5999221051703032,
+      0.6000195590606698
+    ],
+    "whole_course_tool_rmse_mm": 41.915165069185306,
+    "peak_tool_error_mm": 148.7460225392902,
+    "last_recorded_second_rmse_mm": 1.4407839324209066,
+    "maximum_joint_speed_rad_s": 8.434147071945794,
+    "maximum_actuator_boundary_effort_nm": 2.7,
+    "total_absolute_joint_travel_rad": 10.438789129809441,
+    "delivered_effort_thermal_model_peak_c": 27.227990336021314,
+    "delivered_effort_thermal_model_first_cap_crossing_s": null,
+    "observed_thermal_topic_peak_at_control_callbacks_c": 26.585365276081106,
+    "first_received_thermal_topic_cap_crossing_at_control_callbacks_s": null,
+    "joint_effort_source": "Gazebo JointForceCmd before each signed DART physics step",
+    "physics_ticks_with_full_engine_reaction_and_wrench_channels": [
+      0,
+      5000
+    ],
+    "over_temperature_ms": 0,
+    "over_speed_ms": 181,
+    "over_effort_ms": 0,
+    "over_position_ms": 0,
+    "source_control_callbacks": 1408,
+    "expected_control_callbacks_over_full_window": 2000,
+    "first_command_elapsed_ms": 2,
+    "last_command_elapsed_ms": 4999,
+    "last_measured_actuator_effort_change_ms": 4982,
+    "scored_physics_ms_after_final_recorded_controller_callback": 1,
+    "scored_physics_ms_since_last_actuator_effort_change": 18,
+    "longest_constant_actuator_effort_ms": 163,
+    "longest_constant_actuator_effort_start_ms": 1,
+    "first_actuator_effort_change_after_longest_hold_ms": 164,
+    "max_sim_command_gap_ms": 24,
+    "max_sim_command_gap_endpoints_ms": [
+      544,
+      568
+    ],
+    "max_joint_state_age_ms": 24.0,
+    "max_thermal_receipt_age_ms": 22.0,
+    "reported_thermal_state": "Fitted source observer on the asynchronous ROS effort command topic",
+    "source_observer_publications": {
+      "publication_count": 3636,
+      "peak_published_c": 26.586449843272355,
+      "first_published_cap_crossing_s": null,
+      "last_published_sim_ns": 5001000000,
+      "publication_tape_was_live": false,
+      "incomplete_member_or_row_encountered": false
+    },
+    "native_platform": "QNX 8.0.0 x86pc",
+    "native_sha256": "758762c99e5cd7c276ae245861d5ae931d85f94c1bd8718a66f410aab5ab1d23",
+    "gazebo_reported_controller_completion": true,
+    "native_wire_request_count": 1409,
+    "native_wire_reply_count": 1409,
+    "native_wire_operations": {
+      "5": 1,
+      "15": 1,
+      "4": 1407
+    },
+    "successful_native_motion_replies": 1408,
+    "successful_native_motion_replies_recorded_as_ros_commands": 1408,
+    "maximum_native_compute_ns": 555210856,
+    "median_native_compute_ns": 394706.0,
+    "observed_gazebo_ros_clock_ns": 5004000000
+  }
+}

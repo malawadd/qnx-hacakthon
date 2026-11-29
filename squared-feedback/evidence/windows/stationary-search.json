@@ -1,0 +1,4495 @@
+{
+  "urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+  "original_square_model_sha256": "5911046a61c1d23315c40d3d9d7b3969e527e44a5d90d97a0170203807de2251",
+  "cases": [
+    {
+      "case": "60s-constant-posture-bound",
+      "seconds": 60,
+      "modeled_initial_reserve_c": 0.0,
+      "modeled_cap_reserve_c": 0.0,
+      "allowed_stationary_torque_nm": 0.2526312510735199,
+      "best": {
+        "start_index": 14,
+        "optimization_success": true,
+        "message": "Optimization terminated successfully",
+        "q_rad": [
+          -0.008823622308856043,
+          -0.7249281805042632,
+          1.6611381776998528
+        ],
+        "tip_xz_m": [
+          0.21309839510657078,
+          -0.44508551543560104
+        ],
+        "torque_nm": [
+          -0.2526312510732054,
+          -0.2526312510736182,
+          0.02434472721674162
+        ],
+        "mechanical_distance_mm": 4.202404845153131,
+        "sampled_feasible": true
+      },
+      "attempts": [
+        {
+          "start_index": 0,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309168423,
+            -0.7249281805336156,
+            1.6611381782619337
+          ],
+          "tip_xz_m": [
+            0.2130983951630136,
+            -0.44508551535089336
+          ],
+          "torque_nm": [
+            -0.2526312510735183,
+            -0.25263125107352036,
+            0.024344727226465676
+          ],
+          "mechanical_distance_mm": 4.202404845160138,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 1,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.00882362230917598,
+            -0.7249281805157302,
+            1.6611381779265246
+          ],
+          "tip_xz_m": [
+            0.2130983951293407,
+            -0.44508551540143604
+          ],
+          "torque_nm": [
+            -0.2526312510735263,
+            -0.2526312510735184,
+            0.024344727220666287
+          ],
+          "mechanical_distance_mm": 4.202404845160067,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 2,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.00882362230916999,
+            -0.7249281805279187,
+            1.6611381781550727
+          ],
+          "tip_xz_m": [
+            0.21309839515228549,
+            -0.4450855153669962
+          ],
+          "torque_nm": [
+            -0.2526312510735199,
+            -0.25263125107351997,
+            0.024344727224617987
+          ],
+          "mechanical_distance_mm": 4.202404845160144,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 3,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309161533,
+            -0.7249281805351784,
+            1.661138178291012
+          ],
+          "tip_xz_m": [
+            0.21309839516593254,
+            -0.44508551534651164
+          ],
+          "torque_nm": [
+            -0.2526312510735114,
+            -0.2526312510735226,
+            0.024344727226968347
+          ],
+          "mechanical_distance_mm": 4.202404845159915,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 4,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15311417401269614,
+            2.6162989868483013,
+            -2.660416097887812
+          ],
+          "tip_xz_m": [
+            0.24302568489909865,
+            -0.22616477399407844
+          ],
+          "torque_nm": [
+            0.06354101374866071,
+            0.25263126394672,
+            -0.005970744262569685
+          ],
+          "mechanical_distance_mm": 219.15462914157803,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 5,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.921178234386375,
+            -3.0023224261971615,
+            0.06347653303279271
+          ],
+          "tip_xz_m": [
+            0.21278330309848165,
+            -0.1939418578155879
+          ],
+          "torque_nm": [
+            0.25263125113247986,
+            -0.023547708900681377,
+            -0.0005448215028291624
+          ],
+          "mechanical_distance_mm": 248.83400046925865,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 6,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.863101284892221,
+            -3.1415919999432016,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.24223191730103918,
+            0.18267957415930922
+          ],
+          "torque_nm": [
+            0.25263126214892223,
+            -0.09771038084913305,
+            0.008373360894286122
+          ],
+          "mechanical_distance_mm": 626.2857301793503,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 7,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.008823621399403243,
+            0.6786611018216353,
+            -1.442306272819248
+          ],
+          "tip_xz_m": [
+            0.17368462357911918,
+            -0.47501396883389235
+          ],
+          "torque_nm": [
+            0.25263125275875653,
+            0.2526312515623759,
+            -0.02124530880724639
+          ],
+          "mechanical_distance_mm": 48.27628177090714,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 8,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.00882362177393495,
+            0.6786612336770256,
+            -1.4423083929319178
+          ],
+          "tip_xz_m": [
+            0.17368437248646457,
+            -0.47501368962645985
+          ],
+          "torque_nm": [
+            0.25263125194057473,
+            0.2526312512367187,
+            -0.02124535214281019
+          ],
+          "mechanical_distance_mm": 48.27628201170654,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 9,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309166793,
+            -0.7249281806538763,
+            1.6611381805188243
+          ],
+          "tip_xz_m": [
+            0.21309839538959094,
+            -0.4450855150108019
+          ],
+          "torque_nm": [
+            -0.2526312510735166,
+            -0.25263125107352086,
+            0.024344727265489145
+          ],
+          "mechanical_distance_mm": 4.202404845160002,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 10,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9211782041470524,
+            -3.002322497417465,
+            0.06347677944995826
+          ],
+          "tip_xz_m": [
+            0.21278331702868736,
+            -0.1939418579957895
+          ],
+          "torque_nm": [
+            0.2526312511995142,
+            -0.0235477477127365,
+            -0.0005448170918706828
+          ],
+          "mechanical_distance_mm": 248.83400046721965,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 11,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -3.141591999999998,
+            -3.1106256940681307,
+            -3.080979256244918e-09
+          ],
+          "tip_xz_m": [
+            0.2017656874493844,
+            -0.1898178058973594
+          ],
+          "torque_nm": [
+            0.014133547690179974,
+            0.02573768118832882,
+            0.0009351772203495788
+          ],
+          "mechanical_distance_mm": 253.05903472284814,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 12,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15311395246859832,
+            2.6162987847941843,
+            -2.660416050247024
+          ],
+          "tip_xz_m": [
+            0.2430257361244597,
+            -0.2261647805894956
+          ],
+          "torque_nm": [
+            0.0635412974506346,
+            0.2526312593366821,
+            -0.005970742259202393
+          ],
+          "mechanical_distance_mm": 219.15463043602026,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 13,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044242418937876754,
+            3.141592,
+            3.1415919999998363
+          ],
+          "tip_xz_m": [
+            0.19840319348087251,
+            -0.18981408361681748
+          ],
+          "torque_nm": [
+            0.04063637011369206,
+            -0.029114899389100574,
+            0.0013388605094145861
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 14,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622308856043,
+            -0.7249281805042632,
+            1.6611381776998528
+          ],
+          "tip_xz_m": [
+            0.21309839510657078,
+            -0.44508551543560104
+          ],
+          "torque_nm": [
+            -0.2526312510732054,
+            -0.2526312510736182,
+            0.02434472721674162
+          ],
+          "mechanical_distance_mm": 4.202404845153131,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 15,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.7384082100099487,
+            2.8240668359101755,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.26454629832869125,
+            0.17476516855127794
+          ],
+          "torque_nm": [
+            0.25263146371329886,
+            -0.2526311351207281,
+            0.02008944146807284
+          ],
+          "mechanical_distance_mm": 619.9602936217516,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 16,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -3.141592,
+            0.5891427937918369,
+            2.737424057819602
+          ],
+          "tip_xz_m": [
+            0.11937169636432529,
+            0.1612104495819002
+          ],
+          "torque_nm": [
+            -0.25263108944201657,
+            -0.24102695594387066,
+            0.0055904837110871035
+          ],
+          "mechanical_distance_mm": 610.6686659153947,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 17,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424239457993458,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840318885742306,
+            -0.18981408382150053
+          ],
+          "torque_nm": [
+            0.040636347751881005,
+            -0.029114889764310484,
+            0.001338859768822966
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 18,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.756055533129743,
+            -1.0531192210059765,
+            -2.548834737445555
+          ],
+          "tip_xz_m": [
+            0.22197276337492955,
+            0.13579593680708685
+          ],
+          "torque_nm": [
+            -0.2526312221078517,
+            0.25263128141744257,
+            -0.0022822188554491676
+          ],
+          "mechanical_distance_mm": 578.6837086201217,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 19,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.9003873713633133,
+            3.0380284266338413,
+            -0.047150855107042734
+          ],
+          "tip_xz_m": [
+            0.18785308140374407,
+            -0.1929260379147111
+          ],
+          "torque_nm": [
+            -0.25263125281766186,
+            0.07275191186462754,
+            0.0027431185298866976
+          ],
+          "mechanical_distance_mm": 250.77428064306244,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 20,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309172973,
+            -0.724928180525716,
+            1.6611381781138297
+          ],
+          "tip_xz_m": [
+            0.2130983951481449,
+            -0.44508551537321106
+          ],
+          "torque_nm": [
+            -0.252631251073523,
+            -0.25263125107351914,
+            0.024344727223904895
+          ],
+          "mechanical_distance_mm": 4.202404845160078,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 21,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.921178230022787,
+            -3.0023224311879253,
+            0.06347654955259054
+          ],
+          "tip_xz_m": [
+            0.2127833034972488,
+            -0.19394185787684398
+          ],
+          "torque_nm": [
+            0.25263125297577566,
+            -0.023547712667707565,
+            -0.0005448212847895601
+          ],
+          "mechanical_distance_mm": 248.83400041310722,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 22,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.921178233741574,
+            -3.0023224268840867,
+            0.06347653189775543
+          ],
+          "tip_xz_m": [
+            0.21278330249722255,
+            -0.1939418578135839
+          ],
+          "torque_nm": [
+            0.2526312513191158,
+            -0.02354770954307464,
+            -0.0005448215778910854
+          ],
+          "mechanical_distance_mm": 248.83400046357323,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 23,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.73840822830014,
+            1.0652793949034356,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.26454648637794953,
+            0.1747651643082403
+          ],
+          "torque_nm": [
+            0.2526313429339211,
+            -0.2526312336939579,
+            0.018704419373002417
+          ],
+          "mechanical_distance_mm": 619.9603060616829,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 24,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044241091422336065,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.19840318962085296,
+            -0.189814083787703
+          ],
+          "torque_nm": [
+            0.04063467461374932,
+            -0.029114851609119138,
+            0.0013388996355478391
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 25,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15311382794866593,
+            2.616298672766897,
+            -2.660416119267605
+          ],
+          "tip_xz_m": [
+            0.24302574712635472,
+            -0.22616478060366554
+          ],
+          "torque_nm": [
+            0.06354145357180477,
+            0.25263125341068665,
+            -0.005970743946151899
+          ],
+          "mechanical_distance_mm": 219.1546320999853,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 26,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424240816963555,
+            3.141592,
+            3.1415919999997644
+          ],
+          "tip_xz_m": [
+            0.19840319143689483,
+            -0.18981408370730568
+          ],
+          "torque_nm": [
+            0.040636360227902894,
+            -0.029114895134145283,
+            0.0013388601820069307
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 27,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044242406570226704,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319113334945,
+            -0.18981408372074385
+          ],
+          "torque_nm": [
+            0.04063635875957239,
+            -0.029114894502148395,
+            0.0013388601333845316
+          ],
+          "mechanical_distance_mm": 253.18917295640108,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 28,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15311386953932296,
+            2.6162986339192895,
+            -2.6604161166044853
+          ],
+          "tip_xz_m": [
+            0.24302573672492928,
+            -0.2261647860938457
+          ],
+          "torque_nm": [
+            0.06354142442030489,
+            0.2526312783842412,
+            -0.00597074626717669
+          ],
+          "mechanical_distance_mm": 219.1546250876473,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 29,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.00882362230920715,
+            -0.7249281805267525,
+            1.6611381781341812
+          ],
+          "tip_xz_m": [
+            0.21309839515018508,
+            -0.4450855153701439
+          ],
+          "torque_nm": [
+            -0.2526312510735633,
+            -0.2526312510735145,
+            0.024344727224257044
+          ],
+          "mechanical_distance_mm": 4.202404845157379,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 30,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -3.1415919994326926,
+            0.5891432532824288,
+            2.737423571961988
+          ],
+          "tip_xz_m": [
+            0.11937161876323947,
+            0.161210400110467
+          ],
+          "torque_nm": [
+            -0.2526312511202199,
+            -0.24102711687607037,
+            0.005590482939254473
+          ],
+          "mechanical_distance_mm": 610.6686284529181,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 31,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15311416296947766,
+            2.616298809053703,
+            -2.6604158090672394
+          ],
+          "tip_xz_m": [
+            0.24302573438359906,
+            -0.2261647987415561
+          ],
+          "torque_nm": [
+            0.0635410883455429,
+            0.2526313241722309,
+            -0.005970740619688287
+          ],
+          "mechanical_distance_mm": 219.15461223081198,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 32,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424240620433815,
+            3.141592,
+            3.141591999987663
+          ],
+          "tip_xz_m": [
+            0.19840319106155688,
+            -0.18981408372392214
+          ],
+          "torque_nm": [
+            0.04063635842329306,
+            -0.029114894357946616,
+            0.00133886012188469
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 33,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.7384061249649556,
+            1.0652868810826375,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.2645468539669322,
+            0.1747650075123393
+          ],
+          "torque_nm": [
+            0.25263225363738123,
+            -0.25263287665174555,
+            0.01870454860411874
+          ],
+          "mechanical_distance_mm": 619.9601824613362,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 34,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424108535823166,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.19840318846980062,
+            -0.18981408383866083
+          ],
+          "torque_nm": [
+            0.04063466904659589,
+            -0.029114849212951967,
+            0.001338899451170426
+          ],
+          "mechanical_distance_mm": 253.18917295640108,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 35,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15311472849156585,
+            2.6162995853435036,
+            -2.660415532752224
+          ],
+          "tip_xz_m": [
+            0.2430256877643719,
+            -0.22616477535755447
+          ],
+          "torque_nm": [
+            0.06354029540661396,
+            0.2526312671897255,
+            -0.005970726083795384
+          ],
+          "mechanical_distance_mm": 219.1546282310537,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 36,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            3.141592,
+            3.1415919999933357,
+            0.04424334087919617
+          ],
+          "tip_xz_m": [
+            0.1984031202332137,
+            -0.18981408136181485
+          ],
+          "torque_nm": [
+            0.001339190522577216,
+            0.012941605092964624,
+            0.0013388885405905178
+          ],
+          "mechanical_distance_mm": 253.18917844875494,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 37,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            2.921178233343863,
+            -3.0023224287942036,
+            0.06347654164000253
+          ],
+          "tip_xz_m": [
+            0.2127833035462342,
+            -0.19394185781951828
+          ],
+          "torque_nm": [
+            0.2526312510735198,
+            -0.02354771030001254,
+            -0.0005448213516668028
+          ],
+          "mechanical_distance_mm": 248.8340004710547,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 38,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            0.20535792642679135,
+            -2.719132541390184,
+            2.754954989284691
+          ],
+          "tip_xz_m": [
+            0.16252339881330444,
+            -0.21673940395002353
+          ],
+          "torque_nm": [
+            0.026877733020288813,
+            -0.25263125969838796,
+            0.007262233181651891
+          ],
+          "mechanical_distance_mm": 230.8670333463201,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 39,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.7384080978912317,
+            1.0652792111027223,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.2645465091688972,
+            0.1747651545866949
+          ],
+          "torque_nm": [
+            0.25263159716721045,
+            -0.2526311377903128,
+            0.018704411829452924
+          ],
+          "mechanical_distance_mm": 619.9602983982941,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 40,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.756055122593887,
+            -1.1062478584859132,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.11854902628072418,
+            0.17605340253130464
+          ],
+          "torque_nm": [
+            -0.25263187650595803,
+            0.25263112545149763,
+            -0.020089472866453875
+          ],
+          "mechanical_distance_mm": 625.4717773055613,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 41,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.20535728479346396,
+            -2.7191318891304803,
+            2.754955392129259
+          ],
+          "tip_xz_m": [
+            0.16252335411623503,
+            -0.21673941123170343
+          ],
+          "torque_nm": [
+            0.02687691715066831,
+            -0.2526312510735182,
+            0.007262245401798456
+          ],
+          "mechanical_distance_mm": 230.8670353321301,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 42,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.921178231999116,
+            -3.0023224282640264,
+            0.06347653393016017
+          ],
+          "tip_xz_m": [
+            0.2127833020219102,
+            -0.19394185783422124
+          ],
+          "torque_nm": [
+            0.25263125219606997,
+            -0.023547710906420997,
+            -0.0005448216110588154
+          ],
+          "mechanical_distance_mm": 248.83400043685901,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 43,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.756055537204968,
+            -1.0531191545709324,
+            -2.548834953277628
+          ],
+          "tip_xz_m": [
+            0.22197272570947923,
+            0.13579594661327704
+          ],
+          "torque_nm": [
+            -0.2526312431512461,
+            0.2526312554263114,
+            -0.002282223513101828
+          ],
+          "mechanical_distance_mm": 578.6837176188212,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 44,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044241093206049006,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.1984031899594267,
+            -0.18981408377271416
+          ],
+          "torque_nm": [
+            0.04063467625128757,
+            -0.029114852313934687,
+            0.001338899689781135
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 45,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424109908579087,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.1984031910754846,
+            -0.18981408372330558
+          ],
+          "torque_nm": [
+            0.040634681649186995,
+            -0.029114854637252826,
+            0.0013388998685530762
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 46,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.863101265810638,
+            -3.1415919999996715,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.24223192078685463,
+            0.18267957316264152
+          ],
+          "torque_nm": [
+            0.25263127898660487,
+            -0.09771038819763654,
+            0.008373361454258748
+          ],
+          "mechanical_distance_mm": 626.2857293656549,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 47,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.900387375130027,
+            3.038028423320749,
+            -0.047150853911457215
+          ],
+          "tip_xz_m": [
+            0.18785307965283257,
+            -0.1929260380293512
+          ],
+          "torque_nm": [
+            -0.25263125117618684,
+            0.07275190870674392,
+            0.0027431183515341114
+          ],
+          "mechanical_distance_mm": 250.77428068069923,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 48,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15311175942467178,
+            2.6162963633217275,
+            -2.6604175618378454
+          ],
+          "tip_xz_m": [
+            0.24302585752512587,
+            -0.2261648065923486
+          ],
+          "torque_nm": [
+            0.06354417700843956,
+            0.2526312849208378,
+            -0.005970794186169995
+          ],
+          "mechanical_distance_mm": 219.15462325299816,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 49,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.756055336175537,
+            -1.1062478583255457,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.11854906388250204,
+            0.17605341779191752
+          ],
+          "torque_nm": [
+            -0.25263155205534016,
+            0.2526311905923436,
+            -0.020089477745606814
+          ],
+          "mechanical_distance_mm": 625.4717869297929,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 50,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15311485035403785,
+            2.6162995222141583,
+            -2.6604147787709196
+          ],
+          "tip_xz_m": [
+            0.24302579825912718,
+            -0.22616481506796085
+          ],
+          "torque_nm": [
+            0.0635402165700776,
+            0.25263134694198075,
+            -0.0059707091035769355
+          ],
+          "mechanical_distance_mm": 219.15460583748356,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 51,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            3.141591999997008,
+            3.141592,
+            0.04424334258859808
+          ],
+          "tip_xz_m": [
+            0.1984031205596458,
+            -0.18981408134741945
+          ],
+          "torque_nm": [
+            0.0013391905801638806,
+            0.01294160514661648,
+            0.0013388885926760938
+          ],
+          "mechanical_distance_mm": 253.18917844869898,
+          "sampled_feasible": true
+        }
+      ]
+    },
+    {
+      "case": "60s-startup-reserved",
+      "seconds": 60,
+      "modeled_initial_reserve_c": 1.25,
+      "modeled_cap_reserve_c": 0.01,
+      "allowed_stationary_torque_nm": 0.2514474356360249,
+      "best": {
+        "start_index": 29,
+        "optimization_success": true,
+        "message": "Optimization terminated successfully",
+        "q_rad": [
+          -0.008823622309169516,
+          -0.721315375880354,
+          1.6580544008640683
+        ],
+        "tip_xz_m": [
+          0.21366929610547986,
+          -0.44546383699056896
+        ],
+        "torque_nm": [
+          -0.25144743563602434,
+          -0.251447435636025,
+          0.02435438598089385
+        ],
+        "mechanical_distance_mm": 4.887279068834163,
+        "sampled_feasible": true
+      },
+      "attempts": [
+        {
+          "start_index": 0,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309171011,
+            -0.7213153758860406,
+            1.6580544009712155
+          ],
+          "tip_xz_m": [
+            0.21366929611623114,
+            -0.44546383697441916
+          ],
+          "torque_nm": [
+            -0.25144743563602595,
+            -0.2514474356360247,
+            0.024354385982745592
+          ],
+          "mechanical_distance_mm": 4.887279068834103,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 1,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309174417,
+            -0.7213153759064016,
+            1.6580544013548044
+          ],
+          "tip_xz_m": [
+            0.21366929615472094,
+            -0.4454638369166027
+          ],
+          "torque_nm": [
+            -0.2514474356360298,
+            -0.251447435636024,
+            0.02435438598937485
+          ],
+          "mechanical_distance_mm": 4.887279068833942,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 2,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.008823622313770565,
+            -0.7213153759004647,
+            1.6580544012001126
+          ],
+          "tip_xz_m": [
+            0.21366929613656996,
+            -0.44546383694008507
+          ],
+          "torque_nm": [
+            -0.25144743564443633,
+            -0.2514474356383864,
+            0.024354385986576018
+          ],
+          "mechanical_distance_mm": 4.887279066737826,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 3,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309192536,
+            -0.7213153758863612,
+            1.6580544009780311
+          ],
+          "tip_xz_m": [
+            0.21366929611691599,
+            -0.4454638369733914
+          ],
+          "torque_nm": [
+            -0.2514474356360475,
+            -0.2514474356360179,
+            0.024354385982863744
+          ],
+          "mechanical_distance_mm": 4.887279068834645,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 4,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15222989657149788,
+            2.61899756291992,
+            -2.6628001205983365
+          ],
+          "tip_xz_m": [
+            0.24288436036999334,
+            -0.2258085733975038
+          ],
+          "torque_nm": [
+            0.06351024201929234,
+            0.2514496416561414,
+            -0.005934963563388743
+          ],
+          "mechanical_distance_mm": 219.48519400686206,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 5,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9222794408591017,
+            -3.0028965432193173,
+            0.06320043660439167
+          ],
+          "tip_xz_m": [
+            0.2127266115657704,
+            -0.19390515325420693
+          ],
+          "torque_nm": [
+            0.2514474356648261,
+            -0.023315521745441225,
+            -0.0005371839402861389
+          ],
+          "mechanical_distance_mm": 248.8699835884471,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 6,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.864440870000351,
+            -3.1415919999723307,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.24198715567235124,
+            0.18274937932881707
+          ],
+          "torque_nm": [
+            0.25144745712098626,
+            -0.09719592827950525,
+            0.008334157609715268
+          ],
+          "mechanical_distance_mm": 626.3427370481863,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 7,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309164907,
+            0.6750224150564126,
+            -1.4382877399384786
+          ],
+          "tip_xz_m": [
+            0.17319357570371516,
+            -0.4754925712937597
+          ],
+          "torque_nm": [
+            0.25144743563603045,
+            0.25144743563602373,
+            -0.02123702981386047
+          ],
+          "mechanical_distance_mm": 48.96142273434958,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 8,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.008823621995002152,
+            0.6750223946627641,
+            -1.4382874047356127
+          ],
+          "tip_xz_m": [
+            0.17319361566068853,
+            -0.47549261542173343
+          ],
+          "torque_nm": [
+            0.2514474363304238,
+            0.2514474359172802,
+            -0.02123702294425255
+          ],
+          "mechanical_distance_mm": 48.9614225278334,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 9,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309173117,
+            -0.7213153758960601,
+            1.6580544011599634
+          ],
+          "tip_xz_m": [
+            0.21366929613516997,
+            -0.44546383694597014
+          ],
+          "torque_nm": [
+            -0.25144743563602884,
+            -0.2514474356360248,
+            0.02435438598600755
+          ],
+          "mechanical_distance_mm": 4.88727906883372,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 10,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9222794340361986,
+            -3.002896551970609,
+            0.0632004471273508
+          ],
+          "tip_xz_m": [
+            0.21272660892199494,
+            -0.19390515328123023
+          ],
+          "torque_nm": [
+            0.2514474376505035,
+            -0.02331552853412864,
+            -0.0005371840939924602
+          ],
+          "mechanical_distance_mm": 248.86998352822292,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 11,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -3.141592,
+            -3.110625707040924,
+            7.953448625851021e-09
+          ],
+          "tip_xz_m": [
+            0.20176568461762256,
+            -0.18981780598508033
+          ],
+          "torque_nm": [
+            0.014133542105962668,
+            0.025737675604108595,
+            0.0009351771613848108
+          ],
+          "mechanical_distance_mm": 253.0590347228482,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 12,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15223149428780147,
+            2.618994798042099,
+            -2.6627976401701985
+          ],
+          "tip_xz_m": [
+            0.24288435676433395,
+            -0.2258089755691332
+          ],
+          "torque_nm": [
+            0.06350959070236817,
+            0.2514510698337803,
+            -0.005935019745833768
+          ],
+          "mechanical_distance_mm": 219.48479593942213,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 13,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424240336370686,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319052470684,
+            -0.18981408374768885
+          ],
+          "torque_nm": [
+            0.04063635581582577,
+            -0.029114893235125883,
+            0.0013388600358911816
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 14,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309045395,
+            -0.721315375906845,
+            1.658054401358763
+          ],
+          "tip_xz_m": [
+            0.21366929615511604,
+            -0.4454638369160089
+          ],
+          "torque_nm": [
+            -0.25144743563589594,
+            -0.2514474356360598,
+            0.024354385989441358
+          ],
+          "mechanical_distance_mm": 4.887279068833767,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 15,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.7403570756225504,
+            2.8259898295135475,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.2642055629937026,
+            0.17491011711110083
+          ],
+          "torque_nm": [
+            0.2514480519979118,
+            -0.2514474682095251,
+            0.020000774077080664
+          ],
+          "mechanical_distance_mm": 620.0745734852968,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 16,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -3.1415919999178543,
+            0.5856655397035172,
+            2.7399242819214624
+          ],
+          "tip_xz_m": [
+            0.1197391470398703,
+            0.1615425457740218
+          ],
+          "torque_nm": [
+            -0.25144829309839695,
+            -0.2398441594922301,
+            0.005561251903835236
+          ],
+          "mechanical_distance_mm": 610.9429635734663,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 17,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424241226534509,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319221436303,
+            -0.18981408367288669
+          ],
+          "torque_nm": [
+            0.04063636398797743,
+            -0.02911489675251471,
+            0.0013388603065430447
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 18,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.758004879135346,
+            -1.0476669573476953,
+            -2.5518068551610944
+          ],
+          "tip_xz_m": [
+            0.22189326529359737,
+            0.13633849321016103
+          ],
+          "torque_nm": [
+            -0.25144737033460995,
+            0.2514474707691183,
+            -0.002266109552801846
+          ],
+          "mechanical_distance_mm": 579.224448587336,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 19,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.901497808712428,
+            3.038607871332744,
+            -0.04687651854278768
+          ],
+          "tip_xz_m": [
+            0.18790948082706496,
+            -0.1928939700178324
+          ],
+          "torque_nm": [
+            -0.2514474457719221,
+            0.07252065473143404,
+            0.002735339112468786
+          ],
+          "mechanical_distance_mm": 250.8013435064423,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 20,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.00882362230916095,
+            -0.7213153758893245,
+            1.6580544010327423
+          ],
+          "tip_xz_m": [
+            0.21366929612240496,
+            -0.44546383696514574
+          ],
+          "torque_nm": [
+            -0.2514474356360151,
+            -0.2514474356360271,
+            0.02435438598380878
+          ],
+          "mechanical_distance_mm": 4.887279068834309,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 21,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.922279440450956,
+            -3.002896540497119,
+            0.06320043288701599
+          ],
+          "tip_xz_m": [
+            0.2127266118131117,
+            -0.1939051533018411
+          ],
+          "torque_nm": [
+            0.251447437132848,
+            -0.023315520802301596,
+            -0.00053718398298849
+          ],
+          "mechanical_distance_mm": 248.869983543923,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 22,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9222794381340496,
+            -3.0028965478836094,
+            0.06320043311026259
+          ],
+          "tip_xz_m": [
+            0.2127266086041666,
+            -0.19390515321777516
+          ],
+          "torque_nm": [
+            0.25144743569007144,
+            -0.023315525224657456,
+            -0.0005371842714642427
+          ],
+          "mechanical_distance_mm": 248.86998358768142,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 23,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.740352457987211,
+            1.059461254404245,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.26420656252102886,
+            0.17490976882994155
+          ],
+          "torque_nm": [
+            0.25145419211282743,
+            -0.2514469389034015,
+            0.018611274355653386
+          ],
+          "mechanical_distance_mm": 620.0743145775809,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 24,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424108555985856,
+            -3.141592,
+            -3.141591999999999
+          ],
+          "tip_xz_m": [
+            0.1984031885080724,
+            -0.18981408383696655
+          ],
+          "torque_nm": [
+            0.04063466923169948,
+            -0.0291148492926228,
+            0.0013388994573008714
+          ],
+          "mechanical_distance_mm": 253.18917295640108,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 25,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15222818354227302,
+            2.6190024757679398,
+            -2.662804662279724
+          ],
+          "tip_xz_m": [
+            0.24288408750911258,
+            -0.22580791336648093
+          ],
+          "torque_nm": [
+            0.06351027936699882,
+            0.2514474494241641,
+            -0.005934901350350026
+          ],
+          "mechanical_distance_mm": 219.4858050278892,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 26,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.8644253209824257,
+            3.1415919999955952,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.13801000276055841,
+            0.18274857095750985
+          ],
+          "torque_nm": [
+            -0.2514474427070872,
+            0.11953651489605019,
+            -0.00832085906942316
+          ],
+          "mechanical_distance_mm": 629.5876710034626,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 27,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424239363810512,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840318867865064,
+            -0.18981408382941492
+          ],
+          "torque_nm": [
+            0.04063634688723414,
+            -0.02911488939215652,
+            0.0013388597401869174
+          ],
+          "mechanical_distance_mm": 253.18917295640108,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 28,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15222820343554616,
+            2.6190024803853564,
+            -2.6628045658959882
+          ],
+          "tip_xz_m": [
+            0.24288410115471148,
+            -0.22580791760823268
+          ],
+          "torque_nm": [
+            0.06351026109372626,
+            0.2514474570428275,
+            -0.005934898929287391
+          ],
+          "mechanical_distance_mm": 219.48580290442132,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 29,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309169516,
+            -0.721315375880354,
+            1.6580544008640683
+          ],
+          "tip_xz_m": [
+            0.21366929610547986,
+            -0.44546383699056896
+          ],
+          "torque_nm": [
+            -0.25144743563602434,
+            -0.251447435636025,
+            0.02435438598089385
+          ],
+          "mechanical_distance_mm": 4.887279068834163,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 30,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -3.141592,
+            0.5856630575959823,
+            2.739926465182346
+          ],
+          "tip_xz_m": [
+            0.11973948423645758,
+            0.16154279606995217
+          ],
+          "torque_nm": [
+            -0.25144743568367317,
+            -0.23984330218552727,
+            0.0055612429593556185
+          ],
+          "mechanical_distance_mm": 610.9431615498498,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 31,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.1522280641058507,
+            2.619002217723454,
+            -2.6628045553552115
+          ],
+          "tip_xz_m": [
+            0.24288412459834577,
+            -0.22580793208839
+          ],
+          "torque_nm": [
+            0.06351048103410842,
+            0.25144749563971913,
+            -0.005934902296101064
+          ],
+          "mechanical_distance_mm": 219.48579214673353,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 32,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424240620227596,
+            3.141592,
+            3.1415919978678604
+          ],
+          "tip_xz_m": [
+            0.19840319065879697,
+            -0.18981408374175232
+          ],
+          "torque_nm": [
+            0.040636358356947885,
+            -0.029114894421583735,
+            0.001338860057369953
+          ],
+          "mechanical_distance_mm": 253.18917295640125,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 33,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622302335103,
+            0.6750224135256033,
+            -1.4382877155110139
+          ],
+          "tip_xz_m": [
+            0.17319357859514037,
+            -0.4754925745085823
+          ],
+          "torque_nm": [
+            0.25144743564426353,
+            0.25144743563527533,
+            -0.021237029314570506
+          ],
+          "mechanical_distance_mm": 48.96142273382482,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 34,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424109386313851,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319008415172,
+            -0.18981408376719253
+          ],
+          "torque_nm": [
+            0.04063467685452887,
+            -0.029114852573576676,
+            0.0013388997097597878
+          ],
+          "mechanical_distance_mm": 253.18917295640097,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 35,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.1522282047285569,
+            2.619002517020578,
+            -2.662804904174448
+          ],
+          "tip_xz_m": [
+            0.24288403921314658,
+            -0.2258079021647607
+          ],
+          "torque_nm": [
+            0.06351023834303396,
+            0.2514474359750433,
+            -0.005934907971905992
+          ],
+          "mechanical_distance_mm": 219.4858087764325,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 36,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            3.141591999998754,
+            3.141592,
+            0.04424333683372098
+          ],
+          "tip_xz_m": [
+            0.19840311946762046,
+            -0.18981408139576442
+          ],
+          "torque_nm": [
+            0.0013391904036900144,
+            0.012941604972438793,
+            0.001338888417753714
+          ],
+          "mechanical_distance_mm": 253.18917844869898,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 37,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            2.9222794284900275,
+            -3.002896569240057,
+            0.06320048877527515
+          ],
+          "tip_xz_m": [
+            0.2127266092072333,
+            -0.19390515322371016
+          ],
+          "torque_nm": [
+            0.25144743563602495,
+            -0.023315537681073757,
+            -0.0005371835209357773
+          ],
+          "mechanical_distance_mm": 248.86998358932075,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 38,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            0.20442849451359477,
+            -2.721804474100797,
+            2.7573273046428777
+          ],
+          "tip_xz_m": [
+            0.16267820696455282,
+            -0.21643004797838536
+          ],
+          "torque_nm": [
+            0.026867119841278892,
+            -0.25144743867833325,
+            0.007225903114803184
+          ],
+          "mechanical_distance_mm": 231.13842086917379,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 39,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.7403573953830604,
+            1.059457709446327,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.26420569892162693,
+            0.17491013521463517
+          ],
+          "torque_nm": [
+            0.2514477664064342,
+            -0.25144736526514344,
+            0.018611307885946747
+          ],
+          "mechanical_distance_mm": 620.0746034884867,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 40,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.758004752643925,
+            -1.1004261787518517,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.1188924003852822,
+            0.176192370270455
+          ],
+          "torque_nm": [
+            -0.25144759461886657,
+            0.2514474001825766,
+            -0.020000801212866195
+          ],
+          "mechanical_distance_mm": 625.5593821101652,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 41,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            0.2044282575658338,
+            -2.721804031932825,
+            2.75732734325722
+          ],
+          "tip_xz_m": [
+            0.162678176244349,
+            -0.21643006889680627
+          ],
+          "torque_nm": [
+            0.02686675288746513,
+            -0.2514475010944648,
+            0.007225910323512056
+          ],
+          "mechanical_distance_mm": 231.13840662277235,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 42,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9222794368488314,
+            -3.002896551143813,
+            0.06320044806709348
+          ],
+          "tip_xz_m": [
+            0.2127266099595514,
+            -0.19390515323580468
+          ],
+          "torque_nm": [
+            0.2514474357232376,
+            -0.023315526844302884,
+            -0.0005371839546507947
+          ],
+          "mechanical_distance_mm": 248.8699835866755,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 43,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.758004851783847,
+            -1.0476668741412911,
+            -2.551806993740111
+          ],
+          "tip_xz_m": [
+            0.22189323862324425,
+            0.13633850460715755
+          ],
+          "torque_nm": [
+            -0.2514474423400902,
+            0.2514474319980102,
+            -0.0022661104032344038
+          ],
+          "mechanical_distance_mm": 579.2244594157731,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 44,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044212698403616586,
+            -3.141591999999982,
+            -3.141563598780163
+          ],
+          "tip_xz_m": [
+            0.19840319117738459,
+            -0.189814083715264
+          ],
+          "torque_nm": [
+            0.040609471907332786,
+            -0.02910276886232262,
+            0.0013388998849011198
+          ],
+          "mechanical_distance_mm": 253.189172959928,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 45,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424110647025959,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319247716076,
+            -0.1898140836612525
+          ],
+          "torque_nm": [
+            0.040634688428501244,
+            -0.02911485755514823,
+            0.0013389000930758292
+          ],
+          "mechanical_distance_mm": 253.18917295640097,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 46,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044241094928422785,
+            -3.141592,
+            -3.1415919999997506
+          ],
+          "tip_xz_m": [
+            0.19840319028640496,
+            -0.1898140837582386
+          ],
+          "torque_nm": [
+            0.040634677832521074,
+            -0.029114852994505003,
+            0.0013388997421570393
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 47,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -2.9014978297344696,
+            3.038607851678731,
+            -0.046876461635681856
+          ],
+          "tip_xz_m": [
+            0.18790948012211495,
+            -0.19289396984647295
+          ],
+          "torque_nm": [
+            -0.25144743560712357,
+            0.07252063810341712,
+            0.0027353396044484963
+          ],
+          "mechanical_distance_mm": 250.80134373813013,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 48,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.15222818854465955,
+            2.6190025187321444,
+            -2.6628046078564256
+          ],
+          "tip_xz_m": [
+            0.24288409815477646,
+            -0.22580791213510923
+          ],
+          "torque_nm": [
+            0.06351026269738289,
+            0.25144743926536567,
+            -0.005934898592662904
+          ],
+          "mechanical_distance_mm": 219.48580785933876,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 49,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622306835567,
+            -0.7213153758836084,
+            1.6580544009490332
+          ],
+          "tip_xz_m": [
+            0.21366929611536617,
+            -0.44546383697767555
+          ],
+          "torque_nm": [
+            -0.25144743563172073,
+            -0.25144743563479066,
+            0.024354385982427753
+          ],
+          "mechanical_distance_mm": 4.887279069918648,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 50,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.7403563549301087,
+            2.82598582554961,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.2642056890504094,
+            0.17491006363204184
+          ],
+          "torque_nm": [
+            0.25144748102312214,
+            -0.2514489148859352,
+            0.02000088245691289
+          ],
+          "mechanical_distance_mm": 620.0745313147152,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 51,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            3.1415919999988473,
+            3.141592,
+            0.044243339624946074
+          ],
+          "tip_xz_m": [
+            0.19840311999745197,
+            -0.1898140813723083
+          ],
+          "torque_nm": [
+            0.0013391904884764206,
+            0.012941605057347831,
+            0.001338888502622981
+          ],
+          "mechanical_distance_mm": 253.18917844869898,
+          "sampled_feasible": true
+        }
+      ]
+    },
+    {
+      "case": "300s-constant-posture-bound",
+      "seconds": 300,
+      "modeled_initial_reserve_c": 0.0,
+      "modeled_cap_reserve_c": 0.0,
+      "allowed_stationary_torque_nm": 0.24404778134374921,
+      "best": {
+        "start_index": 3,
+        "optimization_success": true,
+        "message": "Optimization terminated successfully",
+        "q_rad": [
+          -0.008823622309202594,
+          -0.6989614562067348,
+          1.63873150159527
+        ],
+        "tip_xz_m": [
+          0.217209789111476,
+          -0.447799579168235
+        ],
+        "torque_nm": [
+          -0.24404778134378174,
+          -0.24404778134373897,
+          0.024409593580196284
+        ],
+        "mechanical_distance_mm": 9.12881352939936,
+        "sampled_feasible": true
+      },
+      "attempts": [
+        {
+          "start_index": 0,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309171596,
+            -0.69896145624469,
+            1.6387315023242393
+          ],
+          "tip_xz_m": [
+            0.2172097891844022,
+            -0.4477995790582245
+          ],
+          "torque_nm": [
+            -0.24404778134375463,
+            -0.24404778134375255,
+            0.024409593592757583
+          ],
+          "mechanical_distance_mm": 9.128813529396538,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 1,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.008823622322975054,
+            -0.6989614585856914,
+            1.6387315472608068
+          ],
+          "tip_xz_m": [
+            0.21720979367248994,
+            -0.4477995722772058
+          ],
+          "torque_nm": [
+            -0.24404778136869684,
+            -0.24404778135054261,
+            0.02440959436677608
+          ],
+          "mechanical_distance_mm": 9.1288135233386,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 2,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309170033,
+            -0.6989614562208643,
+            1.6387315018659505
+          ],
+          "tip_xz_m": [
+            0.21720978913855507,
+            -0.4477995791273864
+          ],
+          "torque_nm": [
+            -0.2440477813437492,
+            -0.2440477813437492,
+            0.024409593584860268
+          ],
+          "mechanical_distance_mm": 9.128813529398677,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 3,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309202594,
+            -0.6989614562067348,
+            1.63873150159527
+          ],
+          "tip_xz_m": [
+            0.217209789111476,
+            -0.447799579168235
+          ],
+          "torque_nm": [
+            -0.24404778134378174,
+            -0.24404778134373897,
+            0.024409593580196284
+          ],
+          "mechanical_distance_mm": 9.12881352939936,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 4,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.14671026316283192,
+            2.6356995264904057,
+            -2.6775927370313974
+          ],
+          "tip_xz_m": [
+            0.24198115375266332,
+            -0.22363357132770062
+          ],
+          "torque_nm": [
+            0.06329524876960563,
+            0.244047787514926,
+            -0.005713047546055759
+          ],
+          "mechanical_distance_mm": 221.50145258866783,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 5,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9291552974811372,
+            -3.0064829881022326,
+            0.061480073842873365
+          ],
+          "tip_xz_m": [
+            0.2123716421928033,
+            -0.19367958059642307
+          ],
+          "torque_nm": [
+            0.24404778149476045,
+            -0.021866286684187212,
+            -0.0004894380016816084
+          ],
+          "mechanical_distance_mm": 249.09133735930894,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 6,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.8728028322085484,
+            -3.141591999999771,
+            -3.141591996767642
+          ],
+          "tip_xz_m": [
+            0.240457211962185,
+            0.18317769995545893
+          ],
+          "torque_nm": [
+            0.24404779052904024,
+            -0.09398070496050431,
+            0.008089107379896156
+          ],
+          "mechanical_distance_mm": 626.6932933716919,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 7,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.00882362230917003,
+            0.6524876957742484,
+            -1.412871696450941
+          ],
+          "tip_xz_m": [
+            0.17019073142677812,
+            -0.4784818123983712
+          ],
+          "torque_nm": [
+            0.24404778134374924,
+            0.24404778134374927,
+            -0.021174129635247025
+          ],
+          "mechanical_distance_mm": 53.19345420876213,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 8,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622311904623,
+            0.6524876955457553,
+            -1.412871692651318
+          ],
+          "tip_xz_m": [
+            0.17019073187822997,
+            -0.4784818128963227
+          ],
+          "torque_nm": [
+            0.24404778134089086,
+            0.24404778134448696,
+            -0.02117412955723892
+          ],
+          "mechanical_distance_mm": 53.19345420872634,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 9,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -3.141592,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.1899997516358788,
+            0.1899999999997565
+          ],
+          "torque_nm": [
+            6.7880473295305816e-06,
+            0.011610921545475456,
+            7.090032173508516e-06
+          ],
+          "mechanical_distance_mm": 633.0590385676651,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 10,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.929155298655406,
+            -3.00648298487708,
+            0.06148006357809524
+          ],
+          "tip_xz_m": [
+            0.21237164169382208,
+            -0.19367958059629456
+          ],
+          "torque_nm": [
+            0.24404778167854335,
+            -0.021866284988092885,
+            -0.0004894381801659135
+          ],
+          "mechanical_distance_mm": 249.0913373538874,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 11,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -3.141592,
+            -3.110625710987567,
+            3.159910203850138e-08
+          ],
+          "tip_xz_m": [
+            0.20176568760913702,
+            -0.18981780589241062
+          ],
+          "torque_nm": [
+            0.014133541024284045,
+            0.025737674522429973,
+            0.0009351777606251257
+          ],
+          "mechanical_distance_mm": 253.05903472284825,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 12,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.14671507081899623,
+            2.6356771303360627,
+            -2.677575914982243
+          ],
+          "tip_xz_m": [
+            0.24198241909471158,
+            -0.2236362067563061
+          ],
+          "torque_nm": [
+            0.06329808540532939,
+            0.24405688640667794,
+            -0.0057133578894095404
+          ],
+          "mechanical_distance_mm": 221.49903045103972,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 13,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424239962635715,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840318981530522,
+            -0.1898140837790945
+          ],
+          "torque_nm": [
+            0.04063635238475084,
+            -0.02911489175835129,
+            0.0013388599222580752
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 14,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309170014,
+            -0.6989614562208004,
+            1.6387315018647213
+          ],
+          "tip_xz_m": [
+            0.21720978913843209,
+            -0.4477995791275719
+          ],
+          "torque_nm": [
+            -0.24404778134374916,
+            -0.24404778134374921,
+            0.02440959358483909
+          ],
+          "mechanical_distance_mm": 9.128813529398677,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 15,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309186659,
+            0.6524876955077129,
+            -1.4128716921094433
+          ],
+          "tip_xz_m": [
+            0.1701907319425258,
+            -0.4784818129672995
+          ],
+          "torque_nm": [
+            0.24404778134373417,
+            0.24404778134375604,
+            -0.02117412954616531
+          ],
+          "mechanical_distance_mm": 53.193454208760556,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 16,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -3.141591984777893,
+            0.5641031623227406,
+            2.755443812345283
+          ],
+          "tip_xz_m": [
+            0.12204799230898115,
+            0.16356346300767896
+          ],
+          "torque_nm": [
+            -0.24404779109187041,
+            -0.23244363757680978,
+            0.005380339230514231
+          ],
+          "mechanical_distance_mm": 612.607735640026,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 17,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424240629427556,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319108096988,
+            -0.18981408372306274
+          ],
+          "torque_nm": [
+            0.040636358506235204,
+            -0.029114894393109353,
+            0.0013388601249942954
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 18,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.770154277869972,
+            -1.0138272665219987,
+            -2.5702335661100424
+          ],
+          "tip_xz_m": [
+            0.2213848970789804,
+            0.1396489805313878
+          ],
+          "torque_nm": [
+            -0.24404774796507003,
+            0.2440477994706787,
+            -0.0021670489286361137
+          ],
+          "mechanical_distance_mm": 582.5236891237125,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 19,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.9084303590499005,
+            3.042226783261035,
+            -0.04516657814020153
+          ],
+          "tip_xz_m": [
+            0.18826264897569717,
+            -0.19269742105251308
+          ],
+          "torque_nm": [
+            -0.24404778147596481,
+            0.07107699572538206,
+            0.0026867258945140757
+          ],
+          "mechanical_distance_mm": 250.9668818004966,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 20,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309220937,
+            -0.698961456235125,
+            1.6387315021420206
+          ],
+          "tip_xz_m": [
+            0.21720978916617434,
+            -0.44779957908572243
+          ],
+          "torque_nm": [
+            -0.24404778134380353,
+            -0.2440477813437366,
+            0.024409593589618313
+          ],
+          "mechanical_distance_mm": 9.12881352939773,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 21,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.929155294725136,
+            -3.006482991322061,
+            0.061480092259075796
+          ],
+          "tip_xz_m": [
+            0.2123716439360314,
+            -0.19367958065657495
+          ],
+          "torque_nm": [
+            0.24404778287642864,
+            -0.021866288851904423,
+            -0.0004894376231178902
+          ],
+          "mechanical_distance_mm": 249.09133731855022,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 22,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9291553154305063,
+            -3.006482951380126,
+            0.06148001239637467
+          ],
+          "tip_xz_m": [
+            0.21237164792853533,
+            -0.193679580659416
+          ],
+          "torque_nm": [
+            0.24404778146738076,
+            -0.02186626359502051,
+            -0.0004894382078472834
+          ],
+          "mechanical_distance_mm": 249.09133736011685,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 23,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.7525068082619493,
+            1.0233749535503767,
+            -3.1415919999949944
+          ],
+          "tip_xz_m": [
+            0.2620752218530671,
+            0.17579875622019467
+          ],
+          "torque_nm": [
+            0.24404810714127856,
+            -0.24404771503029993,
+            0.01802971157647837
+          ],
+          "mechanical_distance_mm": 620.7760594505788,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 24,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424110993742054,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319313527674,
+            -0.18981408363211724
+          ],
+          "torque_nm": [
+            0.04063469161152976,
+            -0.02911485892516041,
+            0.0013389001984939004
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 25,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.1467183352516647,
+            2.6356758665475994,
+            -2.6775714846615606
+          ],
+          "tip_xz_m": [
+            0.24198247079195773,
+            -0.22363663507576576
+          ],
+          "torque_nm": [
+            0.0632953965648986,
+            0.24405844968016888,
+            -0.0057133608159575765
+          ],
+          "mechanical_distance_mm": 221.49861429107693,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 26,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.908430345901487,
+            3.0422268128682015,
+            -0.045166657689802
+          ],
+          "tip_xz_m": [
+            0.18826264763263068,
+            -0.19269742116486002
+          ],
+          "torque_nm": [
+            -0.24404778137328065,
+            0.07107701261498636,
+            0.002686724779089838
+          ],
+          "mechanical_distance_mm": 250.96688180275055,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 27,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044242404305994625,
+            3.1415919999999984,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319070356624,
+            -0.18981408373977063
+          ],
+          "torque_nm": [
+            0.040636356680894076,
+            -0.02911489360746024,
+            0.001338860064541111
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 28,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.14671218794306343,
+            2.6357014121946785,
+            -2.677592258055412
+          ],
+          "tip_xz_m": [
+            0.24198087997077175,
+            -0.22363353804536135
+          ],
+          "torque_nm": [
+            0.0632927682949023,
+            0.24404781418062682,
+            -0.0057130343960529574
+          ],
+          "mechanical_distance_mm": 221.50144549096404,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 29,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622308562257,
+            -0.6989614562107646,
+            1.6387315016559898
+          ],
+          "tip_xz_m": [
+            0.21720978911761216,
+            -0.4477995791590793
+          ],
+          "torque_nm": [
+            -0.24404778134302146,
+            -0.24404778134382069,
+            0.024409593581238394
+          ],
+          "mechanical_distance_mm": 9.128813529454828,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 30,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -3.141591946192176,
+            0.5641032864486268,
+            2.755443700852112
+          ],
+          "tip_xz_m": [
+            0.12204796843006335,
+            0.16356344820123228
+          ],
+          "torque_nm": [
+            -0.24404789792931045,
+            -0.2324436936744279,
+            0.0053803407647537264
+          ],
+          "mechanical_distance_mm": 612.6077243983193,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 31,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.1467102714460684,
+            2.6356995508576753,
+            -2.677592731337641
+          ],
+          "tip_xz_m": [
+            0.24198115383217803,
+            -0.22363357001765793
+          ],
+          "torque_nm": [
+            0.06329523306801553,
+            0.24404778260274407,
+            -0.005713046895048783
+          ],
+          "mechanical_distance_mm": 221.50145389626098,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 32,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044242408447051323,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319148959704,
+            -0.18981408370497255
+          ],
+          "torque_nm": [
+            0.04063636048259165,
+            -0.029114895243756076,
+            0.0013388601904488538
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 33,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424239156158872,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840318828449857,
+            -0.18981408384686427
+          ],
+          "torque_nm": [
+            0.040636344980887765,
+            -0.02911488857164273,
+            0.0013388596770509925
+          ],
+          "mechanical_distance_mm": 253.18917295640108,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 34,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044241080560148985,
+            -3.1415919999999997,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.19840318755905695,
+            -0.18981408387898002
+          ],
+          "torque_nm": [
+            0.04063466464171393,
+            -0.029114847317040272,
+            0.0013388993052860627
+          ],
+          "mechanical_distance_mm": 253.18917295640114,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 35,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -3.141592,
+            -3.1106257137585462,
+            3.238992250948689e-08
+          ],
+          "tip_xz_m": [
+            0.20176568670685377,
+            -0.1898178059203611
+          ],
+          "torque_nm": [
+            0.014133539783857632,
+            0.02573767328200356,
+            0.0009351777003890687
+          ],
+          "mechanical_distance_mm": 253.0590347228482,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 36,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            3.141592,
+            3.141592,
+            0.044243331509004016
+          ],
+          "tip_xz_m": [
+            0.19840311845715078,
+            -0.18981408144049886
+          ],
+          "torque_nm": [
+            0.0013391902407241575,
+            0.012941604811111566,
+            0.0013388882558950513
+          ],
+          "mechanical_distance_mm": 253.18917844869898,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 37,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9291552940028573,
+            -3.0064829954642334,
+            0.061480095222559074
+          ],
+          "tip_xz_m": [
+            0.21237164278755702,
+            -0.19367958060838733
+          ],
+          "torque_nm": [
+            0.24404778167606023,
+            -0.021866290982477617,
+            -0.0004894376809648254
+          ],
+          "mechanical_distance_mm": 249.09133735396068,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 38,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            0.1986512326030956,
+            -2.7383128537013186,
+            2.772014458646313
+          ],
+          "tip_xz_m": [
+            0.1636621749852205,
+            -0.21455127133976448
+          ],
+          "torque_nm": [
+            0.0268368620451663,
+            -0.24404785353682812,
+            0.0070010554796080095
+          ],
+          "mechanical_distance_mm": 232.78220804221584,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 39,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.7525065881134685,
+            1.0233749358051525,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.26207526055412966,
+            0.17579874035237442
+          ],
+          "torque_nm": [
+            0.24404845021853797,
+            -0.24404764077723454,
+            0.01802970574349702
+          ],
+          "mechanical_distance_mm": 620.7760469109495,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 40,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.908430197647068,
+            3.04222690071725,
+            -0.0451670077135444
+          ],
+          "tip_xz_m": [
+            0.18826264312534421,
+            -0.19269742360499917
+          ],
+          "torque_nm": [
+            -0.24404787468029154,
+            0.07107710858822974,
+            0.002686721325554858
+          ],
+          "mechanical_distance_mm": 250.96687975467896,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 41,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            0.19865104630109084,
+            -2.7383128667482697,
+            2.772014663542837
+          ],
+          "tip_xz_m": [
+            0.16366217252899595,
+            -0.21455125663573574
+          ],
+          "torque_nm": [
+            0.026836691234031405,
+            -0.24404778460730614,
+            0.007001055643915818
+          ],
+          "mechanical_distance_mm": 232.7822229417992,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 42,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.929155295810768,
+            -3.006482991313564,
+            0.0614800791886006
+          ],
+          "tip_xz_m": [
+            0.2123716416664416,
+            -0.1936795805930837
+          ],
+          "torque_nm": [
+            0.2440477815800317,
+            -0.021866288750142907,
+            -0.000489437987561154
+          ],
+          "mechanical_distance_mm": 249.09133735679353,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 43,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -3.141592,
+            -3.110625706280664,
+            1.4308396536411121e-08
+          ],
+          "tip_xz_m": [
+            0.20176568611324375,
+            -0.1898178059387497
+          ],
+          "torque_nm": [
+            0.014133542646208804,
+            0.02573767614435473,
+            0.0009351773778281264
+          ],
+          "mechanical_distance_mm": 253.0590347228482,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 44,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044241099688850385,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319118995378,
+            -0.18981408371823794
+          ],
+          "torque_nm": [
+            0.04063468220282589,
+            -0.029114854875545586,
+            0.0013388998868889448
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 45,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044241114806083746,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319405941767,
+            -0.18981408359120489
+          ],
+          "torque_nm": [
+            0.04063469608120789,
+            -0.02911486084896156,
+            0.0013389003465242829
+          ],
+          "mechanical_distance_mm": 253.18917295640108,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 46,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044241094839794,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.1984031902695346,
+            -0.18981408375898545
+          ],
+          "torque_nm": [
+            0.04063467775114775,
+            -0.02911485295949191,
+            0.0013388997394547207
+          ],
+          "mechanical_distance_mm": 253.18917295640108,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 47,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -2.9084303615793017,
+            3.042226781494686,
+            -0.045166615708756255
+          ],
+          "tip_xz_m": [
+            0.188262640711384,
+            -0.1926974217544075
+          ],
+          "torque_nm": [
+            -0.24404778132475058,
+            0.07107699264724428,
+            0.0026867246253823103
+          ],
+          "mechanical_distance_mm": 250.966881803816,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 48,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.14670886062827462,
+            2.6356980081437564,
+            -2.6775937025157663
+          ],
+          "tip_xz_m": [
+            0.2419812330509395,
+            -0.2236335851265711
+          ],
+          "torque_nm": [
+            0.06329708338850028,
+            0.24404779524895812,
+            -0.005713079869421409
+          ],
+          "mechanical_distance_mm": 221.5014505302288,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 49,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.7701538865201267,
+            -1.0643434207383888,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.12103817722533321,
+            0.17704323840568642
+          ],
+          "torque_nm": [
+            -0.24404836247234274,
+            0.24404766284230067,
+            -0.01944610675822236
+          ],
+          "mechanical_distance_mm": 626.0941413312325,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 50,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.14671028406656625,
+            2.6356995692153045,
+            -2.677592712805564
+          ],
+          "tip_xz_m": [
+            0.24198115512336862,
+            -0.22363356986971136
+          ],
+          "torque_nm": [
+            0.06329521537017528,
+            0.2440477813438529,
+            -0.005713046169565446
+          ],
+          "mechanical_distance_mm": 221.5014542313703,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 51,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            3.141591999997972,
+            3.141592,
+            0.04424332987034682
+          ],
+          "tip_xz_m": [
+            0.19840311814572542,
+            -0.1898140814542859
+          ],
+          "torque_nm": [
+            0.001339190192641415,
+            0.012941604760361816,
+            0.0013388882060104488
+          ],
+          "mechanical_distance_mm": 253.18917844869898,
+          "sampled_feasible": true
+        }
+      ]
+    },
+    {
+      "case": "steady",
+      "seconds": null,
+      "modeled_initial_reserve_c": 0.0,
+      "modeled_cap_reserve_c": 0.0,
+      "allowed_stationary_torque_nm": 0.24404761904761904,
+      "best": {
+        "start_index": 14,
+        "optimization_success": true,
+        "message": "Optimization terminated successfully",
+        "q_rad": [
+          -0.00882362230917003,
+          -0.6989609701089197,
+          1.6387310768532763
+        ],
+        "tip_xz_m": [
+          0.217209866246372,
+          -0.44779962986381694
+        ],
+        "torque_nm": [
+          -0.24404761904761904,
+          -0.24404761904761904,
+          0.02440959469547576
+        ],
+        "mechanical_distance_mm": 9.128905831619893,
+        "sampled_feasible": true
+      },
+      "attempts": [
+        {
+          "start_index": 0,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309170814,
+            -0.6989609701441329,
+            1.6387310775306316
+          ],
+          "tip_xz_m": [
+            0.21720986631413552,
+            -0.4477996297615949
+          ],
+          "torque_nm": [
+            -0.24404761904762406,
+            -0.24404761904762304,
+            0.024409594707148107
+          ],
+          "mechanical_distance_mm": 9.12890583161752,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 1,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.008823622390311816,
+            -0.6989609701761922,
+            1.6387310773531443
+          ],
+          "tip_xz_m": [
+            0.21720986624940053,
+            -0.4477996297917805
+          ],
+          "torque_nm": [
+            -0.2440476191971468,
+            -0.244047619090442,
+            0.02440959470186421
+          ],
+          "mechanical_distance_mm": 9.128905794340831,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 2,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309343523,
+            -0.6989609701352014,
+            1.6387310773668367
+          ],
+          "tip_xz_m": [
+            0.21720986629777916,
+            -0.4477996297863064
+          ],
+          "torque_nm": [
+            -0.24404761904776506,
+            -0.2440476190475369,
+            0.02440959470432998
+          ],
+          "mechanical_distance_mm": 9.128905831638948,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 3,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309152172,
+            -0.6989609701343205,
+            1.638731077341363
+          ],
+          "tip_xz_m": [
+            0.21720986629520217,
+            -0.4477996297901583
+          ],
+          "torque_nm": [
+            -0.24404761904760133,
+            -0.24404761904762484,
+            0.024409594703886428
+          ],
+          "mechanical_distance_mm": 9.12890583161942,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 4,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.14671061411448394,
+            2.6357004348818402,
+            -2.6775923872340086
+          ],
+          "tip_xz_m": [
+            0.24198117295760507,
+            -0.22363352958133387
+          ],
+          "torque_nm": [
+            0.06329462594558627,
+            0.24404762182629713,
+            -0.005713020425866741
+          ],
+          "mechanical_distance_mm": 221.50149669403314,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 5,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9291554466104577,
+            -3.0064830700439673,
+            0.06148004234550487
+          ],
+          "tip_xz_m": [
+            0.21237163400297898,
+            -0.19367957571589062
+          ],
+          "torque_nm": [
+            0.24404761914927947,
+            -0.021866256969719985,
+            -0.0004894369156191938
+          ],
+          "mechanical_distance_mm": 249.09134214844656,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 6,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            2.872803035564925,
+            -3.141592,
+            -3.1415919903304834
+          ],
+          "tip_xz_m": [
+            0.24045717353268647,
+            0.183177710541051
+          ],
+          "torque_nm": [
+            0.2440476101763912,
+            -0.09398062687691938,
+            0.008089101224665076
+          ],
+          "mechanical_distance_mm": 626.693302052315,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 7,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.00882361677593023,
+            0.652487180512875,
+            -1.4128706761386822
+          ],
+          "tip_xz_m": [
+            0.17019072470755947,
+            -0.4784819380068005
+          ],
+          "torque_nm": [
+            0.24404762944376038,
+            0.24404762216732354,
+            -0.021174118473447755
+          ],
+          "mechanical_distance_mm": 53.19354354936785,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 8,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.0088236222955708,
+            0.6524871983705065,
+            -1.4128710194035372
+          ],
+          "tip_xz_m": [
+            0.17019068035990514,
+            -0.4784818928562364
+          ],
+          "torque_nm": [
+            0.24404761907391104,
+            0.24404761905602748,
+            -0.021174125707788524
+          ],
+          "mechanical_distance_mm": 53.19354608144191,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 9,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -2.872787475907705,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.13953997451980255,
+            0.18317692493462975
+          ],
+          "torque_nm": [
+            -0.2440476055793401,
+            0.11637358100062649,
+            -0.008075772109406628
+          ],
+          "mechanical_distance_mm": 629.8412256092766,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 10,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9291554405266362,
+            -3.006483083387311,
+            0.061480075512915074
+          ],
+          "tip_xz_m": [
+            0.21237163406310738,
+            -0.19367957571583583
+          ],
+          "torque_nm": [
+            0.24404761912475145,
+            -0.02186626482945072,
+            -0.0004894364975000329
+          ],
+          "mechanical_distance_mm": 249.09134214917015,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 11,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -3.141591999999994,
+            -3.1106257071903154,
+            4.535392563611091e-09
+          ],
+          "tip_xz_m": [
+            0.20176568391176253,
+            -0.18981780600694606
+          ],
+          "torque_nm": [
+            0.014133541933808284,
+            0.025737675431962388,
+            0.0009351770528638585
+          ],
+          "mechanical_distance_mm": 253.0590347228483,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 12,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.14671013229893531,
+            2.6356998967532954,
+            -2.6775930754516
+          ],
+          "tip_xz_m": [
+            0.24198113306760813,
+            -0.2236335229390883
+          ],
+          "torque_nm": [
+            0.06329525076031153,
+            0.24404761904762112,
+            -0.00571304268224161
+          ],
+          "mechanical_distance_mm": 221.50149743362465,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 13,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044242402565623416,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319037321935,
+            -0.18981408375439526
+          ],
+          "torque_nm": [
+            0.04063635508314499,
+            -0.029114892919771623,
+            0.0013388600116256743
+          ],
+          "mechanical_distance_mm": 253.18917295640108,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 14,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.00882362230917003,
+            -0.6989609701089197,
+            1.6387310768532763
+          ],
+          "tip_xz_m": [
+            0.217209866246372,
+            -0.44779962986381694
+          ],
+          "torque_nm": [
+            -0.24404761904761904,
+            -0.24404761904761904,
+            0.02440959469547576
+          ],
+          "mechanical_distance_mm": 9.128905831619893,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 15,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.14670951394879675,
+            2.6356988720377026,
+            -2.6775945584135874
+          ],
+          "tip_xz_m": [
+            0.24198095802884934,
+            -0.22363351969667966
+          ],
+          "torque_nm": [
+            0.06329614027504771,
+            0.2440477031244727,
+            -0.00571309916020221
+          ],
+          "mechanical_distance_mm": 221.50147505333427,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 16,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.872787443775478,
+            3.1415919999997426,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.13953996863392004,
+            0.18317692331323665
+          ],
+          "torque_nm": [
+            -0.2440476340470028,
+            0.11637359317012325,
+            -0.008075773052260609
+          ],
+          "mechanical_distance_mm": 629.8412246526686,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 17,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424239527532335,
+            3.1415919999996937,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840318898941764,
+            -0.18981408381565704
+          ],
+          "torque_nm": [
+            0.04063634839040402,
+            -0.02911489003896492,
+            0.001338859789956751
+          ],
+          "mechanical_distance_mm": 253.18917295640108,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 18,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.770154539157505,
+            -1.0138265196204466,
+            -2.5702340294845807
+          ],
+          "tip_xz_m": [
+            0.22138487367813545,
+            0.1396490535281686
+          ],
+          "torque_nm": [
+            -0.24404759742625687,
+            0.24404763095017662,
+            -0.002167048253513511
+          ],
+          "mechanical_distance_mm": 582.523761632183,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 19,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.9084305033442415,
+            3.042226878943441,
+            -0.04516657547058872
+          ],
+          "tip_xz_m": [
+            0.18826265780126508,
+            -0.19269741672265409
+          ],
+          "torque_nm": [
+            -0.2440476191156251,
+            0.07107697386139437,
+            0.0026867245017557157
+          ],
+          "mechanical_distance_mm": 250.96688536428408,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 20,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622309167731,
+            -0.6989609701311253,
+            1.6387310772804975
+          ],
+          "tip_xz_m": [
+            0.21720986628911404,
+            -0.4477996297993433
+          ],
+          "torque_nm": [
+            -0.24404761904761615,
+            -0.24404761904761918,
+            0.024409594702837864
+          ],
+          "mechanical_distance_mm": 9.12890583162017,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 21,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9291554505302893,
+            -3.006483061761984,
+            0.0614800229851282
+          ],
+          "tip_xz_m": [
+            0.2123716342264143,
+            -0.19367957571640124
+          ],
+          "torque_nm": [
+            0.24404761908234113,
+            -0.021866251988404535,
+            -0.0004894371334560612
+          ],
+          "mechanical_distance_mm": 249.09134215042116,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 22,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.929155448325086,
+            -3.006483066930125,
+            0.061480041349470146
+          ],
+          "tip_xz_m": [
+            0.21237163532726255,
+            -0.19367957572961192
+          ],
+          "torque_nm": [
+            0.24404761911506936,
+            -0.021866254795702686,
+            -0.0004894367989971808
+          ],
+          "mechanical_distance_mm": 249.0913421494557,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 23,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.752485956809116,
+            1.023415697979335,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.2620788874931072,
+            0.17579725331240065
+          ],
+          "torque_nm": [
+            0.24406735973119592,
+            -0.24405392412819152,
+            0.01803019932384852
+          ],
+          "mechanical_distance_mm": 620.774871789548,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 24,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424108336006715,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.19840318809052068,
+            -0.1898140838554518
+          ],
+          "torque_nm": [
+            0.040634667212180085,
+            -0.029114848423398353,
+            0.0013388993904167622
+          ],
+          "mechanical_distance_mm": 253.18917295640108,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 25,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.1467158552205939,
+            2.635682968695579,
+            -2.6775781161423255
+          ],
+          "tip_xz_m": [
+            0.2419820411672406,
+            -0.2236357034591006
+          ],
+          "torque_nm": [
+            0.06329540090984856,
+            0.24405522364019766,
+            -0.005713272610411006
+          ],
+          "mechanical_distance_mm": 221.4994730914949,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 26,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -2.872787462781361,
+            3.141592,
+            3.1415919979422684
+          ],
+          "tip_xz_m": [
+            0.13953997249228828,
+            0.18317692437610703
+          ],
+          "torque_nm": [
+            -0.24404761714825188,
+            0.11637358603241087,
+            -0.008075772434194849
+          ],
+          "mechanical_distance_mm": 629.841225279753,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 27,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424240614230306,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319105212334,
+            -0.18981408372433978
+          ],
+          "torque_nm": [
+            0.040636358366716877,
+            -0.029114894333058947,
+            0.0013388601203736083
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 28,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.14671004035153462,
+            2.6356997533259494,
+            -2.677593058643328
+          ],
+          "tip_xz_m": [
+            0.24198115165035272,
+            -0.22363353019752696
+          ],
+          "torque_nm": [
+            0.06329538729685577,
+            0.24404763581720393,
+            -0.0057130437186875375
+          ],
+          "mechanical_distance_mm": 221.50149296966896,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 29,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.008823622308093432,
+            -0.6989609701199759,
+            1.6387310770382228
+          ],
+          "tip_xz_m": [
+            0.21720986626498484,
+            -0.4477996298359183
+          ],
+          "torque_nm": [
+            -0.24404761904633193,
+            -0.24404761904774772,
+            0.024409594698656167
+          ],
+          "mechanical_distance_mm": 9.128905831718173,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 30,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -3.1415918524940225,
+            0.5641030248886387,
+            2.755444628980343
+          ],
+          "tip_xz_m": [
+            0.12204811974920626,
+            0.16356349082380048
+          ],
+          "torque_nm": [
+            -0.24404793891172047,
+            -0.23244361144472697,
+            0.005380363538403708
+          ],
+          "mechanical_distance_mm": 612.6077449570266,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 31,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.1467103115416047,
+            2.635700155239368,
+            -2.677592320182984
+          ],
+          "tip_xz_m": [
+            0.24198124316068567,
+            -0.22363353854500015
+          ],
+          "torque_nm": [
+            0.06329501482334335,
+            0.24404761658489266,
+            -0.005713017736036844
+          ],
+          "mechanical_distance_mm": 221.50149808927938,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 32,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424239966458095,
+            3.141592,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.19840318982256056,
+            -0.18981408377877332
+          ],
+          "torque_nm": [
+            0.04063635241984208,
+            -0.029114891773455148,
+            0.0013388599234202547
+          ],
+          "mechanical_distance_mm": 253.18917295640108,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 33,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.752506892515457,
+            1.023375760197764,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.2620752070405795,
+            0.1757987622923014
+          ],
+          "torque_nm": [
+            0.2440477261842291,
+            -0.24404799310504646,
+            0.018029733420131602
+          ],
+          "mechanical_distance_mm": 620.7760642488549,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 34,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044241098631435855,
+            -3.141592,
+            -3.1415919996175434
+          ],
+          "tip_xz_m": [
+            0.1984031910618373,
+            -0.1898140837239097
+          ],
+          "torque_nm": [
+            0.040634681243694584,
+            -0.029114854446090816,
+            0.001338899866367036
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 35,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.14671137263304224,
+            2.635701187321604,
+            -2.677592193792096
+          ],
+          "tip_xz_m": [
+            0.2419810662726652,
+            -0.22363351588901842
+          ],
+          "torque_nm": [
+            0.06329364563357451,
+            0.2440476295297247,
+            -0.0057130148249898375
+          ],
+          "mechanical_distance_mm": 221.50149464359004,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 36,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            3.1415919999987008,
+            3.141592,
+            0.04424334202529778
+          ],
+          "tip_xz_m": [
+            0.19840312045304476,
+            -0.18981408135213879
+          ],
+          "torque_nm": [
+            0.0013391905615842187,
+            0.012941605130262919,
+            0.0013388885756005673
+          ],
+          "mechanical_distance_mm": 253.18917844869893,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 37,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.929155445739564,
+            -3.006483071094809,
+            0.06148004389418711
+          ],
+          "tip_xz_m": [
+            0.21237163372981924,
+            -0.1936795757214491
+          ],
+          "torque_nm": [
+            0.24404761944068473,
+            -0.02186625779991699,
+            -0.0004894369269712905
+          ],
+          "mechanical_distance_mm": 249.09134213985016,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 38,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.19865092694051334,
+            -2.738313242117521,
+            2.77201498618489
+          ],
+          "tip_xz_m": [
+            0.16366219595629497,
+            -0.21455121541494382
+          ],
+          "torque_nm": [
+            0.02683670319588551,
+            -0.24404761904761918,
+            0.007001050547022089
+          ],
+          "mechanical_distance_mm": 232.78225872862217,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 39,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.752507278035581,
+            1.0233742028040798,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.2620751392667282,
+            0.17579879007857524
+          ],
+          "torque_nm": [
+            0.24404762119793014,
+            -0.24404762733110108,
+            0.018029704687254233
+          ],
+          "mechanical_distance_mm": 620.7760862067673,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 40,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.770153451556417,
+            -1.0643434735988768,
+            3.1415917942722564
+          ],
+          "tip_xz_m": [
+            0.12103807014369415,
+            0.1770432333783944
+          ],
+          "torque_nm": [
+            -0.2440490176895519,
+            0.24404753876096633,
+            -0.019446102629043054
+          ],
+          "mechanical_distance_mm": 626.0941515015182,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 41,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            0.1986512089267444,
+            -2.7383135079245924,
+            2.772015015731775
+          ],
+          "tip_xz_m": [
+            0.16366225440072923,
+            -0.21455120458167679
+          ],
+          "torque_nm": [
+            0.02683706184005425,
+            -0.24404762327429222,
+            0.007001051901335557
+          ],
+          "mechanical_distance_mm": 232.7822578150142,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 42,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.9291554460836418,
+            -3.0064830699823575,
+            0.06148004607569515
+          ],
+          "tip_xz_m": [
+            0.21237163463296793,
+            -0.19367957573999747
+          ],
+          "torque_nm": [
+            0.2440476197288842,
+            -0.021866257068588427,
+            -0.000489436816264892
+          ],
+          "mechanical_distance_mm": 249.09134213134834,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 43,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.7701545780441967,
+            -1.0138266453217701,
+            -2.570233899843568
+          ],
+          "tip_xz_m": [
+            0.2213848989778114,
+            0.1396490379459066
+          ],
+          "torque_nm": [
+            -0.24404749365735304,
+            0.2440476872343734,
+            -0.0021670493143976137
+          ],
+          "mechanical_distance_mm": 582.5237465648942,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 44,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.044240726831250854,
+            -3.1415919999466766,
+            -3.141591629727767
+          ],
+          "tip_xz_m": [
+            0.19840319069921292,
+            -0.18981408373991732
+          ],
+          "torque_nm": [
+            0.04063435113771452,
+            -0.02911469630782254,
+            0.0013388998099028993
+          ],
+          "mechanical_distance_mm": 253.18917295644704,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 45,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            0.04424110745137043,
+            -3.141592,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.19840319266338935,
+            -0.189814083653008
+          ],
+          "torque_nm": [
+            0.040634689329210445,
+            -0.029114857942823855,
+            0.0013389001229062185
+          ],
+          "mechanical_distance_mm": 253.18917295640102,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 46,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            2.8728030250862715,
+            -3.1415919999972015,
+            -3.141592
+          ],
+          "tip_xz_m": [
+            0.24045717722338245,
+            0.18317770952443238
+          ],
+          "torque_nm": [
+            0.24404761974473652,
+            -0.09398063062541157,
+            0.008089101815720257
+          ],
+          "mechanical_distance_mm": 626.6933012186458,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 47,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.9084305095977485,
+            3.042226864950725,
+            -0.04516654065104265
+          ],
+          "tip_xz_m": [
+            0.18826265790294142,
+            -0.19269741671618457
+          ],
+          "torque_nm": [
+            -0.24404761921580886,
+            0.07107696577719584,
+            0.002686724943551358
+          ],
+          "mechanical_distance_mm": 250.96688536208512,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 48,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            -0.1467101325948042,
+            2.6356998914981777,
+            -2.6775931339818047
+          ],
+          "tip_xz_m": [
+            0.2419811218904322,
+            -0.22363352128859987
+          ],
+          "torque_nm": [
+            0.06329525037932619,
+            0.2440476190520226,
+            -0.005713044597831007
+          ],
+          "mechanical_distance_mm": 221.5014974324541,
+          "sampled_feasible": true
+        },
+        {
+          "start_index": 49,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -2.7701543109681124,
+            -1.06434263577779,
+            3.141592
+          ],
+          "tip_xz_m": [
+            0.12103825237092307,
+            0.17704326767630224
+          ],
+          "torque_nm": [
+            -0.2440479567031229,
+            0.24404755031634817,
+            -0.019446098318152628
+          ],
+          "mechanical_distance_mm": 626.0941596779676,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 50,
+          "optimization_success": false,
+          "message": "Positive directional derivative for linesearch",
+          "q_rad": [
+            -0.1467104604152843,
+            2.6356989377274007,
+            -2.6775922082696324
+          ],
+          "tip_xz_m": [
+            0.24198118731962565,
+            -0.22363364737451993
+          ],
+          "torque_nm": [
+            0.06329525601550562,
+            0.2440480516938744,
+            -0.005713055236181559
+          ],
+          "mechanical_distance_mm": 221.50138226576817,
+          "sampled_feasible": false
+        },
+        {
+          "start_index": 51,
+          "optimization_success": true,
+          "message": "Optimization terminated successfully",
+          "q_rad": [
+            3.1415919999994757,
+            3.141592,
+            0.0442433333930726
+          ],
+          "tip_xz_m": [
+            0.1984031188146742,
+            -0.18981408142467096
+          ],
+          "torque_nm": [
+            0.0013391902984590132,
+            0.012941604868156749,
+            0.0013388883131637166
+          ],
+          "mechanical_distance_mm": 253.18917844869898,
+          "sampled_feasible": true
+        }
+      ]
+    }
+  ],
+  "methods": "52 deterministic multi-start constrained joint-angle searches per horizon. No dynamics during the static search. Physical course uses the released start."
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "Independent real-browser check of the first 15 s fixed-schedule replay snapshot from local files with offline mode enabled.",
+  "browser": "Chromium",
+  "source_browser_report_sha256": "1ad83d5aeb7200867f649a18e44bbdf27d5244b9723f46ab893550904545976d",
+  "recorded_comparison": "The frozen 15-second prefix version of the replay; a longer 30-second replay was added later.",
+  "audit": {
+    "scope": "Offline display of the common first 15 s fixed-schedule DART recording; two synchronized 6000-release prefixes",
+    "score": "Whole-mission RMS tool error was 8.852 mm for Periodic hold and 23.001 mm for Published SS-Epi.",
+    "heat": "Maximum modeled driver temperature was 29.912 \u00b0C for Periodic hold and 30.587 \u00b0C for Published SS-Epi.",
+    "speed": "The 2 rad/s limit was exceeded for 0.000 s by Periodic hold and 0.000 s by Published SS-Epi.",
+    "labels": [
+      "Periodic holdNative QNX 8 \u00b7 fixed release schedule",
+      "Published SS-EpiReleased solver \u00b7 fixed release schedule"
+    ],
+    "local_request_count": 4,
+    "assets": {
+      "index.html": "9b0cf1dff8e2ea20ff79febd2c14ab10bc60fc46574f497795c7981ac79836ac",
+      "sync-evidence.js": "6e33b972fdc89a368992e943e37858a9fbe7ff21b8eb5f59a25a645543d5788b"
+    },
+    "periodic_and_source_elapsed_s": 15
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "status": "verified",
+  "evidence_receipt": "20261129T022357Z-f7b63e3edc",
+  "verified_utc": "2026-11-29T02:24:19.0000000Z",
+  "scope": "Independent offline consumer execution of the packaged scorer for the three complete public 60-second fixed-schedule DART recordings. This validates record replay, hashes, timing, delivered-effort scoring, and available wire ledger integrity.",
+  "method": "The release Python audit ran directly against each original published packaged recording and matched the expected recorded checksums and independent score.",
+  "audit_release_sha256": "fc3e77a94cafa75b2546c961ad0db9aad0b0feeed4ef1d2438ac0da8da4e717f",
+  "audit_course_sha256": "c324426089902eac49ac79d99c8fe800b54c3e6220c8d5151e29a1e79ca75d02",
+  "recording_manifest_sha256": "9dca6383c361afb747f581d6d898b69db05986ae082f30c8e97879cdb64eab3a",
+  "comparisons": [
+    {
+      "fixture": "qnx-travel-world-gravity-60s",
+      "recording_sha256": "6aef6700e811abae0c04ae6b83313da8f112f4470cc3e4417327e34810c92ee9",
+      "model_sha256": "01bcbb392d2ab9e7961253a31fa942c094357c20c5efc694557c2539221e7ead",
+      "physics_ticks": 60000,
+      "complete_wrench_ticks": 60000,
+      "scheduled_releases": 24000,
+      "scheduled_motor_wire_frames": 24000,
+      "whole_rmse_mm": 4.426487410912193,
+      "final_second_rmse_mm": 0.07344624923941012,
+      "max_temperature_c": 34.31071128550177,
+      "over_speed_ms": 0,
+      "over_heat_ms": 0,
+      "out_of_joint_bounds_ms": 0,
+      "effort_clipped_ms": 0
+    },
+    {
+      "fixture": "released-ss-epi-60s",
+      "recording_sha256": "7311903d1e2f534802e60c4e8b8b9206dfc6c56a6b91a20b1f3cc1d7bbe24252",
+      "model_sha256": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+      "physics_ticks": 60000,
+      "complete_wrench_ticks": 60000,
+      "scheduled_releases": 24000,
+      "scheduled_motor_wire_frames": null,
+      "whole_rmse_mm": 38.60594813991007,
+      "final_second_rmse_mm": 60.49917303452162,
+      "max_temperature_c": 34.99999999996379,
+      "over_speed_ms": 962,
+      "over_heat_ms": 0,
+      "out_of_joint_bounds_ms": 0,
+      "effort_clipped_ms": 0
+    },
+    {
+      "fixture": "windows-adaptive-parking-world-gravity-60s",
+      "recording_sha256": "9d2a52e8f1370d17d38b8834ab61604af6ff6f29a891b3c92c436a4b3bc39dad",
+      "model_sha256": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+      "physics_ticks": 60000,
+      "complete_wrench_ticks": 60000,
+      "scheduled_releases": 24000,
+      "scheduled_motor_wire_frames": 24000,
+      "whole_rmse_mm": 8.037076889143924,
+      "final_second_rmse_mm": 1.2240806741115022E-12,
+      "max_temperature_c": 34.933310763205014,
+      "over_speed_ms": 0,
+      "over_heat_ms": 0,
+      "out_of_joint_bounds_ms": 0,
+      "effort_clipped_ms": 0
+    }
+  ]
+}

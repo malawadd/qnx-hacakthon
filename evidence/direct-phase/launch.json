@@ -1,0 +1,14 @@
+{
+  "guest": "QNX 8.0.0 x86pc",
+  "sha256": "45069f9f07af79fc4bad08f84688da35402e0454579a550432e518e945ae1966",
+  "source_stage": "/tmp/kic-acceleration-audit-v38",
+  "course_stage": "/tmp/kic-qnx-periodic-867bcecc799e4874a2a0471921a7eb5f",
+  "members": {
+    "orbit_course.py": "6e3c08eca72e6f795b2dbd3505e4c315d0b3f33168805ed4bfa05d204f307a59",
+    "orbit_ros.py": "086c299b26dc5fb288b65cb7a4e9edafdb71014d7e6e711a2aa5052169f1b2b5",
+    "orbit_client.py": "6733080791903b227d3b5802372a31ef236eb5e10d16da7b07437a68fb81a1e4",
+    "moving_plant.py": "2112e8cd1e36d9c43ced060bd9fc03e82e9815e3254bde4ae1a7fc5a038fe54f",
+    "tsid_controller.py": "4617bdaf65d6150d6619dab77f243f48a1a1a6a2757838071d288e97c21e2ed2",
+    "manifest.json": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7"
+  }
+}

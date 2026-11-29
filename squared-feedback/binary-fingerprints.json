@@ -1,0 +1,33 @@
+{
+  "direct-offset": {
+    "windows_recorded_binary_sha256": "62f524f5509a8b3474261c839f7f8ae707fa653300431fbc35837d7f1308e56d",
+    "source_sha256": {
+      "harmonic_robot.hpp": "bf4ee97f2c5d94efa828a1d4474c3351107b58388c1733278b46426a6b589554",
+      "harmonic_hold.hpp": "c2f38bbbfd53d400a9d392c2fa76daa6f17d923593ce217f57b4530173a444df",
+      "orbit_control.cpp": "9d996623828bcc68825a3ecf7e34e67602f20ea066706bb32a2f9ac74593aad0",
+      "guest_stdio.hpp": "15638e61589299ba1d1f96dea4bcf02bf30cca2b4e17d605e63f795875f71e0c"
+    }
+  },
+  "adaptive-static": {
+    "windows_recorded_binary_sha256": "5a037c3fe2d06643b1dc8b3223d3f54cdb9a5c729a4d386f11bf087f4adf1d9e",
+    "source_sha256": {
+      "harmonic_robot.hpp": "86836c21fe2d0f1aeed97e86104929eafb840760e56495ece9a72bdf727571ad",
+      "harmonic_hold.hpp": "c2f38bbbfd53d400a9d392c2fa76daa6f17d923593ce217f57b4530173a444df",
+      "orbit_control.cpp": "79ee450b6dccaee76b0cc6b9dcd3d58cb39751d1ed1d659cad77367cc82aaf69",
+      "guest_stdio.hpp": "15638e61589299ba1d1f96dea4bcf02bf30cca2b4e17d605e63f795875f71e0c"
+    },
+    "qnx_rebuilt_binary_sha256": "45caed8b52f39c2bd62b089897262d28b41034079eaa3c2e24323c4d4c1435bf"
+  },
+  "matched-reserve": {
+    "windows_recorded_binary_sha256": "3bcc7e6433e5f7ef6bdd5b35ae20074d451216b3dbc986423959dbbc7de997bd",
+    "source_sha256": {
+      "harmonic_robot.hpp": "bf4ee97f2c5d94efa828a1d4474c3351107b58388c1733278b46426a6b589554",
+      "harmonic_hold.hpp": "c2f38bbbfd53d400a9d392c2fa76daa6f17d923593ce217f57b4530173a444df",
+      "orbit_control.cpp": "eb485f239dea71bfb1732f8e6331e1021969647d753d0a016c923a0e57003f63",
+      "guest_stdio.hpp": "15638e61589299ba1d1f96dea4bcf02bf30cca2b4e17d605e63f795875f71e0c",
+      "square_handoff.hpp": "969f1b3919d150de132a62fd6c84b4ca22621b4e2241c2513cc9a537cab6434e",
+      "square_handoff_case.hpp": "a45447d431a2ff4e2787b06940aa0d295dd43dedba58a7fd6d33b2dacd5eaa00"
+    },
+    "qnx_rebuilt_binary_sha256": "bed302b917997223395b8d19104685ceaed45fea3f80bb250342db7a99c08e5a"
+  }
+}

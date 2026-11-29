@@ -1,0 +1,32 @@
+{
+  "requested_ticks": 15000,
+  "retained_physics_ticks": 15000,
+  "retained_course_seconds": 15.0,
+  "native_effort_releases": 6000,
+  "complete_transmitted_wrench_ticks": 15000,
+  "physics_sha256": "d19744dc021fff938549c1b90575490ab385b8923250444b715a6cc8b1047d95",
+  "state_sha256": "bbde3cbdd091b188b48ad6ee0800675d284d7fa7acb99f3dab1b172ff6b0b06a",
+  "whole_prefix_rmse_mm": 8.851583772803377,
+  "last_second_rmse_mm": 0.07486158780306516,
+  "peak_heat_c_by_motor": [
+    29.63940563065825,
+    29.911905356222423,
+    25.452482694626593
+  ],
+  "peak_speed_rad_s": 1.9997721927425254,
+  "peak_effort_nm": 0.7230026429120222,
+  "over_speed_ms": 0,
+  "over_heat_ms": 0,
+  "effort_clipped_ms": 0,
+  "out_of_joint_bounds_ms": 0,
+  "complete_60_second_course": false,
+  "native_wire": {
+    "request_sha256": "70e88a45804dc28e8ba911bb6b19c2fc4b3d351eb51cd5a17f09d7f9be6bfc8c",
+    "reply_sha256": "6f5981675c373a993a26a3d236d3c8895f5c2f3fbc2f5be49135605499cc2b21",
+    "preflight_frames": 1,
+    "scheduled_effort_frames": 6000
+  },
+  "snapshot_observed_utc": "2026-11-29T01:42:34.000385+00:00",
+  "platform": "qnx",
+  "full_planned_seconds": 60
+}

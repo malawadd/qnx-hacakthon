@@ -1,0 +1,61 @@
+{
+  "73-adverse-direct-phase-300s-v1": {
+    "guest": "QNX 8.0.0 x86pc",
+    "binary_sha256": "45069f9f07af79fc4bad08f84688da35402e0454579a550432e518e945ae1966",
+    "policy": "direct-phase",
+    "scored_1ms_steps": 300000,
+    "preflight_ms": [
+      352.732337
+    ],
+    "native": {
+      "samples": 120000,
+      "median_ms": 0.113402,
+      "p95_ms": 0.202418,
+      "p99_ms": 0.626444,
+      "max_ms": 175.030397,
+      "over_2p5ms": 252
+    },
+    "host_roundtrip": {
+      "samples": 120000,
+      "median_ms": 3.3824,
+      "p95_ms": 9.503,
+      "p99_ms": 31.9059,
+      "max_ms": 808.0599,
+      "over_2p5ms": 95626
+    },
+    "over_actual_next_release": 275,
+    "flags": {
+      "relaxed_velocity": 0,
+      "relaxed_workspace": 0,
+      "unresolved_forecast": 0,
+      "forecast_corrected": 0
+    },
+    "chosen_entry": "direct-phase",
+    "initial_phase_tick": 1,
+    "original_task_metrics": {
+      "position_rmse_m": 0.002305641090651785,
+      "rmse_by_axis_m": [
+        0.0014559760511198571,
+        0.0,
+        0.0017877680435300013
+      ],
+      "peak_error_m": 0.06394779740336004,
+      "peak_deg_c": [
+        34.93180422072758,
+        34.93105459208632,
+        25.933591201642678
+      ],
+      "over_cap_ms": 0,
+      "peak_speed_rad_s": 1.999555951349441,
+      "over_speed_ms": 0,
+      "peak_applied_nm": 0.7265038946525482,
+      "peak_requested_nm": 0.7265038946525482,
+      "torque_clipped_ms": 0,
+      "workspace_outside_ms": null,
+      "workspace_max_excess_m": null,
+      "after_startup_rmse_m": 0.00014858053535466578,
+      "last_second_rmse_m": 0.0001401331581599055,
+      "end_error_m": 0.00017847240464781783
+    }
+  }
+}

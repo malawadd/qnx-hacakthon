@@ -1,0 +1,71 @@
+{
+  "verified_utc": "2026-11-29T02:36:18.2254503Z",
+  "scope": "Independent clean-consumer verification of the exact frozen v6 ZIP using streamed payload verification, offline Chromium, full MP4 decode, and PDF text and visual review.",
+  "archive_sha256": "3ad381c589c571157f4a10232fb59a7aa8fe0cac5964d8d1bf2538a03e687972",
+  "archive_bytes": 227711120,
+  "payloads_verified": 392,
+  "zip_receipt": "20261129T022934Z-88d4afe06a",
+  "offline_browser_receipt": "20261129T023118Z-8a309644a5",
+  "browser": [
+    {
+      "width": 1440,
+      "selected": [
+        "Periodic holdNative QNX 8 · fixed release schedule",
+        "Published SS-EpiReleased solver · fixed release schedule"
+      ],
+      "rmse": "Whole-mission RMS tool error was 4.426 mm for Periodic hold and 38.606 mm for Published SS-Epi.",
+      "heat": "Maximum modeled driver temperature was 34.311 °C for Periodic hold and 35.000 °C for Published SS-Epi.",
+      "speed": "The 2 rad/s limit was exceeded for 0.000 s by Periodic hold and 0.962 s by Published SS-Epi.",
+      "parkingRmse": "Whole-mission RMS tool error was 4.426 mm for Periodic hold and 8.037 mm for Adaptive parking.",
+      "elapsed_s": 60,
+      "local_request_count": 4,
+      "javascript_errors": [],
+      "horizontal_overflow_px": 0
+    },
+    {
+      "width": 390,
+      "selected": [
+        "Periodic holdNative QNX 8 · fixed release schedule",
+        "Published SS-EpiReleased solver · fixed release schedule"
+      ],
+      "rmse": "Whole-mission RMS tool error was 4.426 mm for Periodic hold and 38.606 mm for Published SS-Epi.",
+      "heat": "Maximum modeled driver temperature was 34.311 °C for Periodic hold and 35.000 °C for Published SS-Epi.",
+      "speed": "The 2 rad/s limit was exceeded for 0.000 s by Periodic hold and 0.962 s by Published SS-Epi.",
+      "parkingRmse": "Whole-mission RMS tool error was 4.426 mm for Periodic hold and 8.037 mm for Adaptive parking.",
+      "elapsed_s": 60,
+      "local_request_count": 4,
+      "javascript_errors": [],
+      "horizontal_overflow_px": 0
+    }
+  ],
+  "pdf": {
+    "sha256": "ade902723f566e2b3e303db3a4e5524d46b593f1f652d53a6d9abb918cf68cfb",
+    "pages": 12,
+    "layout_review": "All 12 pages rendered and manually inspected for clipping and cropping.",
+    "checked_claims": [
+      "Three matched 60-second DART errors, physics horizon, command coverage and violations agree with independent raw consumer replay.",
+      "The measured shared startup hazard and local scheduled gravity-compensation intervention are given separate timing scopes.",
+      "Fitted-law exact orbit, structural thermal-law limits, steady approximate offset and point-load results are separated by applicability.",
+      "The 100 g test requires payload-specific inverse dynamics. Fixed intermediate load and steady stationary pose feasibility are documented.",
+      "Three exact native rebuild hashes and complete synchronized request counts agree with the frozen verification files."
+    ],
+    "minor_precision_issue": "The lower adverse mass endpoint difference is 0.000004408 grams. Page 7 should say within 0.000005 grams or about 0.000004 grams."
+  },
+  "film": {
+    "sha256": "1d1c9e73c02f131372a03a65e4d906987fc18f566e2310b026a1c74c0c4f92e3",
+    "decoded_frames": 2616,
+    "duration_s": 174.4,
+    "dropped_frames": 0,
+    "duplicate_frames": 0,
+    "subtitle_cues": 43,
+    "last_cue_end_s": 173.76,
+    "visually_sampled_s": [
+      1,
+      56,
+      114,
+      153,
+      171
+    ],
+    "local_preview_metadata": "The release film manifest names a separately decoded local-voice preview. The public ZIP contains the captioned public MP4 only."
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "source_certificate_sha256": "da50ca806620129d73d864df96b1357fc548794e2a1c1ca452544f8be07421ea",
+  "source_urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+  "node": 73,
+  "duration_s": 3.023,
+  "scope": "Continuous exact-model heating along analytically defined continuous mechanics, from periodic steady state.",
+  "condition": {
+    "alpha": 0.0451,
+    "beta": 1.848,
+    "ambient_c": 25.0,
+    "driver_limit_c": 35.0
+  },
+  "proof": "Over each interval enclose absolute torque. Positive exact exponential evolution with bounding piecewise-constant forcing encloses the true periodic trajectory. Each comparison solution is monotone over an interval, so its endpoints enclose the continuous peak.",
+  "enclosures": [
+    {
+      "source_substeps_per_ms": 2,
+      "thermal_enclosure_cells": 6046,
+      "periodic_initial_c_by_motor": [
+        [
+          34.39061055120721,
+          34.86640981647018
+        ],
+        [
+          34.745377852964324,
+          34.907160800644014
+        ],
+        [
+          25.92355109014898,
+          25.934743705174736
+        ]
+      ],
+      "periodic_peak_c_by_motor": [
+        [
+          34.71006278891857,
+          35.18250077908346
+        ],
+        [
+          34.84835770533042,
+          35.011740999523255
+        ],
+        [
+          25.927985612122537,
+          25.939068686365392
+        ]
+      ],
+      "peak_upper_global_c": 35.18250077908346,
+      "source_time_s_where_upper_envelope_peaks_by_motor": [
+        0.6185,
+        2.441,
+        0.741
+      ],
+      "passes_cap": false
+    },
+    {
+      "source_substeps_per_ms": 4,
+      "thermal_enclosure_cells": 12092,
+      "periodic_initial_c_by_motor": [
+        [
+          34.49559568157582,
+          34.739925330545596
+        ],
+        [
+          34.785797950964756,
+          34.86668826876632
+        ],
+        [
+          25.92634725331068,
+          25.93194345787045
+        ]
+      ],
+      "periodic_peak_c_by_motor": [
+        [
+          34.81459272758412,
+          35.05706484501884
+        ],
+        [
+          34.889177042953804,
+          34.97086752221434
+        ],
+        [
+          25.930754365773822,
+          25.936295800507512
+        ]
+      ],
+      "peak_upper_global_c": 35.05706484501884,
+      "source_time_s_where_upper_envelope_peaks_by_motor": [
+        0.61875,
+        2.4415,
+        0.74025
+      ],
+      "passes_cap": false
+    },
+    {
+      "source_substeps_per_ms": 8,
+      "thermal_enclosure_cells": 24184,
+      "periodic_initial_c_by_motor": [
+        [
+          34.55226656058171,
+          34.676676340791396
+        ],
+        [
+          34.806014044304,
+          34.84645906780985
+        ],
+        [
+          25.927745799990973,
+          25.930543890149256
+        ]
+      ],
+      "periodic_peak_c_by_motor": [
+        [
+          34.87092086842393,
+          34.994340094348935
+        ],
+        [
+          34.90959296522214,
+          34.950438067018325
+        ],
+        [
+          25.93213921379109,
+          25.934909919140964
+        ]
+      ],
+      "peak_upper_global_c": 34.994340094348935,
+      "source_time_s_where_upper_envelope_peaks_by_motor": [
+        0.61875,
+        2.44175,
+        0.74
+      ],
+      "passes_cap": true
+    }
+  ]
+}

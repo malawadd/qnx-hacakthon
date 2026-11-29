@@ -1,0 +1,105 @@
+{
+  "horizon_s": 5,
+  "public_field_run": "build/outage/gazebo/outage-gazebo-windows-direct-phase-5s-v2/world",
+  "first_common_paused_tick_ns": 1000000,
+  "controller_release": {
+    "requested_s": 5,
+    "scored_physics_ticks": 5000,
+    "complete_contiguous_requested_horizon": true,
+    "field_clock_origin_ns": 4000000,
+    "first_and_last_scored_physics_clock_ns": [
+      5000000,
+      5004000000
+    ],
+    "first_scored_post_step_q_rad": [
+      -0.5995965834040019,
+      0.5992210574235627,
+      0.6001955011102972
+    ],
+    "whole_course_tool_rmse_mm": 17.92872364569363,
+    "peak_tool_error_mm": 64.66514384714205,
+    "last_recorded_second_rmse_mm": 1.4626151770666733,
+    "maximum_joint_speed_rad_s": 2.2235644792577465,
+    "maximum_actuator_boundary_effort_nm": 0.8809840251784093,
+    "total_absolute_joint_travel_rad": 14.251754174242816,
+    "delivered_effort_thermal_model_peak_c": 27.007193149678496,
+    "delivered_effort_thermal_model_first_cap_crossing_s": null,
+    "observed_thermal_topic_peak_at_control_callbacks_c": 26.193324703414174,
+    "first_received_thermal_topic_cap_crossing_at_control_callbacks_s": null,
+    "joint_effort_source": "Gazebo JointForceCmd before each signed DART physics step",
+    "physics_ticks_with_full_engine_reaction_and_wrench_channels": [
+      0,
+      5000
+    ],
+    "over_temperature_ms": 0,
+    "over_speed_ms": 465,
+    "over_effort_ms": 0,
+    "over_position_ms": 0,
+    "source_control_callbacks": 1515,
+    "expected_control_callbacks_over_full_window": 2000,
+    "first_command_elapsed_ms": 0,
+    "last_command_elapsed_ms": 4999,
+    "max_sim_command_gap_ms": 23,
+    "max_joint_state_age_ms": 35.0,
+    "max_thermal_receipt_age_ms": 26.0,
+    "reported_thermal_state": "Fitted source observer on the asynchronous ROS effort command topic",
+    "source_observer_publications": {
+      "publication_count": 2855,
+      "peak_published_c": 26.194453347436664,
+      "first_published_cap_crossing_s": null,
+      "last_published_sim_ns": 5004000000,
+      "publication_tape_was_live": false
+    }
+  },
+  "common_physical_release": {
+    "requested_s": 5,
+    "scored_physics_ticks": 5000,
+    "complete_contiguous_requested_horizon": true,
+    "field_clock_origin_ns": 1000000,
+    "first_and_last_scored_physics_clock_ns": [
+      2000000,
+      5001000000
+    ],
+    "first_scored_post_step_q_rad": [
+      -0.5999596573243438,
+      0.5999221051703032,
+      0.6000195590606698
+    ],
+    "whole_course_tool_rmse_mm": 17.997063304483714,
+    "peak_tool_error_mm": 64.66514384714205,
+    "last_recorded_second_rmse_mm": 1.4637026803553406,
+    "maximum_joint_speed_rad_s": 2.2235644792577465,
+    "maximum_actuator_boundary_effort_nm": 0.8809840251784093,
+    "total_absolute_joint_travel_rad": 14.251276238346236,
+    "delivered_effort_thermal_model_peak_c": 27.005608038013445,
+    "delivered_effort_thermal_model_first_cap_crossing_s": null,
+    "observed_thermal_topic_peak_at_control_callbacks_c": 26.190499512072783,
+    "first_received_thermal_topic_cap_crossing_at_control_callbacks_s": null,
+    "joint_effort_source": "Gazebo JointForceCmd before each signed DART physics step",
+    "physics_ticks_with_full_engine_reaction_and_wrench_channels": [
+      0,
+      5000
+    ],
+    "over_temperature_ms": 0,
+    "over_speed_ms": 465,
+    "over_effort_ms": 0,
+    "over_position_ms": 0,
+    "source_control_callbacks": 1513,
+    "expected_control_callbacks_over_full_window": 2000,
+    "first_command_elapsed_ms": 3,
+    "last_command_elapsed_ms": 4997,
+    "max_sim_command_gap_ms": 23,
+    "max_joint_state_age_ms": 35.0,
+    "max_thermal_receipt_age_ms": 26.0,
+    "reported_thermal_state": "Fitted source observer on the asynchronous ROS effort command topic",
+    "source_observer_publications": {
+      "publication_count": 2854,
+      "peak_published_c": 26.192759447363176,
+      "first_published_cap_crossing_s": null,
+      "last_published_sim_ns": 5001000000,
+      "publication_tape_was_live": false
+    }
+  },
+  "sha256_model": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+  "sha256_urdf": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec"
+}

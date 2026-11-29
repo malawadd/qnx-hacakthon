@@ -1,0 +1,601 @@
+{
+  "payload_kg": 0.1,
+  "source_urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+  "substeps": 8,
+  "fitted_thermal_coefficients": [
+    0.0451,
+    1.848
+  ],
+  "stationary_tests": {
+    "0": {
+      "minimum_peak_stationary_torque_nm": [
+        0.25973688068102524,
+        0.25982747409495693
+      ],
+      "witness_phase_rad": 5.752131053003071,
+      "witness_gravity_effort_nm": [
+        [
+          -0.2598273708073575,
+          -0.2598273703675705
+        ],
+        [
+          -0.25982747409495693,
+          -0.2598274739820666
+        ],
+        [
+          0.024281041500494028,
+          0.02428104150599605
+        ]
+      ],
+      "cover": [
+        {
+          "depth": 8,
+          "accepted": 252,
+          "open": 4
+        },
+        {
+          "depth": 9,
+          "accepted": 4,
+          "open": 4
+        },
+        {
+          "depth": 10,
+          "accepted": 5,
+          "open": 3
+        },
+        {
+          "depth": 11,
+          "accepted": 2,
+          "open": 4
+        },
+        {
+          "depth": 12,
+          "accepted": 4,
+          "open": 4
+        },
+        {
+          "depth": 13,
+          "accepted": 5,
+          "open": 3
+        },
+        {
+          "depth": 14,
+          "accepted": 4,
+          "open": 2
+        },
+        {
+          "depth": 15,
+          "accepted": 3,
+          "open": 1
+        },
+        {
+          "depth": 16,
+          "accepted": 2,
+          "open": 0
+        }
+      ],
+      "cover_digest": "df595241deef1519480dbebbe209cf3318c8612d7226dab438a6729510ab6046"
+    },
+    "25": {
+      "minimum_peak_stationary_torque_nm": [
+        0.25460621983600723,
+        0.2547046390937243
+      ],
+      "witness_phase_rad": 5.7517316185244125,
+      "witness_gravity_effort_nm": [
+        [
+          -0.25470459941517,
+          -0.25470459894371583
+        ],
+        [
+          -0.2547046390937243,
+          -0.25470463896084455
+        ],
+        [
+          0.06145452475425133,
+          0.061454524768172994
+        ]
+      ],
+      "cover": [
+        {
+          "depth": 8,
+          "accepted": 252,
+          "open": 4
+        },
+        {
+          "depth": 9,
+          "accepted": 4,
+          "open": 4
+        },
+        {
+          "depth": 10,
+          "accepted": 5,
+          "open": 3
+        },
+        {
+          "depth": 11,
+          "accepted": 2,
+          "open": 4
+        },
+        {
+          "depth": 12,
+          "accepted": 5,
+          "open": 3
+        },
+        {
+          "depth": 13,
+          "accepted": 3,
+          "open": 3
+        },
+        {
+          "depth": 14,
+          "accepted": 3,
+          "open": 3
+        },
+        {
+          "depth": 15,
+          "accepted": 5,
+          "open": 1
+        },
+        {
+          "depth": 16,
+          "accepted": 2,
+          "open": 0
+        }
+      ],
+      "cover_digest": "bc446367d5c9da603e2d9a10a9b1781e80857f80ac6cf01a8f7d6c1e3ba598cf"
+    },
+    "50": {
+      "minimum_peak_stationary_torque_nm": [
+        0.24953630686661915,
+        0.2496026661882014
+      ],
+      "witness_phase_rad": 5.751358594822188,
+      "witness_gravity_effort_nm": [
+        [
+          -0.24960263305867453,
+          -0.24960263255561363
+        ],
+        [
+          -0.2496026661882014,
+          -0.24960266603534229
+        ],
+        [
+          0.09861741484632948,
+          0.09861741486867226
+        ]
+      ],
+      "cover": [
+        {
+          "depth": 8,
+          "accepted": 252,
+          "open": 4
+        },
+        {
+          "depth": 9,
+          "accepted": 4,
+          "open": 4
+        },
+        {
+          "depth": 10,
+          "accepted": 4,
+          "open": 4
+        },
+        {
+          "depth": 11,
+          "accepted": 4,
+          "open": 4
+        },
+        {
+          "depth": 12,
+          "accepted": 5,
+          "open": 3
+        },
+        {
+          "depth": 13,
+          "accepted": 2,
+          "open": 4
+        },
+        {
+          "depth": 14,
+          "accepted": 5,
+          "open": 3
+        },
+        {
+          "depth": 15,
+          "accepted": 4,
+          "open": 2
+        },
+        {
+          "depth": 16,
+          "accepted": 4,
+          "open": 0
+        }
+      ],
+      "cover_digest": "b3dc1d8a5f8276e676ce328a5cbf7f90ee6bb82c16bb78d34a6c68c8b729a56d"
+    },
+    "100": {
+      "minimum_peak_stationary_torque_nm": [
+        0.23935654931860853,
+        0.23945351875748883
+      ],
+      "witness_phase_rad": 5.750682088526048,
+      "witness_gravity_effort_nm": [
+        [
+          -0.23945350360146764,
+          -0.23945350303528296
+        ],
+        [
+          -0.23945351875748883,
+          -0.23945351856470598
+        ],
+        [
+          0.1729153186147577,
+          0.17291531865391727
+        ]
+      ],
+      "cover": [
+        {
+          "depth": 8,
+          "accepted": 251,
+          "open": 5
+        },
+        {
+          "depth": 9,
+          "accepted": 6,
+          "open": 4
+        },
+        {
+          "depth": 10,
+          "accepted": 3,
+          "open": 5
+        },
+        {
+          "depth": 11,
+          "accepted": 6,
+          "open": 4
+        },
+        {
+          "depth": 12,
+          "accepted": 4,
+          "open": 4
+        },
+        {
+          "depth": 13,
+          "accepted": 4,
+          "open": 4
+        },
+        {
+          "depth": 14,
+          "accepted": 4,
+          "open": 4
+        },
+        {
+          "depth": 15,
+          "accepted": 6,
+          "open": 2
+        },
+        {
+          "depth": 16,
+          "accepted": 4,
+          "open": 0
+        }
+      ],
+      "cover_digest": "a6c32740c483e1b3d6a5f3a760fd0b7c915d29e99947672d235348e116794d75"
+    },
+    "500": {
+      "minimum_peak_stationary_torque_nm": [
+        0.5527218313892698,
+        0.5528121407757758
+      ],
+      "witness_phase_rad": 5.302480397585376,
+      "witness_gravity_effort_nm": [
+        [
+          0.23897682963495212,
+          0.23897683078175752
+        ],
+        [
+          -0.5528120836259481,
+          -0.5528120831234992
+        ],
+        [
+          0.5528121406636199,
+          0.5528121407757758
+        ]
+      ],
+      "cover": [
+        {
+          "depth": 8,
+          "accepted": 253,
+          "open": 3
+        },
+        {
+          "depth": 9,
+          "accepted": 3,
+          "open": 3
+        },
+        {
+          "depth": 10,
+          "accepted": 3,
+          "open": 3
+        },
+        {
+          "depth": 11,
+          "accepted": 3,
+          "open": 3
+        },
+        {
+          "depth": 12,
+          "accepted": 3,
+          "open": 3
+        },
+        {
+          "depth": 13,
+          "accepted": 3,
+          "open": 3
+        },
+        {
+          "depth": 14,
+          "accepted": 4,
+          "open": 2
+        },
+        {
+          "depth": 15,
+          "accepted": 3,
+          "open": 1
+        },
+        {
+          "depth": 16,
+          "accepted": 2,
+          "open": 0
+        }
+      ],
+      "cover_digest": "329823b161ba12d163921d0c0885bb59c707a9445173d446dfdd7cbb2d7eda81"
+    }
+  },
+  "moving": {
+    "exact_target": {
+      "period_ms": 3023,
+      "continuous_mechanics": {
+        "full_cover": true,
+        "proved_mechanical_violation": false,
+        "levels": [
+          {
+            "subdivision_depth": 0,
+            "accepted": 2434,
+            "open": 589,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 1,
+            "accepted": 430,
+            "open": 748,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 2,
+            "accepted": 471,
+            "open": 1025,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 3,
+            "accepted": 678,
+            "open": 1372,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 4,
+            "accepted": 1030,
+            "open": 1714,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 5,
+            "accepted": 1930,
+            "open": 1498,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 6,
+            "accepted": 2620,
+            "open": 376,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 7,
+            "accepted": 444,
+            "open": 308,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 8,
+            "accepted": 616,
+            "open": 0,
+            "proved_violation_intervals": 0
+          }
+        ],
+        "verified_speed_upper_radps": 1.9999999027196749,
+        "verified_effort_upper_nm": 0.6338525212279176,
+        "verified_joint_angle_cosine_lower": -0.11820818156418635
+      },
+      "thermal": {
+        "absolute": {
+          "source_substeps_per_ms": 8,
+          "thermal_enclosure_cells": 24184,
+          "periodic_initial_c_by_motor": [
+            [
+              34.12607170470492,
+              34.29148776529481
+            ],
+            [
+              34.2919046851005,
+              34.35956663948416
+            ],
+            [
+              31.610411726460978,
+              31.63096023853285
+            ]
+          ],
+          "periodic_peak_c_by_motor": [
+            [
+              34.43444757923332,
+              34.598514820006265
+            ],
+            [
+              34.45002160748116,
+              34.51834062325076
+            ],
+            [
+              31.639837450221734,
+              31.66018249808925
+            ]
+          ],
+          "peak_upper_global_c": 34.598514820006265,
+          "source_time_s_where_upper_envelope_peaks_by_motor": [
+            0.6115,
+            2.399,
+            0.726625
+          ],
+          "passes_cap": true
+        }
+      },
+      "passed": true
+    },
+    "robust_offset": {
+      "period_ms": 2716,
+      "continuous_mechanics": {
+        "full_cover": true,
+        "proved_mechanical_violation": false,
+        "levels": [
+          {
+            "subdivision_depth": 0,
+            "accepted": 2468,
+            "open": 248,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 1,
+            "accepted": 148,
+            "open": 348,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 2,
+            "accepted": 217,
+            "open": 479,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 3,
+            "accepted": 316,
+            "open": 642,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 4,
+            "accepted": 480,
+            "open": 804,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 5,
+            "accepted": 860,
+            "open": 748,
+            "proved_violation_intervals": 0
+          },
+          {
+            "subdivision_depth": 6,
+            "accepted": 1496,
+            "open": 0,
+            "proved_violation_intervals": 0
+          }
+        ],
+        "verified_speed_upper_radps": 1.999999271800452,
+        "verified_effort_upper_nm": 0.2936770675519451,
+        "verified_joint_angle_cosine_lower": -0.07959026975671003
+      },
+      "thermal": {
+        "absolute": {
+          "source_substeps_per_ms": 8,
+          "thermal_enclosure_cells": 21728,
+          "periodic_initial_c_by_motor": [
+            [
+              33.84934017898465,
+              33.93983755579815
+            ],
+            [
+              33.67509005736104,
+              33.7105517786731
+            ],
+            [
+              32.055378856773665,
+              32.06654078831304
+            ]
+          ],
+          "periodic_peak_c_by_motor": [
+            [
+              33.85393043470604,
+              33.94433681015699
+            ],
+            [
+              33.69391989730498,
+              33.72941972384164
+            ],
+            [
+              32.05966660807523,
+              32.07081450514507
+            ]
+          ],
+          "peak_upper_global_c": 33.94433681015699,
+          "source_time_s_where_upper_envelope_peaks_by_motor": [
+            1.50275,
+            2.025375,
+            1.589625
+          ],
+          "passes_cap": true
+        },
+        "squared": {
+          "source_substeps_per_ms": 8,
+          "thermal_enclosure_cells": 21728,
+          "periodic_initial_c_by_motor": [
+            [
+              32.86477070826649,
+              33.02470181950463
+            ],
+            [
+              33.05068156317433,
+              33.114287372638834
+            ],
+            [
+              29.995332933875808,
+              30.010974451227444
+            ]
+          ],
+          "periodic_peak_c_by_motor": [
+            [
+              32.87305156018935,
+              33.03289565589867
+            ],
+            [
+              33.083020357593234,
+              33.146824197371856
+            ],
+            [
+              30.00133036147761,
+              30.01696139974846
+            ]
+          ],
+          "peak_upper_global_c": 33.146824197371856,
+          "source_time_s_where_upper_envelope_peaks_by_motor": [
+            1.5010000000000001,
+            2.011875,
+            1.586875
+          ],
+          "passes_cap": true
+        }
+      },
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "scope": "Arithmetic, source commitments and dyadic cover audit of matched-equilibrium squared torque heating",
+  "source_sha256": {
+    "fitted-square-circle-screen-v1.jsonl": "295f91f47b0ccf72e758eb9c8e867c7c0974a2df25b2e6a55324074684839c3a",
+    "fitted-square-circle-verify-v1.jsonl": "433cb10b0df0598c8be1ef777cd3792517c0daa7eae61d4867edd97430a59874",
+    "fitted-square-circle-order8-v1.jsonl": "c79656820cc2e0b41092a4f52e791adfe49d876eca1c4de1535eb146026c6995",
+    "fitted-square-circle-order8-fine-verify-v1.jsonl": "08848e711d7f2b80cfb4d0386e598fae4235fbc556a0fa31287dbaa2cc2d8e8c",
+    "square-cubic-74-v1.jsonl": "0fa13fab7323b814ecad27a94495d9a00798b064a5359b89f4db32e89f842667",
+    "square-cubic-74-certificate-v1.json": "1803c13a04829b784ab8909a0a224e4a271b71ab877a334c44cbd663fd457f8b",
+    "square43-trust-stronger-certificate-v1.json": "7952d8e064424c5494d8714e1e6577580e87975fbb0ad688332bb1d726d5c5af",
+    "square43-trust-selected-v1.jsonl": "1f6d844ba4a54710a24304ad168b6dacd96f47a1b1ca2a5494d1502981ab652e",
+    "square43-trust-12-v1.jsonl": "8d26f741229f0f6ce9390b36d1286dd171684f34289fbb565ee26000cf85f5f8",
+    "target-43.json": "42cfaaa04769990df38b80190be998c3b16b5a7303cc309b5cd3b09ae24b5110"
+  },
+  "circle": {
+    "source_nodes": 128,
+    "nominal_static_exclusion_nominations": 32,
+    "initial_nominal_dynamic_exclusions": 30,
+    "nominal_exclusions_after_node_74": 31,
+    "remaining_unresolved_nodes": [],
+    "nominal_exclusions_after_node_43": 32,
+    "low_order_exclusion_covers": {
+      "44": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 17,
+        "accepted_phase_cells": 8641,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "nominal"
+      },
+      "45": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 15,
+        "accepted_phase_cells": 6265,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "46": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 15,
+        "accepted_phase_cells": 4467,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "47": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 14,
+        "accepted_phase_cells": 3748,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "48": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 2637,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "49": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 2498,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "50": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 2397,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "51": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 2272,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "52": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 12,
+        "accepted_phase_cells": 2173,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "53": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 12,
+        "accepted_phase_cells": 2183,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "54": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 2676,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "55": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 14,
+        "accepted_phase_cells": 2740,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "56": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 2338,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "57": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 2152,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "58": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 2059,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "59": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 1969,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "60": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 1920,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "61": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 1876,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "62": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 1837,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "63": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 1813,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "64": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 1809,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "65": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 1818,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "66": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 1846,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "67": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 1916,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "68": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 1999,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "69": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 2288,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "70": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 13,
+        "accepted_phase_cells": 2564,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "71": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 14,
+        "accepted_phase_cells": 3260,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "72": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 14,
+        "accepted_phase_cells": 4532,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "favorable"
+      },
+      "73": {
+        "phase_coverage_fraction": "1",
+        "max_observed_depth": 15,
+        "accepted_phase_cells": 6492,
+        "unresolved_phase_cells": 0,
+        "covered_calibration_corner": "nominal"
+      }
+    },
+    "verified_nominal_exclusion_indices": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ]
+  },
+  "node_73": {
+    "phase_coverage_fraction": "1",
+    "max_observed_depth": 18,
+    "accepted_phase_cells": 24448,
+    "unresolved_phase_cells": 0,
+    "source_cover_integer_units": 2097152,
+    "squared_torque_lower_nm2": "0.0634620648646465",
+    "rms_lower_nm": "0.25191678162569175",
+    "favorable_matched_cap_rms_nm": "0.2519125683060109289617486339",
+    "gap_nm": "0.0000042133196808210382513661"
+  },
+  "node_74": {
+    "phase_coverage_fraction": "1",
+    "max_observed_depth": 18,
+    "accepted_phase_cells": 20428,
+    "unresolved_phase_cells": 0,
+    "old_loss_normalization_nm": "0.15",
+    "old_normalized_lower_bound_nm": "0.4099002171253175",
+    "squared_torque_lower_nm2": "0.061485032568797625",
+    "converted_rms_bound_nm": "0.2479617562625285669679616875",
+    "nominal_matched_cap_rms_nm": "0.2479608482871125611745513866",
+    "gap_nm": "9.079754160057934103009E-7"
+  },
+  "node_43": {
+    "phase_coverage_fraction": "1",
+    "max_observed_depth": 20,
+    "accepted_phase_cells": 25865,
+    "unresolved_phase_cells": 0,
+    "target_index": 43,
+    "target_m_exact_decimal": [
+      "0.24858972558067782",
+      "-0.16",
+      "-0.3142271389999728"
+    ],
+    "source_urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+    "selected_candidate_sha256": "1f6d844ba4a54710a24304ad168b6dacd96f47a1b1ca2a5494d1502981ab652e",
+    "directed_certificate_sha256": "7952d8e064424c5494d8714e1e6577580e87975fbb0ad688332bb1d726d5c5af",
+    "parent_candidate_journal_sha256": "8d26f741229f0f6ce9390b36d1286dd171684f34289fbb565ee26000cf85f5f8",
+    "directed_phase_cover_sha256": "7a8467af04cf510ba733605335311991ab5a86559b8e30d4554285522c62e16b",
+    "squared_torque_lower_nm2": "0.061590006058995270",
+    "squared_torque_threshold_nm2": "0.061590",
+    "converted_rms_bound_nm": "0.2481733387352381774778417623",
+    "nominal_matched_cap_rms_nm": "0.2479608482871125611745513866",
+    "gap_nm": "0.0002124904481256163032903757"
+  }
+}

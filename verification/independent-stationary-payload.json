@@ -1,0 +1,333 @@
+{
+  "input_sha256": {
+    "arm.urdf": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+    "exact.json": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+    "band.json": "94b280f54a6a9a430d229badd85e1618f3d8e1a5de3e4b3e52f12da4b6b7ed85",
+    "continuous.json": "bd8f2ef554e9fc94a1aae114434fe10bbe5c5ec5d6b32dcd71d026d33b6af845"
+  },
+  "target_m": [
+    0.20960107068765566,
+    -0.16,
+    -0.4427555093430282
+  ],
+  "source_pinocchio_version": "4.1.0",
+  "scope": "Released fixed-tip planar chart, stationary calibrated steady states, fixed point mass centered at EE.",
+  "method": "Independent exact IK and explicit point inertia in source RNEA. At a fixed phase, two linear inequalities per motor bound the mass. All-phase endpoint estimates use an independent gravity derivative limit and no joint-limit pruning.",
+  "positive_witnesses": {
+    "favorable": {
+      "rating_nm": 0.25191256830601094,
+      "pose_checks": [
+        {
+          "q_rad": [
+            -0.008468232111147611,
+            -0.74776276192582,
+            1.6798955053544813
+          ],
+          "gravity_effort_unloaded_nm": [
+            -0.2594559277203837,
+            -0.2599232803716134,
+            0.024276582588129272
+          ],
+          "payload_slope_nm_kg": [
+            0.19228650344590215,
+            0.20807025263167045,
+            1.4870498164232857
+          ],
+          "released_mass_interval_kg": [
+            0.03922979264712211,
+            0.1530789239037544
+          ],
+          "released_mass_endpoint_max_effort_nm": [
+            0.25191256806136086,
+            0.2519125682774814
+          ],
+          "independent_mass_interval_with_margin_kg": [
+            0.03922979657537462,
+            0.15307892325046732
+          ],
+          "max_effort_at_100g_nm": 0.24022727737579352
+        },
+        {
+          "q_rad": [
+            0.03471239841099477,
+            -0.8248442742628296,
+            1.683048484979994
+          ],
+          "gravity_effort_unloaded_nm": [
+            -0.21388706987139383,
+            -0.27112063566470845,
+            0.023700834229228827
+          ],
+          "payload_slope_nm_kg": [
+            0.1922865034459014,
+            0.12759905673709562,
+            1.4517995172543605
+          ],
+          "released_mass_interval_kg": [
+            0.1505345569862737,
+            0.15719231983226928
+          ],
+          "released_mass_endpoint_max_effort_nm": [
+            0.25191256818692337,
+            0.2519125682778104
+          ],
+          "independent_mass_interval_with_margin_kg": [
+            0.15053456389002728,
+            0.15719231916289345
+          ],
+          "max_effort_at_100g_nm": 0.2583607299909989
+        },
+        {
+          "q_rad": [
+            0.03588761124137818,
+            -0.8269135773855015,
+            1.6830731516934696
+          ],
+          "gravity_effort_unloaded_nm": [
+            -0.21263532718378356,
+            -0.2714128417038243,
+            0.023684226102753808
+          ],
+          "payload_slope_nm_kg": [
+            0.19228650344590245,
+            0.1254099422942917,
+            1.4507826718752184
+          ],
+          "released_mass_interval_kg": [
+            0.15549224536928474,
+            0.15731394274241592
+          ],
+          "released_mass_endpoint_max_effort_nm": [
+            0.25191256818485247,
+            0.2519125682778211
+          ],
+          "independent_mass_interval_with_margin_kg": [
+            0.15549225237703482,
+            0.15731394207256358
+          ],
+          "max_effort_at_100g_nm": 0.2588718474743951
+        }
+      ],
+      "independent_connected_mass_band_kg": [
+        0.03922979657537462,
+        0.15731394207256358
+      ]
+    },
+    "nominal": {
+      "rating_nm": 0.24796084828711257,
+      "pose_checks": [
+        {
+          "q_rad": [
+            -0.007308536765671059,
+            -0.749858465043918,
+            1.6800373015998171
+          ],
+          "gravity_effort_unloaded_nm": [
+            -0.2582431716897923,
+            -0.2602355704490772,
+            0.02426199758107937
+          ],
+          "payload_slope_nm_kg": [
+            0.1922865034459018,
+            0.20590876385116624,
+            1.4861568551488915
+          ],
+          "released_mass_interval_kg": [
+            0.05961243228652693,
+            0.1505216962145935
+          ],
+          "released_mass_endpoint_max_effort_nm": [
+            0.2479608482067971,
+            0.24796084825903644
+          ],
+          "independent_mass_interval_with_margin_kg": [
+            0.05961243675299302,
+            0.1505216955606088
+          ],
+          "max_effort_at_100g_nm": 0.23964469406396055
+        },
+        {
+          "q_rad": [
+            0.02649844423565434,
+            -0.8103374759235918,
+            1.682785575504031
+          ],
+          "gravity_effort_unloaded_nm": [
+            -0.22261925203116611,
+            -0.2690595574539158,
+            0.023815527105993266
+          ],
+          "payload_slope_nm_kg": [
+            0.19228650344590217,
+            0.1429018330940184,
+            1.4588216627640007
+          ],
+          "released_mass_interval_kg": [
+            0.14764477702962278,
+            0.1536481990050892
+          ],
+          "released_mass_endpoint_max_effort_nm": [
+            0.24796084816962508,
+            0.24796084825929157
+          ],
+          "independent_mass_interval_with_margin_kg": [
+            0.14764478320527843,
+            0.15364819833867532
+          ],
+          "max_effort_at_100g_nm": 0.25476937414451395
+        },
+        {
+          "q_rad": [
+            0.02767053572726824,
+            -0.8124121705016504,
+            1.6828327768081515
+          ],
+          "gravity_effort_unloaded_nm": [
+            -0.22137500567938806,
+            -0.2693556657194169,
+            0.02379930947584529
+          ],
+          "payload_slope_nm_kg": [
+            0.19228650344590298,
+            0.14071797313939138,
+            1.4578287294267998
+          ],
+          "released_mass_interval_kg": [
+            0.1520404044650651,
+            0.15376397395570096
+          ],
+          "released_mass_endpoint_max_effort_nm": [
+            0.24796084816779965,
+            0.24796084825930037
+          ],
+          "independent_mass_interval_with_margin_kg": [
+            0.152040410723591,
+            0.15376397328882715
+          ],
+          "max_effort_at_100g_nm": 0.25528386840547773
+        }
+      ],
+      "independent_connected_mass_band_kg": [
+        0.05961243675299302,
+        0.15376397328882715
+      ]
+    },
+    "adverse": {
+      "rating_nm": 0.24404761904761904,
+      "pose_checks": [
+        {
+          "q_rad": [
+            -0.007308536765671059,
+            -0.749858465043918,
+            1.6800373015998171
+          ],
+          "gravity_effort_unloaded_nm": [
+            -0.2582431716897923,
+            -0.2602355704490772,
+            0.02426199758107937
+          ],
+          "payload_slope_nm_kg": [
+            0.1922865034459018,
+            0.20590876385116624,
+            1.4861568551488915
+          ],
+          "released_mass_interval_kg": [
+            0.07861710782284044,
+            0.14788857628146337
+          ],
+          "released_mass_endpoint_max_effort_nm": [
+            0.24404761895972227,
+            0.24404761901998592
+          ],
+          "independent_mass_interval_with_margin_kg": [
+            0.07861711225248785,
+            0.14788857562718058
+          ],
+          "max_effort_at_100g_nm": 0.23964469406396055
+        },
+        {
+          "q_rad": [
+            0.018305988586056532,
+            -0.7957937042947727,
+            1.6823656461966925
+          ],
+          "gravity_effort_unloaded_nm": [
+            -0.23129918055018028,
+            -0.26697135338333616,
+            0.023927500743834953
+          ],
+          "payload_slope_nm_kg": [
+            0.19228650344590192,
+            0.15816787697256132,
+            1.4656772962595088
+          ],
+          "released_mass_interval_kg": [
+            0.1449329338574428,
+            0.15018320802137194
+          ],
+          "released_mass_endpoint_max_effort_nm": [
+            0.2440476189316998,
+            0.24404761902017877
+          ],
+          "independent_mass_interval_with_margin_kg": [
+            0.1449329394469516,
+            0.15018320735781543
+          ],
+          "max_effort_at_100g_nm": 0.25115456568608
+        },
+        {
+          "q_rad": [
+            0.019475046334947843,
+            -0.7978735993720641,
+            1.6824352021676368
+          ],
+          "gravity_effort_unloaded_nm": [
+            -0.23006237520835326,
+            -0.2672713163937575,
+            0.02391167004406216
+          ],
+          "payload_slope_nm_kg": [
+            0.192286503445902,
+            0.15598925913797887,
+            1.4647080564592194
+          ],
+          "released_mass_interval_kg": [
+            0.14888010618205713,
+            0.1502933966979587
+          ],
+          "released_mass_endpoint_max_effort_nm": [
+            0.2440476189300348,
+            0.2440476190201837
+          ],
+          "independent_mass_interval_with_margin_kg": [
+            0.1488801118389578,
+            0.1502933960339597
+          ],
+          "max_effort_at_100g_nm": 0.2516723904799596
+        }
+      ],
+      "independent_connected_mass_band_kg": [
+        0.07861711225248785,
+        0.1502933960339597
+      ]
+    }
+  },
+  "endpoint_mesh_samples": 32768,
+  "additional_numerical_margin_nm": 1e-09,
+  "negative_endpoint_tests": [
+    {
+      "mass_kg": 0.0,
+      "pinocchio_mesh_sample_min_max_effort_nm": 0.25983470238229667,
+      "analytic_rounded_up_lipschitz_nm_per_rad": 5,
+      "independent_lower_across_phase_nm": 0.2593553323860824,
+      "source_directed_lower_nm": 0.25973688068102524
+    },
+    {
+      "mass_kg": 0.5,
+      "pinocchio_mesh_sample_min_max_effort_nm": 0.5528200315865498,
+      "analytic_rounded_up_lipschitz_nm_per_rad": 12,
+      "independent_lower_across_phase_nm": 0.5516695449956356,
+      "source_directed_lower_nm": 0.5527218313892698
+    }
+  ]
+}

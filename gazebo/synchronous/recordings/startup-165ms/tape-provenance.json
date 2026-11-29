@@ -1,0 +1,38 @@
+{
+  "zero": {
+    "original_sha256": "1c63c84f93dc9fed5e9874af6f3670977ae87ff561a046b8b87f33b8be5dc4d5",
+    "public_members_sha256": {
+      "course/authority.json": "06dced58e5927d4acbb3c40215b8464446b29df4f448d70ffb14ef2898227fd1",
+      "course/controller.jsonl": "23073e210ae8efcf60c543614638a05d4cfc69f02ca2f1b8ff1f46d38292019b",
+      "course/joints.bin": "37aa9b19bf51eecbacec7f5c11405cc8b65480bd87abaa3fdbb084fe861a2507",
+      "course/physics.bin": "0ce01a2784bc76a50119c7b0b46a748e9db73c17b274f880e1918456875141e4",
+      "course/plant-provenance.json": "e492dbffb2c7ec09a80694802c9dd40d73ab12da944b4701b6c41fb41bf8d6d7",
+      "course/score.json": "9be5df97f502b7940fff224aebdc7ae85898e67b1306ebd42c849de10f611c97"
+    },
+    "omitted_members_sha256": {
+      "course/authored-expanded.urdf": "4ce03e494e3d4839c2764e4f4bb836c9e0bb382d684d0c2f8d41b5d1ff761e71",
+      "course/authored-model.sdf": "7bd91829c7c1d717a33b5b5d454f9579ba9d43607ce580cf4127ece881008d69",
+      "course/gazebo.log": "c51fb592ac28db100981fd08276662c6edeadcff8a1520c461d5e90ba658fad9",
+      "course/run-complete.json": "9ca334c85af00998a6b976d9ca1ef18e5e4401b19bb41e8663e181bcedb45720",
+      "course/synchronous.world": "f71e163fb2f745438ac384a39a06e35ffc80f439aaf0a882bebc978c1d1989d2"
+    }
+  },
+  "gravity": {
+    "original_sha256": "c39a5cbf1307f78a73f83d9fddc4fe0882941ca379f15d3039461445a363c63b",
+    "public_members_sha256": {
+      "course/authority.json": "06dced58e5927d4acbb3c40215b8464446b29df4f448d70ffb14ef2898227fd1",
+      "course/controller.jsonl": "25b0503a30d87e128882785ed44d8f155aabd576632622b6649046e5b3c84de2",
+      "course/joints.bin": "ac972c3137b4d4be91fa992ddb6d9119b26717bbc1c7ea0965d218145f82ddb5",
+      "course/physics.bin": "63615d757efff72b841fdfb4742f3c599f1e7052d6d7807f40e6a87675924b5a",
+      "course/plant-provenance.json": "e492dbffb2c7ec09a80694802c9dd40d73ab12da944b4701b6c41fb41bf8d6d7",
+      "course/score.json": "dd5cd0903ae2e1df94d762189fb4829ce588693488acfbc74075e0fc6449005a"
+    },
+    "omitted_members_sha256": {
+      "course/authored-expanded.urdf": "4ce03e494e3d4839c2764e4f4bb836c9e0bb382d684d0c2f8d41b5d1ff761e71",
+      "course/authored-model.sdf": "7bd91829c7c1d717a33b5b5d454f9579ba9d43607ce580cf4127ece881008d69",
+      "course/gazebo.log": "fac42c59ba0be265eb5eea01bc89349687e225f6e0ad2bbdc2c43e347a7c31f0",
+      "course/run-complete.json": "ea05a84c21bbb13e253a4834ba359f35f03e8838ff36cfcd792e30cdbb4b5a72",
+      "course/synchronous.world": "f71e163fb2f745438ac384a39a06e35ffc80f439aaf0a882bebc978c1d1989d2"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "source_urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+  "nearby_witness_sha256": "5cd9ea96208abadc5b461d62df19377d95b75383349d51b5a3d32d7ccfa3ffad",
+  "ambient_c": 25.0,
+  "limit_c": 35.0,
+  "favorable_rating_nm": "[0.251912568306010928961748633879781420765023396, 0.251912568306010928961748633879781420765034875]",
+  "exact_tool_position_disks": [
+    {
+      "index": 74,
+      "radius_m": 0.00024999999999999995,
+      "verified_feasible_static_offset_upper_m": 0.00033741414980543126,
+      "positive_control_retained": true,
+      "excluded": true,
+      "position_cells": 12,
+      "visited_angle_boxes": 2254,
+      "discarded": {
+        "third-link length": 624,
+        "motor 1": 265,
+        "motor 2": 208
+      },
+      "disk_exterior_cells": 1,
+      "position_depth": 3
+    },
+    {
+      "index": 73,
+      "radius_m": 0.0034999999999999996,
+      "verified_feasible_static_offset_upper_m": 0.004618426257684202,
+      "positive_control_retained": true,
+      "excluded": true,
+      "position_cells": 12,
+      "visited_angle_boxes": 1858,
+      "discarded": {
+        "third-link length": 532,
+        "motor 1": 198,
+        "motor 2": 169
+      },
+      "disk_exterior_cells": 1,
+      "position_depth": 3
+    }
+  ]
+}

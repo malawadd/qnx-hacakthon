@@ -1,0 +1,24 @@
+{
+  "duration_s": 174.4,
+  "fps": 15,
+  "frames": 2616,
+  "chapter_start_s": [
+    0.0,
+    18.666666666666668,
+    34.46666666666667,
+    53.666666666666664,
+    70.73333333333333,
+    90.0,
+    108.26666666666667,
+    128.4,
+    146.0,
+    166.0
+  ],
+  "fully_decoded": [
+    "hold-position.mp4",
+    "hold-position-local-voice.mp4"
+  ],
+  "public_video": "hold-position.mp4",
+  "captioned_public_video_fully_decoded": true,
+  "local_voice_preview_packaged": false
+}

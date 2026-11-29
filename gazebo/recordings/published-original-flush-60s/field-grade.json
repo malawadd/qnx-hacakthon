@@ -1,0 +1,55 @@
+{
+  "requested_s": 60,
+  "scored_physics_ticks": 60000,
+  "complete_contiguous_requested_horizon": true,
+  "field_clock_origin_ns": 1000000,
+  "first_and_last_scored_physics_clock_ns": [
+    2000000,
+    60001000000
+  ],
+  "first_scored_post_step_q_rad": [
+    -0.5999596573243438,
+    0.5999221051703032,
+    0.6000195590606698
+  ],
+  "whole_course_tool_rmse_mm": 22.604314442065434,
+  "peak_tool_error_mm": 65.33139622156298,
+  "last_recorded_second_rmse_mm": 22.40686753733159,
+  "maximum_joint_speed_rad_s": 1.8411650724425976,
+  "maximum_actuator_boundary_effort_nm": 1.391849470027768,
+  "total_absolute_joint_travel_rad": 23.137721875104678,
+  "delivered_effort_thermal_model_peak_c": 36.09294537117392,
+  "delivered_effort_thermal_model_first_cap_crossing_s": 41.363,
+  "observed_thermal_topic_peak_at_control_callbacks_c": 30.63677370746682,
+  "first_received_thermal_topic_cap_crossing_at_control_callbacks_s": null,
+  "joint_effort_source": "Gazebo JointForceCmd before each signed DART physics step",
+  "physics_ticks_with_full_engine_reaction_and_wrench_channels": [
+    0,
+    60000
+  ],
+  "over_temperature_ms": 18638,
+  "over_speed_ms": 0,
+  "over_effort_ms": 0,
+  "over_position_ms": 0,
+  "source_control_callbacks": 6697,
+  "expected_control_callbacks_over_full_window": 24000,
+  "first_command_elapsed_ms": 2,
+  "last_command_elapsed_ms": 18839,
+  "max_sim_command_gap_ms": 27,
+  "max_joint_state_age_ms": 55.0,
+  "max_thermal_receipt_age_ms": 27.0,
+  "reported_thermal_state": "Fitted source observer on the asynchronous ROS effort command topic",
+  "source_observer_publications": {
+    "publication_count": 14916,
+    "peak_published_c": 30.63677370746682,
+    "first_published_cap_crossing_s": null,
+    "last_published_sim_ns": 18840000000,
+    "publication_tape_was_live": true
+  },
+  "checkpoint_files_sha256": {
+    "commands.jsonl.gz": "7e3bc4118a1ed37517ba3cb2fed65d821d36a4d3a6ff07d7017c420c7ea73cdc",
+    "physics-state.bin.gz": "2e216fc2306830427acdd16a06af07a6c81b607e54f9d98833e618490d7cb23f",
+    "physics.bin.gz": "42ce4705dc37fb3b7cfb351bdc36d8bee03190072e415521e142e4872112784d",
+    "temperature.jsonl.gz": "108322bcdfc61570482fe7a47b37e067a6f664bed9d0aa80c3f312d9774b04e6"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "checked_sources": "Fresh pinned upstream fetch and independent release-folder SDK builds",
+  "qnx_binary_rebuild": "Both ELF64 binaries exact by SHA-256",
+  "windows_tape_check": "Full native requests fed to freshly built Windows workers. Every response field matches except measured native elapsed time.",
+  "total_windows_protocol_operations": 456013,
+  "products": {
+    "direct-offset": {
+      "windows_clean_sha256": "77ac9580684fb7ad59556ba701547887bcac6b771ffa53fb184042bf64a99a2b",
+      "windows_reference_sha256": "62f524f5509a8b3474261c839f7f8ae707fa653300431fbc35837d7f1308e56d",
+      "windows_replies_exact_excluding_clock": 2000
+    },
+    "adaptive-static": {
+      "windows_clean_sha256": "66d843a4276d80142233d2a03add6f6a406a0885ef3e7d7b1c25a14284aaddba",
+      "windows_reference_sha256": "5a037c3fe2d06643b1dc8b3223d3f54cdb9a5c729a4d386f11bf087f4adf1d9e",
+      "windows_replies_exact_excluding_clock": 2000,
+      "qnx_clean_sha256": "45caed8b52f39c2bd62b089897262d28b41034079eaa3c2e24323c4d4c1435bf",
+      "qnx_reference_sha256": "45caed8b52f39c2bd62b089897262d28b41034079eaa3c2e24323c4d4c1435bf",
+      "qnx_binary_bitwise_exact": true
+    },
+    "matched-reserve": {
+      "windows_clean_sha256": "d95b790b7b68d8d0bd06e8a0539ebbd54c91e5e8e4a001506611d3c503adc5b4",
+      "windows_reference_sha256": "3bcc7e6433e5f7ef6bdd5b35ae20074d451216b3dbc986423959dbbc7de997bd",
+      "windows_replies_exact_excluding_clock": 2000,
+      "qnx_clean_sha256": "bed302b917997223395b8d19104685ceaed45fea3f80bb250342db7a99c08e5a",
+      "qnx_reference_sha256": "bed302b917997223395b8d19104685ceaed45fea3f80bb250342db7a99c08e5a",
+      "qnx_binary_bitwise_exact": true
+    }
+  },
+  "windows_cases": {
+    "direct-offset-cold": {
+      "operation_count": 120001,
+      "exact_except_native_elapsed_ns": true,
+      "independent_windows_binary_sha256": "77ac9580684fb7ad59556ba701547887bcac6b771ffa53fb184042bf64a99a2b"
+    },
+    "adaptive-static-cold": {
+      "operation_count": 120002,
+      "exact_except_native_elapsed_ns": true,
+      "independent_windows_binary_sha256": "66d843a4276d80142233d2a03add6f6a406a0885ef3e7d7b1c25a14284aaddba"
+    },
+    "matched-reserve-cold": {
+      "operation_count": 120002,
+      "exact_except_native_elapsed_ns": true,
+      "independent_windows_binary_sha256": "d95b790b7b68d8d0bd06e8a0539ebbd54c91e5e8e4a001506611d3c503adc5b4"
+    },
+    "adaptive-static-warm": {
+      "operation_count": 24002,
+      "exact_except_native_elapsed_ns": true,
+      "independent_windows_binary_sha256": "66d843a4276d80142233d2a03add6f6a406a0885ef3e7d7b1c25a14284aaddba"
+    },
+    "matched-reserve-warm": {
+      "operation_count": 24002,
+      "exact_except_native_elapsed_ns": true,
+      "independent_windows_binary_sha256": "d95b790b7b68d8d0bd06e8a0539ebbd54c91e5e8e4a001506611d3c503adc5b4"
+    },
+    "finite-reserved-cold": {
+      "operation_count": 24002,
+      "exact_except_native_elapsed_ns": true,
+      "independent_windows_binary_sha256": "77ac9580684fb7ad59556ba701547887bcac6b771ffa53fb184042bf64a99a2b"
+    },
+    "finite-bound-cold": {
+      "operation_count": 24002,
+      "exact_except_native_elapsed_ns": true,
+      "independent_windows_binary_sha256": "77ac9580684fb7ad59556ba701547887bcac6b771ffa53fb184042bf64a99a2b"
+    }
+  }
+}

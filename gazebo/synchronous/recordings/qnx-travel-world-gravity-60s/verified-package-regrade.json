@@ -1,0 +1,30 @@
+{
+  "qnx-travel-world-gravity-60s": {
+    "policy": "qnx",
+    "physics_ticks": 60000,
+    "control_releases": 24000,
+    "complete_transmitted_wrench_ticks": 60000,
+    "physics_sha256": "f53943abdb44cfca213da4aa9f76eee500a67eb8fd43771c18a18299ca3afef2",
+    "joint_state_sha256": "92da2cef210548877bbffdc01c370e0f73d06539d8427816dcf6b8b35de4260f",
+    "whole_course_rmse_mm": 4.426487410912193,
+    "last_second_rmse_mm": 0.07344624923941012,
+    "first_entry_in_3_5_mm_s": 1.107,
+    "peak_temperature_c_by_motor": [
+      34.31071128550177,
+      34.2529369769552,
+      25.874157562394217
+    ],
+    "peak_speed_rad_s": 1.9997721927425254,
+    "peak_applied_effort_nm": 0.7230026429120222,
+    "over_speed_ms": 0,
+    "over_heat_ms": 0,
+    "effort_clipped_ms": 0,
+    "out_of_joint_bounds_ms": 0,
+    "native_wire": {
+      "request_sha256": "f726b9ee1ecc08866226eeae9fbd7abbedd85f610dfd2a04db68a8938ce1fa64",
+      "reply_sha256": "4dc8e2248ade18e60b902228b8b75d71c9656ef18f0fdcb9b3539d5b4347c54d",
+      "preflight_frames": 1,
+      "scheduled_effort_frames": 24000
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "policy": "direct-phase",
+  "route": "live Windows worker",
+  "realized_square_fraction": 0.01,
+  "pinocchio": "4.1.0",
+  "seconds": 300,
+  "decisions": 120000,
+  "rmse_mm": 4.616252505159274,
+  "peak_temperature_c": [
+    35.00001736078914,
+    34.913378577528505,
+    25.930473260534182
+  ],
+  "last_second_rmse_mm": 7.432443765566054,
+  "joint_travel_rad": [
+    257.47170332125177,
+    433.592912872672,
+    132.40414933723738
+  ],
+  "peak_speed_rad_s": 1.999555951349441,
+  "peak_effort_nm": 0.7265038946525482,
+  "violations": {
+    "temperature_ms": 310,
+    "speed_ms": 0,
+    "clipping_ms": 0,
+    "position_ms": 0
+  }
+}

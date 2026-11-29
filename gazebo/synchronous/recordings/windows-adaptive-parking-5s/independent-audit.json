@@ -1,0 +1,28 @@
+{
+  "policy": "windows",
+  "physics_ticks": 5000,
+  "control_releases": 2000,
+  "complete_transmitted_wrench_ticks": 5000,
+  "physics_sha256": "b8f00cd705efc7cee5d7ed291210a6f184f9fd65aecc16a78c11749fa2619d69",
+  "joint_state_sha256": "2c3b0fd50b3c5dfbf33c5d3f19e5da9bdff5257202214f98fa017158681b2c49",
+  "whole_course_rmse_mm": 27.84125103266979,
+  "last_second_rmse_mm": 2.1829291742073612e-12,
+  "first_entry_in_3_5_mm_s": 0.911,
+  "peak_temperature_c_by_motor": [
+    27.243268217964058,
+    27.003514858109245,
+    25.202116926771172
+  ],
+  "peak_speed_rad_s": 1.9999897691916717,
+  "peak_applied_effort_nm": 1.2673124536189244,
+  "over_speed_ms": 0,
+  "over_heat_ms": 0,
+  "effort_clipped_ms": 0,
+  "out_of_joint_bounds_ms": 0,
+  "native_wire": {
+    "request_sha256": "190900ef1d613d367533679cc6a0bf857065a0e9231f6f934df83f148b9309b1",
+    "reply_sha256": "618671e70545c6bbd21e7562ed7e3685eca791d4c98df7e9d1917a67daab4a45",
+    "preflight_frames": 2,
+    "scheduled_effort_frames": 2000
+  }
+}

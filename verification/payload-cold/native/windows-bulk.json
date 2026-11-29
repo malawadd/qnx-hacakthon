@@ -1,0 +1,15 @@
+{
+  "protocol_sha256": "8966fdf1bdf7694496e789950c49e80235cc9d689c10a0d30ef8097b02847f42",
+  "source_trace_prefix_sha256": "527319d1333a1c4d7aaaefeaa31caa8ddf02fe8d90f690a948128013e5d3d3f5",
+  "request_sha256": "cc4b57dfd31f6500c3ec8d2c540c9ab84000608621645db1ea262eff521b4575",
+  "expected_reply_sha256": "c49195f920826e3f0c83122e3c3ba403c17d516874b83cf1d80492ed523595f1",
+  "control_releases": 24000,
+  "physical_seconds": 60,
+  "point_payload_kg": 0.1,
+  "binary_sha256": "d34d9ee3167fae7eb677e0980d24b058a2155247870da6ef087c355855dafbbb",
+  "replayed_reply_sha256": "5a1e4cd512ca9fe1bb83dc98c6cd954ba9d24b5e2e6b6717a6285507706fd162",
+  "execution_scope": "Local Windows binary",
+  "maximum_requested_effort_difference_nm": 7.771561172376096e-16,
+  "replay_wall_s": 0.7538328999653459,
+  "all_released_efforts_match_within_1e_12_nm": true
+}

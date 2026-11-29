@@ -1,0 +1,101 @@
+{
+  "Periodic hold": {
+    "execution": "Native QNX 8",
+    "binary_sha256": "45069f9f07af79fc4bad08f84688da35402e0454579a550432e518e945ae1966",
+    "physics_sha256": "ffa48cdd7c7dd5e61a9248884094b8acda959cb32917124df2e88d944470d153",
+    "metrics": {
+      "whole_rmse_mm": 2.305641090651785,
+      "final_second_rmse_mm": 0.1401331581599055,
+      "peak_temperature_c": 34.93180422072758,
+      "peak_speed_rad_s": 1.999555951349441,
+      "violations_ms": {
+        "temperature": 0,
+        "speed": 0,
+        "clipping": 0
+      },
+      "total_joint_travel_rad": 823.0269850825031,
+      "travel_by_joint_rad": [
+        256.87942520468397,
+        433.7914902169606,
+        132.35606966085845
+      ],
+      "controller_updates": 120000,
+      "physics_steps": 300000,
+      "total_native_decisions": 120000
+    }
+  },
+  "Adaptive park": {
+    "execution": "Native QNX 8",
+    "binary_sha256": "1d47a90af248e678fb1eb6e61c109e8a1a234598ff1cf734101528c7c8d63817",
+    "physics_sha256": "f9dbab2c5c205bcfda7947362931bd9d55a88428eeedd23d9cd7f48e4df79646",
+    "metrics": {
+      "whole_rmse_mm": 8.893818043226434,
+      "final_second_rmse_mm": 9.128934228745416,
+      "peak_temperature_c": 34.99999785132644,
+      "peak_speed_rad_s": 1.9999864056386212,
+      "violations_ms": {
+        "temperature": 0,
+        "speed": 0,
+        "clipping": 0
+      },
+      "total_joint_travel_rad": 3.1074604765019442,
+      "travel_by_joint_rad": [
+        0.5912080423104584,
+        1.3952799869565196,
+        1.120972447234966
+      ],
+      "controller_updates": 120000,
+      "physics_steps": 300000,
+      "total_native_decisions": 120000
+    }
+  },
+  "Published SS-Epi": {
+    "execution": "Published SS-Epi \u00b7 Linux",
+    "source_adapter_sha256": "4b688b2285bff09107230b907ac70596c9011d202567e089a21a8fb7105562b6",
+    "physics_sha256": "e3088d6ac9ff46c1ff100fb72891248e3e1bd4fb9c0f99053d2c95550297d88f",
+    "metrics": {
+      "whole_rmse_mm": 70.8063398334216,
+      "final_second_rmse_mm": 22.44077528284096,
+      "peak_temperature_c": 34.999999999999595,
+      "peak_speed_rad_s": 5.20689507863715,
+      "violations_ms": {
+        "temperature": 0,
+        "speed": 20688,
+        "clipping": 0
+      },
+      "total_joint_travel_rad": 557.4599876110177,
+      "travel_by_joint_rad": [
+        152.21818349683215,
+        188.29315590939723,
+        216.94864820478833
+      ],
+      "controller_updates": 120000,
+      "physics_steps": 300000
+    }
+  },
+  "Reserve then move": {
+    "execution": "Native QNX 8",
+    "binary_sha256": "cc47c6025e6c84b48f711dc2ae8b6624c232ac2c0c2467d41e838b1705efaf5e",
+    "physics_sha256": "9c0d1dd3094aa39ebae98da64d7a59228e31d8f51331e40c444d187c98df8990",
+    "metrics": {
+      "whole_rmse_mm": 2.304761647491237,
+      "final_second_rmse_mm": 0.14987583672194046,
+      "peak_temperature_c": 34.995636652101204,
+      "peak_speed_rad_s": 1.999555951349441,
+      "violations_ms": {
+        "temperature": 0,
+        "speed": 0,
+        "clipping": 0
+      },
+      "total_joint_travel_rad": 673.6993860962035,
+      "travel_by_joint_rad": [
+        210.46080309265193,
+        355.13702092099845,
+        108.1015620825532
+      ],
+      "controller_updates": 120000,
+      "physics_steps": 300000,
+      "total_native_decisions": 120000
+    }
+  }
+}

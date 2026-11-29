@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "src/build_orbit.cmd": "9e7361c38d68266bb362f983364c79865f7d6985cdc87c347ea1e1a418fc79db",
+    "src/harmonic_hold.hpp": "fb00e230820e0c4ed6756cfbe61a376ea2974f8f2d32e37d003a36e4e3c2c3ec",
+    "src/guest_stdio.hpp": "15638e61589299ba1d1f96dea4bcf02bf30cca2b4e17d605e63f795875f71e0c",
+    "src/orbit_control.cpp": "7b7bef3acfe0342c1e0412e66ec8e973bb3c6df4f85509d3e2f09f44e82234d5",
+    "src/delayed_speed.hpp": "bcf505ed72fe13dfe08d08410ec292db0f62d241fb57287dbf199464b27ea942",
+    "model/model.json": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+    "model/harmonic_robot.hpp": "86836c21fe2d0f1aeed97e86104929eafb840760e56495ece9a72bdf727571ad",
+    "qp/linear-algebra.o": "2799dbdf62ef7728ddad9d95c6e11f5a5c55a43f16f5cc54f84169563b2ff108",
+    "qp/linear-algebra.obj": "a0105c512707d90071fd4134342e506eaef473f3f14ca21720373ba4e4bc162e",
+    "qp/solve.QP.o": "8f29eb53fb7e09aa721d30d2bf9c09e9884c8486dc456a77d034a876068a7149",
+    "qp/solve.QP.obj": "7b96c08ddaf76b8984847d6851ea1747785ffe9b9e508c74d901e8f46e2c879b",
+    "math/qr.o": "a799f48659807e0238433eddf784854e9db3fc061b378ede15ce2fd39853c2a0",
+    "math/qr.obj": "e40311ae79abf654b1440e9dc7263b0525232c29f312c9b53a3066f541be6660",
+    "math/norm.o": "8d807cf9eef5bb590b8fcdd2a632680913c33c0b2c053e2fa54e5b2403b87b3e",
+    "math/norm.obj": "f4619a19d8303252456ae69d9c2d604b4055ecd24794d365198d6b1d2a2680db"
+  },
+  "products": {
+    "orbit-control.exe": "65c740426830bbfb6d6b13a205ef0dabb969630a413d35c5a6ebf41389802354",
+    "orbit-control-tcp": "758762c99e5cd7c276ae245861d5ae931d85f94c1bd8718a66f410aab5ab1d23"
+  }
+}

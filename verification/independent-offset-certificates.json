@@ -1,0 +1,159 @@
+{
+  "moving_certificate_sha256": "29651a2a8163b7b819c5c2cd56b30b683711862a8b34cc940a881be40019794e",
+  "stationary_certificate_sha256": "8a02d1a836de98d5c5fb4cd6f67337480caf8026fa4972e15034c10f3b2c7cf3",
+  "stationary_replay_exact_bytes": true,
+  "corners": {
+    "favorable": {
+      "independent_exact_distance_m": "0.0033999999999999974928602690120726050368190149680962483549401137089",
+      "continuous_distance_upper_m": 0.0034000000000035126,
+      "stationary_exclusion_radius_m": "0.0040",
+      "same_coefficient_rating_nm": "0.2519125683060109289617486339",
+      "stationary_cover": {
+        "excluded": true,
+        "position_cells": 16,
+        "visited_angle_boxes": 2473,
+        "discarded": {
+          "third-link length": 727,
+          "motor 1": 276,
+          "motor 2": 191
+        },
+        "disk_exterior_cells": 5,
+        "position_depth": 4
+      },
+      "period_ms": 2734,
+      "mechanical": {
+        "coverage_fraction": "1",
+        "speed_rad_s": 1.999988341408019,
+        "effort_nm": 0.29747168311950173,
+        "absolute_principal_angle_upper_rad": 1.6719858688535207
+      },
+      "thermal": {
+        "absolute": {
+          "steady_periodic_peak_upper_c": 34.96909836931615,
+          "initial_periodic_lower_c": [
+            34.94577132459195,
+            34.87062313780197,
+            25.95672576597562
+          ],
+          "thermal_cells": 87488
+        },
+        "squared": {
+          "steady_periodic_peak_upper_c": 34.97668904422194,
+          "initial_periodic_lower_c": [
+            34.930329642211824,
+            34.92368046361087,
+            25.092191806043417
+          ],
+          "thermal_cells": 87488
+        }
+      },
+      "common_sufficient_phase_zero_initial_temperature_upper_c": [
+        34.930329642211824,
+        34.87062313780197,
+        25.092191806043417
+      ]
+    },
+    "nominal": {
+      "independent_exact_distance_m": "0.0065000000000000024152394569953533974321819517531128250432112407538",
+      "continuous_distance_upper_m": 0.006500000000003536,
+      "stationary_exclusion_radius_m": "0.0067",
+      "same_coefficient_rating_nm": "0.2479608482871125611745513866",
+      "stationary_cover": {
+        "excluded": true,
+        "position_cells": 63,
+        "visited_angle_boxes": 11335,
+        "discarded": {
+          "third-link length": 3117,
+          "motor 1": 1213,
+          "motor 2": 1113
+        },
+        "disk_exterior_cells": 34,
+        "position_depth": 7
+      },
+      "period_ms": 2724,
+      "mechanical": {
+        "coverage_fraction": "1",
+        "speed_rad_s": 1.9999919048315598,
+        "effort_nm": 0.2935828097918844,
+        "absolute_principal_angle_upper_rad": 1.6593696576496548
+      },
+      "thermal": {
+        "absolute": {
+          "steady_periodic_peak_upper_c": 34.922101926246434,
+          "initial_periodic_lower_c": [
+            34.89713374078623,
+            34.80415526743734,
+            25.974387851371663
+          ],
+          "thermal_cells": 87168
+        },
+        "squared": {
+          "steady_periodic_peak_upper_c": 34.87986797942675,
+          "initial_periodic_lower_c": [
+            34.83063381247172,
+            34.805899888281296,
+            25.09559104653676
+          ],
+          "thermal_cells": 87168
+        }
+      },
+      "common_sufficient_phase_zero_initial_temperature_upper_c": [
+        34.83063381247172,
+        34.80415526743734,
+        25.09559104653676
+      ]
+    },
+    "adverse": {
+      "independent_exact_distance_m": "0.0087000000000000133064592009491392493185938779307245256402419133910",
+      "continuous_distance_upper_m": 0.008700000000003526,
+      "stationary_exclusion_radius_m": "0.0089",
+      "same_coefficient_rating_nm": "0.2440476190476190476190476190",
+      "stationary_cover": {
+        "excluded": true,
+        "position_cells": 63,
+        "visited_angle_boxes": 11149,
+        "discarded": {
+          "third-link length": 3155,
+          "motor 1": 1182,
+          "motor 2": 1005
+        },
+        "disk_exterior_cells": 34,
+        "position_depth": 7
+      },
+      "period_ms": 2716,
+      "mechanical": {
+        "coverage_fraction": "1",
+        "speed_rad_s": 1.9999995706134455,
+        "effort_nm": 0.2899196857977556,
+        "absolute_principal_angle_upper_rad": 1.6491742162758658
+      },
+      "thermal": {
+        "absolute": {
+          "steady_periodic_peak_upper_c": 34.92777830802894,
+          "initial_periodic_lower_c": [
+            34.906345260170255,
+            34.81715004023222,
+            25.99057400618155
+          ],
+          "thermal_cells": 86912
+        },
+        "squared": {
+          "steady_periodic_peak_upper_c": 34.88917213968417,
+          "initial_periodic_lower_c": [
+            34.84669703119589,
+            34.8439618025588,
+            25.098775504771638
+          ],
+          "thermal_cells": 86912
+        }
+      },
+      "common_sufficient_phase_zero_initial_temperature_upper_c": [
+        34.84669703119589,
+        34.81715004023222,
+        25.098775504771638
+      ]
+    }
+  },
+  "robust_scope": "One adverse orbit at the released plane, fixed 25 C ambient, constant absolute/squared mixture, coordinatewise parameter rectangle and initial state on the orbit at ambient or below the phase-zero componentwise temperature bounds.",
+  "comparison": "With cap 35 C and ambient 25 C, the absolute forcing coefficient is beta, the matched squared forcing coefficient is beta squared divided by (10 alpha), and the adverse corner also minimizes cooling. Fixed mixtures preserve the cap by convexity of the thermal response. At the adverse corner the entire certified stationary disk is infeasible for either law or a fixed convex mixture."
+}

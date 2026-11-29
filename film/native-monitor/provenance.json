@@ -1,0 +1,63 @@
+{
+  "guest": "QNX 8.0.0 x86pc",
+  "binary_sha256": "45caed8b52f39c2bd62b089897262d28b41034079eaa3c2e24323c4d4c1435bf",
+  "platform": "qnx",
+  "public_course": "native-adaptive-static-cold-300",
+  "finished_utc": "2026-11-29T02:45:51.223098+00:00",
+  "collection": "Host terminal watching complete newly arrived QNX wire frames, sampled by wall time",
+  "samples": [
+    {
+      "sequence": 1559,
+      "plant_ms": 3893,
+      "compute_ns": 153305,
+      "torque_nm": [
+        -0.2598273705874039,
+        -0.25982747403843637,
+        0.024281041503247967
+      ],
+      "request_sha256": "bccac2a01d8e4725bda7c755b11f6188fc5fe4f986d65f83c4792cb5a4840285",
+      "reply_sha256": "8eb590b3f682e36ac11ed5c990ba85d2448be779340ea229b78f821c392054ef",
+      "wall_offset_s": 16.0665148999542
+    },
+    {
+      "sequence": 1619,
+      "plant_ms": 4043,
+      "compute_ns": 165529,
+      "torque_nm": [
+        -0.2598273705874472,
+        -0.25982747403849216,
+        0.024281041503245865
+      ],
+      "request_sha256": "687df83f3ffd6432725e1170fc6eb408acb6bea60d2f58b2261b18a9eb220666",
+      "reply_sha256": "e056c404449e5f5ec34ef92860c995ebeae274133de55f677b4bed488441ecdf",
+      "wall_offset_s": 18.847322699963115
+    },
+    {
+      "sequence": 4417,
+      "plant_ms": 11038,
+      "compute_ns": 104726,
+      "torque_nm": [
+        -0.2598273705874613,
+        -0.25982747403851136,
+        0.024281041503244977
+      ],
+      "request_sha256": "0476e57d8f411fc54412e85d3640399b51786ab05aa47acfeae37ba67f7bc7f0",
+      "reply_sha256": "29fa582d6e5e3a20011fc11217e7a8cb31c0f77a5f64e7748d75bfde3b42ad5f",
+      "wall_offset_s": 43.924460499954876
+    },
+    {
+      "sequence": 7137,
+      "plant_ms": 17838,
+      "compute_ns": 85303,
+      "torque_nm": [
+        -0.2598273705874613,
+        -0.25982747403851136,
+        0.024281041503244977
+      ],
+      "request_sha256": "8de20627466ee59b1de805e22550fac592a841a702470ec17a263f5541aee493",
+      "reply_sha256": "e8858f5b78d97a0901d3b686a68d81437c9822d6e3b66843f791df69554d3fcc",
+      "wall_offset_s": 69.14512800000375
+    }
+  ],
+  "cast_sha256": "a9ac8f7d045b0e8cd78f38fe2c9da6e6d9745d557f5b75b0821af08d579d5fa7"
+}

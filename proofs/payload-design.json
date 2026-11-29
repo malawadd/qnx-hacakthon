@@ -1,0 +1,9 @@
+{
+  "question": "Do the unchanged periodic holding witnesses still respect the published driver and effort limits with a point mass attached to the tool?",
+  "field_reference": "https://ddebenedittis.github.io/keep_it_cool_website/",
+  "source_task": "The authors performed a reach-and-hold experiment with an unmodeled 0.5 kg payload. Here the load is an ideal point mass located exactly at the published EE frame. The source experiment's precise attachment geometry is unavailable in its public project summary.",
+  "prespecified_cases": ["Unloaded control", "0.5 kg source-task mass"],
+  "diagnostic_masses_g": [1, 5, 10, 25, 50, 100, 250],
+  "protocol": "Use the frozen adverse 3.023 s exact-tip witness and 2.716 s fixed-offset witness, unchanged kinematics, published URDF, source 1 ms heat recurrence and periodic steady state. Recompute inverse dynamics including the payload at the EE frame. Check independently that the torque change equals the static gravity wrench through the frame Jacobian. Report both equilibrium-matched heat laws, peak effort, tool closure and joint speed. These are model sensitivity tests with prescribed motion. No adaptive retuning or finite feedback result follows from them.",
+  "prespecified_decision": "Any sampled driver temperature above 35 C or effort above 2.7 Nm falsifies feasibility of that frozen motion for that specified load and law. A sampled pass is descriptive until independently enclosed over continuous time. A loss does not exclude a redesigned controller or a different orbit."
+}

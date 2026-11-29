@@ -1,0 +1,118 @@
+{
+  "scope": "Independent raw-tape check of the 165 ms local Gazebo startup comparison, physically aligned to the observed asynchronous QNX guard.",
+  "recorded_regrade_id": "20261129T020129Z-8b833c60e9",
+  "source_regrade_sha256": "d6a8975ffd4e3c313fd4e5b3a89f16ca920b7fff47f5495724c0e316863824c3",
+  "public_inputs_sha256": {
+    "gazebo/synchronous/recordings/startup-165ms/zero.tar.gz": "7c40c1aed7c453d5fe5673861e2879b7236eed2bd802e57aba794a5cf06596e9",
+    "gazebo/synchronous/recordings/startup-165ms/gravity.tar.gz": "51c7d77512675cb41e126c62e687694d9491e84fc7f36aa9302b518793d0fcae",
+    "gazebo/synchronous/recordings/startup-165ms/comparison.json": "b00b39109b71828eaffb13fce5b1b84003ce64fcc43a15a254ded3ea74f7df27",
+    "gazebo/recordings/qnx-guard-5s/physics.bin.gz": "ba51b299c8362fec0a9025204de83fcfda7a3e5c92babb8d5edc4f93a344180d",
+    "gazebo/recordings/qnx-guard-5s/physics-state.bin.gz": "b5f3381195365c9069ce9089b756ce2e2a10fe62ee5014c816992af8271ab957",
+    "model/model.json": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7"
+  },
+  "audit": {
+    "common_cold_q_rad": [
+      -0.6,
+      0.6,
+      0.6
+    ],
+    "common_cold_v_rad_s": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "common_cold_temperature_c": [
+      25.0,
+      25.0,
+      25.0
+    ],
+    "world_gravity_m_s2": -9.8,
+    "expected_gravity_compensation_nm": [
+      -0.7034228822591299,
+      0.028752470223311115,
+      0.017161024195193105
+    ],
+    "absolute_clock_vs_common_epoch": "Synchronous runs use t=0 as the common start. Asynchronous Gazebo includes a paused t=1 ms startup witness. Align elapsed physical evolution by subtracting 1 ms from its absolute timestamps, then compare only before the first nonzero torque.",
+    "aligned_zero_effort_ticks": 163,
+    "aligned_max_position_difference_rad": 6.908584815334962e-12,
+    "aligned_max_speed_difference_rad_s": 5.5458474618186315e-11,
+    "results": {
+      "zero": {
+        "first_nonzero_effort_end_ms": 166,
+        "published_165_tape_rows": {
+          "samples": 165,
+          "whole_course_rmse_mm": 96.92497494244773,
+          "total_absolute_joint_travel_rad": 1.5975214586903346,
+          "peak_speed_rad_s": 8.434147071949198,
+          "peak_speed_end_ms": 134,
+          "over_speed_ms": 140,
+          "peak_temperature_c_by_motor": [
+            25.0,
+            25.0,
+            25.0
+          ]
+        },
+        "full": {
+          "samples": 5000,
+          "whole_course_rmse_mm": 45.5817264002635,
+          "total_absolute_joint_travel_rad": 11.54789611664649,
+          "peak_speed_rad_s": 8.434147071949198,
+          "peak_speed_end_ms": 134,
+          "over_speed_ms": 359,
+          "peak_temperature_c_by_motor": [
+            26.494735329292936,
+            27.23915206511023,
+            25.13491181471343
+          ]
+        }
+      },
+      "gravity": {
+        "first_nonzero_effort_end_ms": 1,
+        "published_165_tape_rows": {
+          "samples": 165,
+          "whole_course_rmse_mm": 63.950022026889904,
+          "total_absolute_joint_travel_rad": 0.0,
+          "peak_speed_rad_s": 3.956884496189302e-15,
+          "peak_speed_end_ms": 165,
+          "over_speed_ms": 0,
+          "peak_temperature_c_by_motor": [
+            25.213696427010575,
+            25.008734859654716,
+            25.005213435113983
+          ]
+        },
+        "full": {
+          "samples": 5000,
+          "whole_course_rmse_mm": 26.398179088548726,
+          "total_absolute_joint_travel_rad": 9.844858239048104,
+          "peak_speed_rad_s": 1.979353594031297,
+          "peak_speed_end_ms": 1797,
+          "over_speed_ms": 0,
+          "peak_temperature_c_by_motor": [
+            27.116013032403526,
+            26.89293450635923,
+            25.15523609308225
+          ]
+        }
+      },
+      "observed_asynchronous_guard": {
+        "first_nonzero_effort_end_ms": 165,
+        "published_165_tape_rows": {
+          "samples": 165,
+          "whole_course_rmse_mm": 96.38585286277167,
+          "total_absolute_joint_travel_rad": 1.5793984012884223,
+          "peak_speed_rad_s": 8.434147071945794,
+          "peak_speed_end_ms": 135,
+          "over_speed_ms": 139,
+          "peak_temperature_c_by_motor": [
+            25.0049896,
+            25.000865521353592,
+            25.00039217576269
+          ]
+        },
+        "full": null
+      }
+    },
+    "scope": "Two local fixed-releases source-controller startup diagnostics; the asynchronous guard is an independently observed native QNX trace. The sampled causal comparison concerns pre-response gravity and a conventional gravity compensation fallback under a fixed scheduled handoff."
+  }
+}

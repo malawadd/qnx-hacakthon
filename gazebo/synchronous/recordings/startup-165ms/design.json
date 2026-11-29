@@ -1,0 +1,9 @@
+{
+  "problem": "The five-second native asynchronous guard peaked at 8.434 rad/s before DART received any nonzero actuator input. The simulator first exceeded 2 rad/s 27 ms after the paused physical epoch.",
+  "question": "With that observed handoff delay fixed, does conventional local gravity compensation keep the arm within the published speed limit and improve whole-course tracking when the same released SS-Epi controller takes over?",
+  "cases": ["Zero torque until handoff, then released SS-Epi", "Source-model gravity compensation until handoff, then the same released SS-Epi"],
+  "protocol": "Original authored Gazebo world, DART 1 ms, cold node 73 adverse heat model, source SS-Epi controller, 5 s including every physical tick. Native trial's first nonzero effort hit physical tick 165. Use the next controller release at elapsed tick 165 on the existing absolute 3/2 ms schedule. Both cases have identical command availability and count all heating and movement in the waiting period. No QNX lease for this local fallback mechanism comparison.",
+  "primary": "Signed whole-course Cartesian RMSE and actual 2 rad/s speed allowance. Preserve all overspeed, temperature, torque and position failures and the final-second RMSE. Separately score the no-response prefix. Full-course failure is retained even if the initial motion improves.",
+  "scope": "Developed after observing the asynchronous five-second loss. Gravity compensation is an established baseline. This diagnostic does not establish deployment or real-time operation of the new controller.",
+  "field_sources": ["https://control.ros.org/jazzy/doc/gz_ros2_control/doc/index.html", "https://franka.de/franka-research-3-arm"]
+}

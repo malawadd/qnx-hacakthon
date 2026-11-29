@@ -1,0 +1,27 @@
+{
+  "requested_ticks": 30000,
+  "retained_physics_ticks": 30000,
+  "retained_course_seconds": 30.0,
+  "control_releases": 12000,
+  "native_effort_releases": 0,
+  "platform": "source",
+  "complete_transmitted_wrench_ticks": 30000,
+  "physics_sha256": "1a412c75bf4c1124f2f31a2da88b7757ff23d43f5c51461f2ac869062a8b14e7",
+  "state_sha256": "aa7c7d9cd1c28b2d8c0119d486916426393bac80c21660fdaf5e0dd6f032c6b9",
+  "whole_prefix_rmse_mm": 22.70501549691319,
+  "last_second_rmse_mm": 22.406093994417233,
+  "first_entry_in_3_5_mm_s": null,
+  "peak_heat_c_by_motor": [
+    27.653262410654076,
+    33.72865227644564,
+    25.534119698250695
+  ],
+  "peak_speed_rad_s": 1.9793499706827047,
+  "peak_effort_nm": 1.3555651968582012,
+  "over_speed_ms": 0,
+  "over_heat_ms": 0,
+  "effort_clipped_ms": 0,
+  "out_of_joint_bounds_ms": 0,
+  "complete_60_second_course": false,
+  "native_wire": null
+}

@@ -1,0 +1,57 @@
+{
+  "status": "verified",
+  "generated_utc": "2026-11-29T02:56:21.9990742Z",
+  "base_zip_sha256": "3ad381c589c571157f4a10232fb59a7aa8fe0cac5964d8d1bf2538a03e687972",
+  "scope": "Compact coverage of independently verified v6 checkpoint and completed protected transfer and loaded-course deltas.",
+  "evidence": {
+    "base_release_v6": {
+      "artifact": "judge-material-check-v6/v6-independent-consumer-QA.json",
+      "sha256": "c1b5eadbd3ab35db5a5427d72f36e9d062bd0aedc63979b84c3298f708e76252",
+      "experiment_receipt": "20261129T022934Z-88d4afe06a",
+      "scope": "Streamed verification of 392 manifest payloads, offline full 60 s replay, 12-page visual and claim review, and full film decode."
+    },
+    "held_shifted_target": {
+      "artifact": "held-transfer-public-aggregate-v1/held-transfer-native-aggregate.json",
+      "sha256": "1faae747aef06281664a4014580f1450ae7cd12d79d13daa706dd8402b5b6301",
+      "experiment_receipt": "20261129T024523Z-8f89317ec6",
+      "scope": "Signed 40 µm fixed-point comparison using the original QNX 8 binaries, one protected cold start and 300,000 lockstep physics ticks per arm."
+    },
+    "loaded_host_pair": {
+      "artifact": "independent-loaded-host-300s.json",
+      "sha256": "fdbf15086cf159b98f5eaaf1b1745780805f019e428295ee1086a24bb519cd9a",
+      "experiment_receipt": "20261129T025420Z-a739290dc9",
+      "scope": "Matched 300 s cold reference-plant run at a known constant 100 g tip payload with stationary acquisition and released load-matched SS-Epi."
+    },
+    "loaded_windows_live": {
+      "artifact": "independent-loaded-windows-60s.json",
+      "sha256": "5456e9d216aa6a2f13d5a75b9abebbaabf6fa6c158b86440610ad7c57ac2e44e",
+      "experiment_receipt": "20261129T025218Z-d95c0873e3",
+      "scope": "Causal 60 s Windows controller and host Pinocchio plant with loaded physical, timing and frozen-feedback checks."
+    },
+    "loaded_wire_origins": {
+      "artifact": "independent-loaded-origins-v1.json",
+      "sha256": "765f7869269f8c47551e6648ec3e2f5e322f076dbbf4e69c69a18467523efec9",
+      "experiment_receipt": "20261129T025403Z-42c1bc241c",
+      "scope": "Host reference prefix, causal Windows wire and retained offline native replies. Fresh offline Windows replay reproduced the retained replies byte for byte."
+    }
+  },
+  "metrics": {
+    "protected_300s_rmse_mm": [
+      2.3262397335381118,
+      8.830052639793802
+    ],
+    "protected_300s_speed_breach_ticks": [
+      0,
+      1
+    ],
+    "loaded_host_300s_rmse_mm": {
+      "stationary": 5.662924068209681,
+      "released_ss_epi": 99.39738574682335
+    },
+    "loaded_host_300s_speed_breach_ticks": {
+      "stationary": 0,
+      "released_ss_epi": 17685
+    },
+    "loaded_windows_60s_rmse_mm": 12.662683167936503
+  }
+}

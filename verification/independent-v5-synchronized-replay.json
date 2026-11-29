@@ -1,0 +1,152 @@
+{
+  "scope": "Independent clean extraction and synchronized source-Pinocchio replay of three 300-second public cold missions. The Linux replayer used each mission's archived actual-QNX replies and regenerated the source observation packets.",
+  "verified_package": {
+    "release": "v5 checkpoint ZIP",
+    "zip_sha256": "fadc52268d7d1a0574ad3e3bc73f66e31330eaab776fa27e90e4093ae9580d04",
+    "manifest_payloads_verified": 277
+  },
+  "full_replay_receipt_id": "20261129T013340Z-0dcbc3e7c1",
+  "independent_replay_record_sha256": "58d98bef0ee55a27f9db1b4cd600a7af2820fae61276ef203152b78a92912978",
+  "provenance": {
+    "scope": "First 300 seconds of each selected public cold source-plant course with recorded native QNX replies",
+    "member_sha256": {
+      "reproduce.py": "fed59ff6bc1c52fc1c13a124104d8aaac0313071e15f07877af619542114cf3e",
+      "native/orbit_client.py": "6733080791903b227d3b5802372a31ef236eb5e10d16da7b07437a68fb81a1e4",
+      "model/model.json": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+      "arm.urdf": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+      "evidence/direct-phase/native.requests.bin.gz": "d04c4a6ae6dc190595b51b42ee70c6f7b3fe9941584c4b30e60db0fab46caccc",
+      "evidence/direct-phase/native.replies.bin.gz": "236a3b3d36f020a258b31323ff77aaddf5cad4117ab04ea1ce6877142c912ba3",
+      "evidence/adaptive-static/native.requests.bin.gz": "ab067cfe1b0ec4067329af0790ca04da217a80f92cf57d0e10a8a12aea19482e",
+      "evidence/adaptive-static/native.replies.bin.gz": "363b501529d932f65cae5ba38c132da41c1c7ab223cc7d0b8873a0c6ed6e80f5",
+      "evidence/matched-reserve/native.requests.bin.gz": "ce7bc3bdce90a38219b70c4540e02fc52f9ce9baf09b0fde38c8e6c82a12b0d6",
+      "evidence/matched-reserve/native.replies.bin.gz": "2e3055c4d1709e501ece85882cd8f2cdd9f0bbbe6ad74434f22f3ea82cddc83c"
+    },
+    "tape_provenance": {
+      "evidence/direct-phase/native.requests.bin.gz": {
+        "complete_tape_sha256": "d04c4a6ae6dc190595b51b42ee70c6f7b3fe9941584c4b30e60db0fab46caccc",
+        "prefix_decompressed_sha256": "30cbdb1bf941ad93e0af58b3ed8b5d8b9514171ba0d466436c06ac37a687ccea",
+        "prefix_retained_frames": 120001
+      },
+      "evidence/direct-phase/native.replies.bin.gz": {
+        "complete_tape_sha256": "236a3b3d36f020a258b31323ff77aaddf5cad4117ab04ea1ce6877142c912ba3",
+        "prefix_decompressed_sha256": "96a2b3cc9437063dcb4359162b56bbab997966033a20d9cc963e943627454e42",
+        "prefix_retained_frames": 120001
+      },
+      "evidence/adaptive-static/native.requests.bin.gz": {
+        "complete_tape_sha256": "ab067cfe1b0ec4067329af0790ca04da217a80f92cf57d0e10a8a12aea19482e",
+        "prefix_decompressed_sha256": "2114798df0755045dedc543b4b556bd1fd0bd59f7fbffdf56702841e2e7267dd",
+        "prefix_retained_frames": 120002
+      },
+      "evidence/adaptive-static/native.replies.bin.gz": {
+        "complete_tape_sha256": "363b501529d932f65cae5ba38c132da41c1c7ab223cc7d0b8873a0c6ed6e80f5",
+        "prefix_decompressed_sha256": "e2f538ceb3b6eab745226a5d172c560784c8412c037866f712abfd503464c8fc",
+        "prefix_retained_frames": 120002
+      },
+      "evidence/matched-reserve/native.requests.bin.gz": {
+        "complete_tape_sha256": "ce7bc3bdce90a38219b70c4540e02fc52f9ce9baf09b0fde38c8e6c82a12b0d6",
+        "prefix_decompressed_sha256": "af5987d719066fca9dc9638aa95256aaf13c3e6e529ad9f263df09efa0fd42a7",
+        "prefix_retained_frames": 120002
+      },
+      "evidence/matched-reserve/native.replies.bin.gz": {
+        "complete_tape_sha256": "2e3055c4d1709e501ece85882cd8f2cdd9f0bbbe6ad74434f22f3ea82cddc83c",
+        "prefix_decompressed_sha256": "6b5e825005dd13fb84c0afdeb9be48d9c8bce994971902e129b15ce4bba7776e",
+        "prefix_retained_frames": 120002
+      }
+    },
+    "scores": {
+      "direct-phase": {
+        "policy": "direct-phase",
+        "route": "recorded QNX feedback",
+        "realized_square_fraction": 0.0,
+        "pinocchio": "4.1.0",
+        "seconds": 300,
+        "decisions": 120000,
+        "rmse_mm": 2.305641090651785,
+        "peak_temperature_c": [
+          34.93180422072758,
+          34.93105459208632,
+          25.933591201642678
+        ],
+        "last_second_rmse_mm": 0.14013315815990549,
+        "joint_travel_rad": [
+          256.87942520468397,
+          433.7914902169606,
+          132.35606966085845
+        ],
+        "peak_speed_rad_s": 1.999555951349441,
+        "peak_effort_nm": 0.7265038946525482,
+        "violations": {
+          "temperature_ms": 0,
+          "speed_ms": 0,
+          "clipping_ms": 0,
+          "position_ms": 0
+        },
+        "regenerated_requests": 120001,
+        "bit_identical_requests": true,
+        "largest_request_value_difference": 0.0
+      },
+      "adaptive-static": {
+        "policy": "adaptive-static",
+        "route": "recorded QNX feedback",
+        "realized_square_fraction": 0.0,
+        "pinocchio": "4.1.0",
+        "seconds": 300,
+        "decisions": 120000,
+        "rmse_mm": 8.893818043226435,
+        "peak_temperature_c": [
+          34.99999785132644,
+          34.99999744668179,
+          26.00019661349368
+        ],
+        "last_second_rmse_mm": 9.128934228745416,
+        "joint_travel_rad": [
+          0.5912080423104584,
+          1.3952799869565196,
+          1.120972447234966
+        ],
+        "peak_speed_rad_s": 1.9999864056386212,
+        "peak_effort_nm": 1.2678161413849052,
+        "violations": {
+          "temperature_ms": 0,
+          "speed_ms": 0,
+          "clipping_ms": 0,
+          "position_ms": 0
+        },
+        "regenerated_requests": 120002,
+        "bit_identical_requests": true,
+        "largest_request_value_difference": 0.0
+      },
+      "matched-reserve": {
+        "policy": "matched-reserve",
+        "route": "recorded QNX feedback",
+        "realized_square_fraction": 0.0,
+        "pinocchio": "4.1.0",
+        "seconds": 300,
+        "decisions": 120000,
+        "rmse_mm": 2.304761647491237,
+        "peak_temperature_c": [
+          34.9318174029756,
+          34.995636652101204,
+          25.933592321977585
+        ],
+        "last_second_rmse_mm": 0.14987583672194046,
+        "joint_travel_rad": [
+          210.46080309265193,
+          355.13702092099845,
+          108.1015620825532
+        ],
+        "peak_speed_rad_s": 1.999555951349441,
+        "peak_effort_nm": 0.7265038946525482,
+        "violations": {
+          "temperature_ms": 0,
+          "speed_ms": 0,
+          "clipping_ms": 0,
+          "position_ms": 0
+        },
+        "regenerated_requests": 120002,
+        "bit_identical_requests": true,
+        "largest_request_value_difference": 0.0
+      }
+    }
+  }
+}

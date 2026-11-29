@@ -1,0 +1,117 @@
+{
+  "method": "Reconstruct both thermal laws from the same physically applied efforts. This fixes the recorded feedback inputs and applies no new torque responses.",
+  "inputs": "5911046a61c1d23315c40d3d9d7b3969e527e44a5d90d97a0170203807de2251",
+  "drivers": [
+    {
+      "case": "windows-offset-cold-300",
+      "source_tape_sha256": "5fd18253b793dcd8dabd6d422deb3f52fbc95022c966609e097bc00c19286147",
+      "laws": {
+        "absolute_applied_torque": {
+          "peak_temperature_c": [
+            34.91973618093053,
+            34.8327065135514,
+            25.99160040895253
+          ],
+          "final_60s_peak_c": [
+            34.91973618093053,
+            34.8327065135514,
+            25.99160040895253
+          ],
+          "seconds_above_cap": 0.0,
+          "closest_nominal_margin_c": 0.08026381906947222,
+          "fractional_beta_increase_to_cap_at_fixed_rating_and_torque": 0.008091325979391328
+        },
+        "matched_squared_applied_torque": {
+          "peak_temperature_c": [
+            34.87330920708389,
+            34.873591835749195,
+            25.098973752581557
+          ],
+          "final_60s_peak_c": [
+            34.87330920708389,
+            34.873591835749195,
+            25.098973752581557
+          ],
+          "seconds_above_cap": 0.0,
+          "closest_nominal_margin_c": 0.1264081642508046,
+          "fractional_beta_increase_to_cap_at_fixed_rating_and_torque": 0.012802652403872017,
+          "max_disagreement_with_saved_temperature_c": 5.044853423896711e-12
+        }
+      }
+    },
+    {
+      "case": "windows-adaptive-cold-300",
+      "source_tape_sha256": "eee1e4d852552719e2f6942e2cf5a4af6cf23eb2188d8ed5d3e7a425f0b72d15",
+      "laws": {
+        "absolute_applied_torque": {
+          "peak_temperature_c": [
+            34.99999087066214,
+            34.999990466011056,
+            26.00019667035398
+          ],
+          "final_60s_peak_c": [
+            34.99999087066214,
+            34.999990466011056,
+            26.00019667035398
+          ],
+          "seconds_above_cap": 0.0,
+          "closest_nominal_margin_c": 9.129337861679687e-06,
+          "fractional_beta_increase_to_cap_at_fixed_rating_and_torque": 9.129346196790067e-07
+        },
+        "matched_squared_applied_torque": {
+          "peak_temperature_c": [
+            34.999995862156915,
+            34.999994765784905,
+            25.100039471520127
+          ],
+          "final_60s_peak_c": [
+            34.999995862156915,
+            34.999994765784905,
+            25.100039471520127
+          ],
+          "seconds_above_cap": 0.0,
+          "closest_nominal_margin_c": 4.137843085061377e-06,
+          "fractional_beta_increase_to_cap_at_fixed_rating_and_torque": 4.137844797913459e-07,
+          "max_disagreement_with_saved_temperature_c": 1.4132695014268393e-11
+        }
+      }
+    },
+    {
+      "case": "windows-handoff-cold-300",
+      "source_tape_sha256": "73bf4914fd12f272b93e2ab33d844a78c9893123aab5c7715baf5823c6a13482",
+      "laws": {
+        "absolute_applied_torque": {
+          "peak_temperature_c": [
+            34.919738698471335,
+            34.83271483955707,
+            25.99160032654816
+          ],
+          "final_60s_peak_c": [
+            34.919738698471335,
+            34.83271483955707,
+            25.99160032654816
+          ],
+          "seconds_above_cap": 0.0,
+          "closest_nominal_margin_c": 0.08026130152866529,
+          "fractional_beta_increase_to_cap_at_fixed_rating_and_torque": 0.008091070134844669
+        },
+        "matched_squared_applied_torque": {
+          "peak_temperature_c": [
+            34.87331577540305,
+            34.99508711861732,
+            25.098973731911396
+          ],
+          "final_60s_peak_c": [
+            34.87331577540305,
+            34.87362268950388,
+            25.098973731911396
+          ],
+          "seconds_above_cap": 0.0,
+          "closest_nominal_margin_c": 0.004912881382679757,
+          "fractional_beta_increase_to_cap_at_fixed_rating_and_torque": 0.0004915296209404563,
+          "max_disagreement_with_saved_temperature_c": 1.2441603303159354e-11
+        }
+      }
+    }
+  ]
+}

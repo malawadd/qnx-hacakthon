@@ -1,0 +1,30 @@
+{
+  "policy": "direct-phase",
+  "route": "recorded QNX feedback",
+  "pinocchio": "4.1.0",
+  "seconds": 5,
+  "decisions": 2000,
+  "rmse_mm": 17.822916928390082,
+  "peak_temperature_c": [
+    26.759841469415626,
+    26.966441423472798,
+    25.184002367167704
+  ],
+  "last_second_rmse_mm": 0.12614089233658776,
+  "joint_travel_rad": [
+    4.317355399498362,
+    7.3539177392243635,
+    2.7916831970113964
+  ],
+  "peak_speed_rad_s": 1.999555951349441,
+  "peak_effort_nm": 0.7265038946525482,
+  "violations": {
+    "temperature_ms": 0,
+    "speed_ms": 0,
+    "clipping_ms": 0,
+    "position_ms": 0
+  },
+  "regenerated_requests": 2001,
+  "bit_identical_requests": true,
+  "largest_request_value_difference": 0.0
+}

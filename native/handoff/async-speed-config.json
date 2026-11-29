@@ -1,0 +1,24 @@
+{
+  "public_development_only": true,
+  "source_sha256": "f57ee1d2b56e2ee269b207bbdfd6f3d50283a13c0d23894656f2e1d0302ba2ee",
+  "wire_policy": "direct-phase",
+  "use_measured_qv": true,
+  "ros_header_age_compensation": false,
+  "gravity_m_s2": -9.8,
+  "modeled_arrival_ticks": [
+    3,
+    17
+  ],
+  "nominal_arrival_ticks": 6,
+  "hold_ticks": 17,
+  "sample_to_last_hold_ticks": 24,
+  "reference_rate": 0.925,
+  "interior_speed_rad_s": 1.945,
+  "finite_acquisition_s": 1.5,
+  "smooth_ramp_s": 3.0,
+  "settled_reference_rate": 0.985,
+  "warm_skip_slow_gate_c": 32.0,
+  "early_handoff_sensor_gate_c": 32.0,
+  "wire_warm_skip_bit": 32,
+  "wire_handoff_trigger_bit": 64
+}

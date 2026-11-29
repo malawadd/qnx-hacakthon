@@ -1,0 +1,7 @@
+{
+  "stage": "/tmp/payload-live-964825f57ec0",
+  "binary_sha256": "a35a323d64341eb643f3fd5f7a8467f57eab20bc868d99fd1dd240fcda04d716",
+  "platform": "qnx",
+  "physical_course_seconds": 60,
+  "transport_wall_limit_s": 220
+}

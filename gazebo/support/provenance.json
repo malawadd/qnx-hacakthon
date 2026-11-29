@@ -1,0 +1,75 @@
+{
+  "arm_physics_witness.cc": {
+    "source": "arm_physics_witness.cc",
+    "source_sha256": "cafcfab2c77fc169cbe4ad3a5b5700fd937daa4d26333e0b290d26d6412d7011",
+    "shipped_sha256": "cafcfab2c77fc169cbe4ad3a5b5700fd937daa4d26333e0b290d26d6412d7011"
+  },
+  "arm_physics_attach.cc": {
+    "source": "arm_physics_attach.cc",
+    "source_sha256": "1616e08d95eac261bef2b02598cfccb008fbcacb68345ba3afbdb663f8b53167",
+    "shipped_sha256": "1616e08d95eac261bef2b02598cfccb008fbcacb68345ba3afbdb663f8b53167"
+  },
+  "arm_pose_probe.cc": {
+    "source": "arm_pose_probe.cc",
+    "source_sha256": "7c10518bc46b805c53755b7998088a20b2bfee2879fa2a8b2084029e51e1c236",
+    "shipped_sha256": "7c10518bc46b805c53755b7998088a20b2bfee2879fa2a8b2084029e51e1c236"
+  },
+  "arm_headless.launch.py": {
+    "source": "arm_headless.launch.py",
+    "source_sha256": "10b4fdb4b27b23a02b91c7a87cd5d20a314180df70f6a2b9ab45e85ccd5818e3",
+    "shipped_sha256": "10b4fdb4b27b23a02b91c7a87cd5d20a314180df70f6a2b9ab45e85ccd5818e3"
+  },
+  "field_kpi.py": {
+    "source": "field_kpi.py",
+    "source_sha256": "dc56e703b7d1ca96d704947fcf843d70197a74fde3957800966e1b5ecc8e2aad",
+    "shipped_sha256": "dc56e703b7d1ca96d704947fcf843d70197a74fde3957800966e1b5ecc8e2aad"
+  },
+  "arm_node_trace.py": {
+    "source": "arm_node_trace.py",
+    "source_sha256": "7d2b30ed2107b2be4b68e9e6bc235a9300256d3ac5b4016420ff95ea541a463e",
+    "shipped_sha256": "7d2b30ed2107b2be4b68e9e6bc235a9300256d3ac5b4016420ff95ea541a463e"
+  },
+  "grade.py": {
+    "source": "grade.py",
+    "source_sha256": "1ac99da3af9eba1f0a3b906dfa55871a15af0d438c43f643504ccd979169dc57",
+    "shipped_sha256": "1ac99da3af9eba1f0a3b906dfa55871a15af0d438c43f643504ccd979169dc57"
+  },
+  "score_gazebo_matched.py": {
+    "source": "score_gazebo_matched.py",
+    "source_sha256": "64227c9013d75a8ca342466ca679f96228cb96dba76aaff3238608aa6ff4f1ff",
+    "shipped_sha256": "64227c9013d75a8ca342466ca679f96228cb96dba76aaff3238608aa6ff4f1ff"
+  },
+  "gazebo_fitted_nodes.py": {
+    "source": "gazebo_fitted_nodes.py",
+    "source_sha256": "ba3a7856a720b163c12ea8c92d6b3a9c1c9f8be31605dd0d505412580f21272d",
+    "shipped_sha256": "6cb91cbecde98efb69238e5daa84489b62bc9c97087faf1a0079e36fc1d1f49f"
+  },
+  "outage_gazebo_bridge.py": {
+    "source": "outage_gazebo_bridge.py",
+    "source_sha256": "be18c672bc26a5a4284f477ddce674295d5fc7cf0e772d985359819f5baaea37",
+    "shipped_sha256": "be18c672bc26a5a4284f477ddce674295d5fc7cf0e772d985359819f5baaea37"
+  },
+  "arm_plant_run.py": {
+    "source": "arm_plant_run.py",
+    "source_sha256": "029da700797a58588f16a5f55dd1ee207e02ef12308d0591aeabe96b94f268b0",
+    "shipped_sha256": "01e8ae58aaeb8d8c703106280dcc3b6b06c3755a1c7bdb08a2613b224c8935ad"
+  },
+  "arm_matched_start.py": {
+    "source": "arm_matched_start.py",
+    "source_sha256": "c3a2aa79052f7b9fde7e40abf9b3f0ec7d91c2a19bfedead4f07ab2ac60ebc27",
+    "shipped_sha256": "f39cdc01dc08d224bb4e54c037d8fece580cf06318ef7f340fa169f2073214b8"
+  },
+  "worker_matched_start.py": {
+    "source": "arm_matched_start.py",
+    "source_sha256": "c3a2aa79052f7b9fde7e40abf9b3f0ec7d91c2a19bfedead4f07ab2ac60ebc27",
+    "shipped_sha256": "815b6b75d7446c17a7974f3eb3f14fc9c86beda61ec71dd50b99ae6499c85b87"
+  },
+  "actuator_temperature.py": {
+    "source": "Original intervention in this package",
+    "shipped_sha256": "b5fad4abe39e9d3d482a20fa8ee5b83708fa73e280b24aad3b32ae487c021a7f"
+  },
+  "async_bridge.py": {
+    "source": "Original DART gravity adapter for the delayed-control experiments",
+    "shipped_sha256": "79177e88395993e245b3dd52afaa680f57cab89f37ae9a9fb0e6b829f68f0f9d"
+  }
+}

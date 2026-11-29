@@ -1,0 +1,18 @@
+{
+  "requested_seconds": 60,
+  "field_runner_completed": false,
+  "wall_s": 4411.559073899998,
+  "reported_error": null,
+  "last_physical_end_ns": 60001000000,
+  "physical_window_fully_scored": true,
+  "commands_in_scored_window": 6697,
+  "last_command_within_scored_physics_ns": 18840000000,
+  "tail_without_new_command_ms": 41161.0,
+  "trailing_identical_actuator_ticks_after_last_command": 41156,
+  "original_tape_sha256": {
+    "physics": "271a5bc8a692dc61ba5ef95ba86892e270c74365d595368562c646e7e4800f01",
+    "joints": "e487419035c1328e0cdf8835e9e7f21fbe73beabbe4da86ec1e41088175ddb95",
+    "commands": "f49d301162c77d775c2fbb8b68ae42f6b42816b986de864718f4fd06055180ad",
+    "observer": "e732fb3b01fbae5cfc2cdd668f3884ba8f67380b69fc45b930ee3da42e320e33"
+  }
+}

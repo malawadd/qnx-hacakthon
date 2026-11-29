@@ -1,0 +1,72 @@
+{
+  "check": "Relocated release only. Compile local C++, audit 60 s bulk, run and regrade the 5 s live source plant.",
+  "exit_code": 0,
+  "report": [
+    {
+      "protocol_sha256": "8966fdf1bdf7694496e789950c49e80235cc9d689c10a0d30ef8097b02847f42",
+      "source_trace_prefix_sha256": "527319d1333a1c4d7aaaefeaa31caa8ddf02fe8d90f690a948128013e5d3d3f5",
+      "request_sha256": "cc4b57dfd31f6500c3ec8d2c540c9ab84000608621645db1ea262eff521b4575",
+      "expected_reply_sha256": "c49195f920826e3f0c83122e3c3ba403c17d516874b83cf1d80492ed523595f1",
+      "control_releases": 24000,
+      "physical_seconds": 60,
+      "point_payload_kg": 0.1,
+      "binary_sha256": "ed651ee80f3abc7cd079fbff9e2ee32e6011a91f6968440e75a1872aaf192314",
+      "replayed_reply_sha256": "5a1e4cd512ca9fe1bb83dc98c6cd954ba9d24b5e2e6b6717a6285507706fd162",
+      "execution_scope": "Local controller process from linux",
+      "maximum_requested_effort_difference_nm": 7.771561172376096e-16,
+      "replay_wall_s": 0.8416966000004322,
+      "all_released_efforts_match_within_1e_12_nm": true
+    },
+    {
+      "protocol_sha256": "8966fdf1bdf7694496e789950c49e80235cc9d689c10a0d30ef8097b02847f42",
+      "platform": "local",
+      "scope": "Causal controller reply drives the next host Pinocchio plant state",
+      "pinocchio_version": "4.1.0",
+      "stationary_tcp_error_m": 2.7755575615628914e-17,
+      "stationary_effort_nm": [
+        -0.2396589264948101,
+        -0.2393640169501286,
+        0.17293291721580722
+      ],
+      "stationary_equilibrium_c": [
+        34.82017064661661,
+        34.80808654820039,
+        32.086031729818444
+      ],
+      "physics_ticks": 5000,
+      "releases": 2000,
+      "physics_prefix_sha256": "7c075691d447d560870128cd64d7dd3a21e45eb470d1ffd614f4e0dea6d91f58",
+      "first_in_3_5_mm_s": 3.432,
+      "final_contiguous_3_5_mm_entry_s": 3.432,
+      "inside_3_5_mm_ticks": 1569,
+      "first_park_capture_s": 4.731,
+      "final_contiguous_park_capture_s": 4.731,
+      "whole_rmse_mm": 43.86482121402647,
+      "last_second_rmse_mm": 0.002001690793501327,
+      "last_second_peak_joint_park_error_rad": 0.00011815073803400633,
+      "last_second_peak_speed_rad_s": 0.00048629351143885394,
+      "peak_heat_c_by_motor": [
+        28.5185346650512,
+        26.321941914087645,
+        26.27867087383086
+      ],
+      "peak_speed_rad_s": 0.6319108768114364,
+      "peak_applied_effort_nm": 0.7041406607104147,
+      "total_joint_travel_rad": 3.020782429396228,
+      "absolute_effort_integral_nm_s": 3.730471474812501,
+      "absolute_mechanical_work_j": 0.5955387948752849,
+      "loaded_dynamics_max_step_disagreement": 0.0,
+      "releases_over_2_5ms_wall": 132,
+      "over_speed_ms": 0,
+      "over_heat_ms": 0,
+      "effort_clipped_ms": 0,
+      "out_of_joint_bounds_ms": 0,
+      "physical_course_seconds": 5,
+      "request_sha256": "1fc9c1f8e87357e000458f40fc18cf21fd02d459e5a044715fbf449672d1ff85",
+      "reply_sha256": "e1ff836c822d74eb200ecb156e80965f33277575b63ab33dd022583a68e57351",
+      "wire_request_maximum_difference_vs_host_reference": 1.2490009027033011e-15,
+      "wire_effort_maximum_difference_vs_host_reference_nm": 1.4432899320127035e-15,
+      "qualifies_host_reference_tolerance": true
+    }
+  ]
+}

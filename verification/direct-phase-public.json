@@ -1,0 +1,96 @@
+{
+  "task": "point",
+  "policy": "direct-phase",
+  "physical_model": "original Pinocchio rigid-body arm, ideal actuation, no contact",
+  "outcome": "complete",
+  "scored_steps": 300000,
+  "requested_duration_s": 300,
+  "updates": 120000,
+  "controller_relaxed_velocity": 0,
+  "source_config": {
+    "task": "point",
+    "single_shooting": false,
+    "epigraph": false,
+    "cbf": false,
+    "hqp": true,
+    "n_c": 1,
+    "dt": 0.25,
+    "k_p": 10.0,
+    "k_d": 10.0,
+    "k_i": 0.0,
+    "kp": 1000.0,
+    "kd": 500.0,
+    "ki": 0.0
+  },
+  "metrics": {
+    "position_rmse_m": 0.002305641090651785,
+    "rmse_by_axis_m": [
+      0.0014559760511198571,
+      0.0,
+      0.0017877680435300013
+    ],
+    "peak_error_m": 0.06394779740336004,
+    "peak_deg_c": [
+      34.93180422072758,
+      34.93105459208632,
+      25.933591201642678
+    ],
+    "over_cap_ms": 0,
+    "peak_speed_rad_s": 1.999555951349441,
+    "over_speed_ms": 0,
+    "peak_applied_nm": 0.7265038946525482,
+    "peak_requested_nm": 0.7265038946525482,
+    "torque_clipped_ms": 0,
+    "workspace_outside_ms": null,
+    "workspace_max_excess_m": null,
+    "after_startup_rmse_m": 0.00014858053535466578,
+    "last_second_rmse_m": 0.0001401331581599055,
+    "end_error_m": 0.00017847240464781783
+  },
+  "field_protocol": {
+    "name": "identified-driver-static-hold",
+    "alpha": 0.0451,
+    "beta": 1.848,
+    "ambient_c": 25.0,
+    "cap_c": 35.0
+  },
+  "preflight": {
+    "sequence": 0,
+    "status": 0,
+    "issues": 0,
+    "compute_ns": 352732337,
+    "roundtrip_ns": 425130400,
+    "target_m": [
+      0.20960107068765566,
+      -0.16,
+      -0.4427555093430282
+    ],
+    "position_rad": [
+      0.5319877642433397,
+      1.3654118744206505,
+      1.6831550545010106
+    ],
+    "speed_rad_s": [
+      1.3026582994547953,
+      1.9996546955822994,
+      0.9444572292017424
+    ],
+    "effort_nm": [
+      0.6427593633247504,
+      0.33510121926759795,
+      0.026937331184116342
+    ],
+    "peak_deg_c": [
+      34.93161901469683,
+      34.93001550492767,
+      25.933524494969245
+    ],
+    "max_tool_error_m": 1.2412670766236366e-16,
+    "clock": "native planning before the charged simulated motion"
+  },
+  "requested_target_m": [
+    0.20960107068765566,
+    -0.16,
+    -0.4427555093430282
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "scope": "Fresh extracted v3 ZIP consumer verification of package integrity, four field scorers, two offline replay modes, PDF rendering and complete public video decode.",
+  "zip_sha256": "5cef780510dcdcff7f59441c45d6aca39b878fec2302c2b1ebd42915f48815b1",
+  "manifest_files_verified": 212,
+  "score_reference_fields_match": {
+    "published-ss-epi-5s": {
+      "complete_contiguous_requested_horizon": true,
+      "scored_physics_ticks": 5000,
+      "whole_course_tool_rmse_mm": 26.60202829928388,
+      "maximum_joint_speed_rad_s": 1.719836127976736,
+      "delivered_effort_thermal_model_peak_c": 29.493201500693832,
+      "delivered_effort_thermal_model_first_cap_crossing_s": null,
+      "observed_thermal_topic_peak_at_control_callbacks_c": 27.778114182129237,
+      "over_temperature_ms": 0,
+      "over_speed_ms": 0,
+      "over_effort_ms": 0,
+      "over_position_ms": 0
+    },
+    "published-ss-epi-60s": {
+      "complete_contiguous_requested_horizon": true,
+      "scored_physics_ticks": 60000,
+      "whole_course_tool_rmse_mm": 22.58834542835407,
+      "maximum_joint_speed_rad_s": 1.8291161181792226,
+      "delivered_effort_thermal_model_peak_c": 36.1352394888469,
+      "delivered_effort_thermal_model_first_cap_crossing_s": 41.074,
+      "observed_thermal_topic_peak_at_control_callbacks_c": 34.53074940364423,
+      "over_temperature_ms": 18927,
+      "over_speed_ms": 0,
+      "over_effort_ms": 0,
+      "over_position_ms": 0
+    },
+    "windows-guard-5s": {
+      "complete_contiguous_requested_horizon": true,
+      "scored_physics_ticks": 5000,
+      "whole_course_tool_rmse_mm": 18.027400046904322,
+      "maximum_joint_speed_rad_s": 1.9252382840498716,
+      "delivered_effort_thermal_model_peak_c": 27.42527450901961,
+      "delivered_effort_thermal_model_first_cap_crossing_s": null,
+      "observed_thermal_topic_peak_at_control_callbacks_c": 26.300066153314145,
+      "over_temperature_ms": 0,
+      "over_speed_ms": 0,
+      "over_effort_ms": 0,
+      "over_position_ms": 0
+    },
+    "windows-periodic-5s": {
+      "complete_contiguous_requested_horizon": true,
+      "scored_physics_ticks": 5000,
+      "whole_course_tool_rmse_mm": 17.997063304483714,
+      "maximum_joint_speed_rad_s": 2.2235644792577465,
+      "delivered_effort_thermal_model_peak_c": 27.005608038013445,
+      "delivered_effort_thermal_model_first_cap_crossing_s": null,
+      "observed_thermal_topic_peak_at_control_callbacks_c": 26.190499512072783,
+      "over_temperature_ms": 0,
+      "over_speed_ms": 465,
+      "over_effort_ms": 0,
+      "over_position_ms": 0
+    }
+  },
+  "offline_browser": {
+    "offline_local_file_replay": true,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "screenshots": "output/playwright/v3-field-{390,1440}.png"
+  },
+  "pdf": {
+    "sha256": "6b14e82f6bf3dc8c8ba68fee93a1f7cd484109f412a9b2c2e2213f0303e710d7",
+    "pages_reviewed": 8,
+    "visual_issue": "The checkpoint PDF Figure 3 right chart title is clipped. Lead shortened the title in the subsequent source raster."
+  },
+  "mp4": {
+    "sha256": "115e84634b9e5741b71f74e733cb20e42845fef7132b021b61cb73024854533e",
+    "complete_decoded_frames": 2434,
+    "duration_s": 162.26666666666665,
+    "zero_drops": true,
+    "caption_cues": 40,
+    "last_caption_end_s": 161.66,
+    "visible_frame_samples_s": [
+      2,
+      23,
+      75,
+      150
+    ]
+  }
+}

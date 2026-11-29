@@ -1,0 +1,36 @@
+{
+  "horizon_s": 60,
+  "physical_steps": 60000,
+  "observer_publications": 35935,
+  "comparison": "Identical observed publication instants on the same physical trajectory; source commands take effect on the next model interval in the event-time estimator.",
+  "models": {
+    "original": {
+      "n": 35935,
+      "maximum_error_c": 2.3308289640069546,
+      "peak_c": 34.53097008203663,
+      "first_cap_crossing_s": null,
+      "rmse_c": 1.1447358613600336
+    },
+    "elapsed_last_observed": {
+      "n": 35935,
+      "maximum_error_c": 0.013014215502543891,
+      "peak_c": 36.13507267012159,
+      "first_cap_crossing_s": 41.076,
+      "rmse_c": 0.0023085366378502365
+    },
+    "event_time_released_commands": {
+      "n": 35935,
+      "maximum_error_c": 0.018173142042286372,
+      "peak_c": 36.1353089012123,
+      "first_cap_crossing_s": 41.076,
+      "rmse_c": 0.0023962643022374117
+    },
+    "applied_effort": {
+      "n": 35935,
+      "maximum_error_c": 0.0,
+      "peak_c": 36.13516352534488,
+      "first_cap_crossing_s": 41.076,
+      "rmse_c": 0.0
+    }
+  }
+}

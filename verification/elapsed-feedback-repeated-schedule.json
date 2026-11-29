@@ -1,0 +1,78 @@
+{
+  "case": "delay-guard",
+  "physics": "URDF Pinocchio -9.8 m/s^2 and 1ms semi-implicit Euler",
+  "schedule": "Exact matched public DART observation and force indices; simulated states drive new native replies",
+  "repeated_5s_timing_blocks": 60,
+  "horizon_metrics": {
+    "5": {
+      "rmse_mm": 18.226515437000703,
+      "final_second_rmse_mm": 1.0151259384003846,
+      "peak_speed_rad_s": 1.9211570868514805,
+      "peak_temperature_c": 26.93632908447952,
+      "peak_effort_nm": 1.1881498872636054,
+      "travel_rad": 13.629715654118456,
+      "overspeed_ticks": 0,
+      "overtemperature_ticks": 0,
+      "outside_position_ticks": 0,
+      "clip_ticks": 0
+    },
+    "60": {
+      "rmse_mm": 5.760369504999182,
+      "final_second_rmse_mm": 3.285770215723858,
+      "peak_speed_rad_s": 1.928235726380281,
+      "peak_temperature_c": 34.40402535221239,
+      "peak_effort_nm": 1.1881498872636054,
+      "travel_rad": 159.20954433069602,
+      "overspeed_ticks": 0,
+      "overtemperature_ticks": 0,
+      "outside_position_ticks": 0,
+      "clip_ticks": 0
+    },
+    "300": {
+      "rmse_mm": 11.68673095944307,
+      "final_second_rmse_mm": 2.0087784280865755,
+      "peak_speed_rad_s": 1.9307995111973073,
+      "peak_temperature_c": 35.01094907941101,
+      "peak_effort_nm": 1.1881498872636054,
+      "travel_rad": 793.8708609947815,
+      "overspeed_ticks": 0,
+      "overtemperature_ticks": 2047,
+      "outside_position_ticks": 0,
+      "clip_ticks": 0
+    }
+  },
+  "thermal_sensor_model": "elapsed publication time and previously consumed effort",
+  "start_q_rad": [
+    -0.5999999999999612,
+    0.5999999999999895,
+    0.5999999999999445
+  ],
+  "delivered_delay_extra_ms": 0,
+  "completed_ticks": 300000,
+  "planned_ticks": 300000,
+  "complete": true,
+  "stop": null,
+  "commands": 90840,
+  "commanded_before_cutoff": 90840,
+  "actual_applied_commands": 85020,
+  "rmse_mm": 11.68673095944307,
+  "final_second_rmse_mm": 2.0087784280865755,
+  "peak_speed_rad_s": 1.9307995111973073,
+  "peak_temperature_c": 35.01094907941101,
+  "peak_effort_Nm": 1.1881498872636054,
+  "peak_measured_temperature_c": 35.002797704551206,
+  "overspeed_ticks": 0,
+  "overtemperature_ticks": 2047,
+  "outside_position_ticks": 0,
+  "clip_ticks": 0,
+  "unresolved_native_speed_qps": 0,
+  "joint_travel_rad": 793.8708609947737,
+  "signed_original_maximum_abs_state_difference": [
+    0.28662900444241635,
+    0.4659829736137483,
+    0.18917671874024933,
+    1.9185343800985093,
+    3.2031670855053784,
+    1.5352738219520292
+  ]
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hold Position · QNX mission replay</title>
+<style>
+:root{color-scheme:light;--ink:#142c33;--muted:#526a6c;--edge:#c8d5d0;--paper:#f5f6ef;--teal:#006f68;--rust:#a34827}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.4 "Segoe UI",system-ui,sans-serif}main{max-width:1360px;margin:auto;padding:30px clamp(18px,4vw,60px) 24px}header{border-top:4px solid var(--ink);padding:17px 0 15px;display:flex;align-items:end;justify-content:space-between;gap:20px}h1,h2,h3,p{margin:0}h1{font:clamp(35px,5.6vw,76px)/.98 Georgia,serif;letter-spacing:-.045em}h2{font:clamp(22px,2.4vw,33px)/1.15 Georgia,serif}header p,.note{color:var(--muted);font-size:14px}.mode{text-align:right;line-height:1.65}.mission{font:clamp(18px,2vw,25px)/1.3 Georgia,serif;margin:12px 0 16px}
+.arms{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--edge);background:#fffefa}.arm{padding:16px 20px;color:var(--ink)}.arm:first-child{border-right:1px solid var(--edge)}.arm header{border:0;padding:0;align-items:center}.signal{display:inline-block;width:22px;height:4px;background:var(--teal);vertical-align:middle;margin-right:8px}.park .signal{background:var(--rust)}canvas{display:block;width:100%}.robot{height:clamp(175px,23vh,260px);margin:4px auto}.measurements{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;border-top:1px solid var(--edge);padding-top:8px}dt{color:var(--muted);font-size:12px}dd{margin:2px 0 0;font:600 clamp(14px,1.75vw,23px)/1.2 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}dl{margin:0}button,select{font:inherit;color:inherit;border:1px solid #a9bab4;border-radius:3px;background:#fffefa;padding:7px 12px;cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #007f77;outline-offset:3px}button[aria-pressed=true],#play{background:var(--ink);color:white;border-color:var(--ink)}.control{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}.control input{flex:1;min-width:190px;accent-color:var(--teal)}output{font-variant-numeric:tabular-nums;min-width:85px}.chartbar{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--edge);padding-top:14px;gap:12px}.chartbar h2{font-size:23px}.tabs{display:flex;gap:5px}.tabs button{font-size:13px;padding:5px 10px}#plot{height:clamp(125px,17vh,185px)}.key{color:var(--muted);font-size:13px;padding:0 0 9px}.note{border-top:1px solid var(--edge);padding-top:10px}.note a{color:var(--teal)}@media(max-width:650px){main{padding:16px 10px}header{align-items:start}.mode{font-size:11px;max-width:155px}.arm{padding:10px 8px}.measurements{grid-template-columns:1fr;gap:3px}.measurements div{display:flex;justify-content:space-between;align-items:baseline}.chartbar{align-items:start;flex-direction:column}.control{gap:7px}.arm header span{display:none}.robot{height:162px}}
+</style></head><body><main>
+<header><h1>Hold Position</h1><p class="mode">Recorded controller decisions<br>Simulated arm · Pinocchio 4.1.0</p></header>
+<nav class="note" aria-label="Simulation course"><a href="?course=pinocchio">Five-minute source simulation</a> · <a href="?course=synchronous">Fixed-schedule Gazebo</a> · <a href="?course=gazebo">Asynchronous Gazebo</a></nav>
+<p class="mission">Hold one tool position for five minutes. Keep every driver below 35 °C.</p>
+<div class="control"><label for="compare">Compare periodic hold with</label><select id="compare" aria-label="Comparison controller"></select></div>
+<section class="arms" aria-label="Two matched controllers"></section>
+<div class="control"><button id="play" type="button">Play</button><label for="time">Mission time</label><input id="time" type="range" min="0" max="300" value="180" step=".05"><output id="timestamp" for="time"></output><label for="rate">Speed</label><select id="rate"><option>1×</option><option>5×</option><option selected>15×</option><option>30×</option></select><button id="start" type="button">Go to start</button></div>
+<section><div class="chartbar"><h2>Whole mission</h2><div class="tabs" aria-label="Chart metric"><button data-key="error" aria-pressed="true">Tool error</button><button data-key="heat" aria-pressed="false">Driver temperature</button><button data-key="travel" aria-pressed="false">Joint travel</button><button data-key="speed" aria-pressed="false">Joint speed</button></div></div><canvas id="plot" aria-label="Time series for the two robot controllers"></canvas><p class="key" id="score"></p></section>
+<p class="note">Identical cold start, target and adverse fitted driver model. The cross marks the requested tool position. Every acquisition tick counts toward the score. <a href="comparison.json">Full-resolution scores</a></p>
+</main><script src="evidence.js"></script><script src="field-evidence.js"></script><script src="sync-evidence.js"></script><script>
+"use strict";
+const course=new URLSearchParams(location.search).get("course");
+const synchronous=course==="synchronous",field=synchronous||course==="gazebo";
+const run=synchronous?globalThis.SYNC_EVIDENCE:field?globalThis.GAZEBO_EVIDENCE:globalThis.HOLD_EVIDENCE;
+const duration=run.duration_s, interval=run.sample_s||.05;
+const hues=["#006f68","#a34827"],slider=document.querySelector("#time");
+if(field){
+  document.querySelector(".mode").innerHTML="Recorded controller decisions<br>Simulated arm · Gazebo Harmonic / DART";
+  document.querySelector(".mission").textContent=synchronous?
+    "Compare "+duration+" seconds in the same Gazebo world. Both controllers receive a new joint state on the same fixed schedule.":
+    "Acquire the same fixed point from the same paused arm. Each millisecond of motion is included.";
+  document.querySelector('label[for="compare"]').textContent="Compare "+run.controllers[0].label+" with";
+  const detail=document.querySelector(".note a[href='comparison.json']");
+  detail.href=synchronous?"../gazebo/synchronous/README.md":"../gazebo/README.md";
+  detail.textContent=synchronous?"Signed recordings and fixed schedule":"Field recordings and timing";
+  slider.max=duration; slider.step=interval; slider.value=0;
+  document.querySelector("#rate").value="1×";
+}
+const records=run.controllers.map((r,i)=>{const raw=atob(r.data),bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));return {...r,values:new Float32Array(bytes.buffer),color:hues[i?1:0]};});
+const arms=document.querySelector(".arms"), compare=document.querySelector("#compare");
+records.slice(1).forEach((record,index)=>compare.add(new Option(record.label,String(index+1))));
+const controllers=[records[0],records[1]];
+function makePanels(){arms.replaceChildren();
+controllers.forEach((c,i)=>{const section=document.createElement("section");section.className="arm "+(i?"park":"");section.innerHTML='<header><h2><i class="signal"></i>'+c.label+'</h2><span class="note">'+(c.execution||'Native QNX 8')+'</span></header><canvas class="robot" aria-label="Simulated arm in the vertical plane"></canvas><dl class="measurements">'+["Tool error","Hottest driver","Joint travel"].map(n=>'<div><dt>'+n+'</dt><dd></dd></div>').join("")+'</dl>';arms.append(section);c.panel=section;});}
+makePanels();compare.onchange=()=>{controllers[1]=records[Number(compare.value)];makePanels();draw();};
+const sample=(c,t)=>c.values.subarray(Math.min(c.samples-1,Math.round(t/interval))*10,Math.min(c.samples-1,Math.round(t/interval))*10+10);
+function view(canvas){const w=canvas.clientWidth,h=canvas.clientHeight,d=window.devicePixelRatio||1;if(canvas.width!==Math.round(w*d)||canvas.height!==Math.round(h*d)){canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);}const ctx=canvas.getContext("2d");ctx.setTransform(d,0,0,d,0,0);ctx.clearRect(0,0,w,h);return {ctx,w,h};}
+function line(c,a,b,color,width=1){c.strokeStyle=color;c.lineWidth=width;c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke();}
+function disk(c,x,y,r,color){c.fillStyle=color;c.beginPath();c.arc(x,y,r,0,2*Math.PI);c.fill();}
+function robot(c,t){
+ const data=sample(c,t);const {ctx,w,h}=view(c.panel.querySelector("canvas"));const scale=Math.min((w-20)/.56,(h-20)/.54);
+ const point=(x,z)=>[w*.48+(x-run.base[0])*scale,10+(.02-z)*scale];
+ for(let z=0;z>-.51;z-=.10)line(ctx,[8,point(0,z)[1]],[w-8,point(0,z)[1]],"#e2e8e2");
+ let x=run.base[0],z=run.base[1],angle=0;const joints=[point(x,z)];
+ for(let j=0;j<3;j++){angle+=data[j];x+=run.length*Math.sin(angle);z-=run.length*Math.cos(angle);joints.push(point(x,z));}
+ for(let j=0;j<3;j++){line(ctx,joints[j],joints[j+1],c.color,6);disk(ctx,...joints[j],5,"#142c33");disk(ctx,...joints[j],2.4,"#fffefa");}
+ const [tx,ty]=point(run.target[0],run.target[2]);disk(ctx,...joints[3],4,c.color);
+ line(ctx,[tx-5,ty-5],[tx+5,ty+5],"#17272d",1.6);line(ctx,[tx-5,ty+5],[tx+5,ty-5],"#17272d",1.6);
+ if(w>260){
+   const cx=w-62,cy=h*.48,r=34;ctx.strokeStyle="#c8d5d0";ctx.strokeRect(cx-r,cy-r,2*r,2*r);
+   line(ctx,[cx-r,cy],[cx+r,cy],"#d8e0db");line(ctx,[cx,cy-r],[cx,cy+r],"#d8e0db");
+   if(Math.abs(data[6])<=12&&Math.abs(data[7])<=12)disk(ctx,cx+r*data[6]/12,cy-r*data[7]/12,3,c.color);
+   ctx.fillStyle="#526a6c";ctx.font="10px Segoe UI,Arial,sans-serif";ctx.textAlign="center";
+   ctx.fillText("Tip offset · ±12 mm",cx,cy+r+13);
+ }
+ const numbers=[Math.hypot(data[6],data[7]).toFixed(2)+" mm",Math.max(data[3],data[4],data[5]).toFixed(2)+" °C",data[8].toFixed(1)+" rad"];
+ c.panel.querySelectorAll("dd").forEach((el,j)=>el.textContent=numbers[j]);
+}
+let metric="error",playing=false,last=0,playhead=0;
+const cfg={speed:{ticks:[0,1,2,3,4,5,6],scale:v=>v/6.2,unit:"rad/s",read:a=>a[9]},error:{ticks:[0,.1,1,10,100],scale:v=>Math.log1p(10*v)/Math.log(1001),unit:"mm",read:a=>Math.hypot(a[6],a[7])},heat:{ticks:[25,30,35],scale:v=>(v-25)/10.5,unit:"°C",read:a=>Math.max(a[3],a[4],a[5])},travel:{ticks:[0,200,400,600,800],scale:v=>v/850,unit:"rad",read:a=>a[8]}};
+function chart(t){
+ const {ctx,w,h}=view(document.querySelector("#plot"));const m={...cfg[metric]};
+ if(field && metric==="travel"){const peak=Math.max(...controllers.map(c=>c.metrics.total_joint_travel_rad));const step=peak>100?50:peak>40?20:peak>18?10:4;const top=Math.max(step,Math.ceil(peak/step)*step);m.ticks=Array.from({length:top/step+1},(_,i)=>i*step);m.scale=v=>v/(top*1.05);}
+ if(field && metric==="speed"){const peak=Math.max(...controllers.map(c=>c.metrics.peak_speed_rad_s));const step=peak>4?2:1;const top=Math.max(3,Math.ceil(peak/step)*step);m.ticks=Array.from({length:top/step+1},(_,i)=>i*step);m.scale=v=>v/(top*1.05);}
+ if(field && metric==="error"){m.ticks=[0,.1,1,10,100,300];m.scale=v=>Math.log1p(10*v)/Math.log(4001);}
+ if(metric==="error"&&controllers[1].label==="Published SS-Epi"){m.ticks=[0,.1,1,10,100,300];m.scale=v=>Math.log1p(10*v)/Math.log(4001);}const x=s=>46+(w-62)*s/duration,y=v=>h-22-(h-39)*m.scale(v);
+ ctx.font="11px Segoe UI,Arial,sans-serif";ctx.fillStyle="#526a6c";ctx.textAlign="right";
+ m.ticks.forEach(v=>{line(ctx,[x(0),y(v)],[x(duration),y(v)],((metric==="heat"&&v===35)||(metric==="speed"&&v===2))?"#ac6848":"#d6dfda");ctx.fillText(v+" "+m.unit,x(0)-5,y(v)+3);});
+ ctx.textAlign="center";Array.from({length:6},(_,i)=>duration*i/5).forEach(s=>ctx.fillText(s+" s",x(s),h-5));
+ controllers.forEach(c=>{ctx.beginPath();ctx.strokeStyle=c.color;ctx.lineWidth=1.65;for(let i=0;i<c.samples;i+=3){const v=m.read(c.values.subarray(i*10,i*10+10));if(i===0)ctx.moveTo(x(0),y(v));else ctx.lineTo(x(i*interval),y(v));}ctx.stroke();});
+ line(ctx,[x(t),7],[x(t),h-20],"#152d33");controllers.forEach(c=>disk(ctx,x(t),y(m.read(sample(c,t))),3,c.color));
+}
+function draw(){const t=Number(slider.value);controllers.forEach(c=>robot(c,t));chart(t);document.querySelector("#timestamp").value=t.toFixed(2)+" s"; const m=controllers.map(c=>c.metrics);
+ const name=controllers[1].label,primary=controllers[0].label;
+ const text=metric==="error"?"Whole-mission RMS tool error was "+m[0].whole_rmse_mm.toFixed(3)+" mm for "+primary+" and "+m[1].whole_rmse_mm.toFixed(3)+" mm for "+name+".":metric==="heat"?"Maximum modeled driver temperature was "+m[0].peak_temperature_c.toFixed(3)+" °C for "+primary+" and "+m[1].peak_temperature_c.toFixed(3)+" °C for "+name+".":metric==="speed"?"The 2 rad/s limit was exceeded for "+(m[0].violations_ms.speed/1000).toFixed(3)+" s by "+primary+" and "+(m[1].violations_ms.speed/1000).toFixed(3)+" s by "+name+".":"Aggregate joint travel was "+m[0].total_joint_travel_rad.toFixed(1)+" rad for "+primary+" and "+m[1].total_joint_travel_rad.toFixed(2)+" rad for "+name+".";
+ document.querySelector("#score").textContent=text;}
+function stop(){playing=false;document.querySelector("#play").textContent="Play";}
+function advance(stamp){if(!playing)return;playhead=Math.min(duration,playhead+(stamp-last)*parseInt(document.querySelector("#rate").value)/1000);slider.value=playhead;last=stamp;draw();if(playhead>=duration)stop();else requestAnimationFrame(advance);}
+document.querySelector("#play").onclick=()=>{if(playing){stop();return;}if(Number(slider.value)>=duration)slider.value=0;playing=true;playhead=Number(slider.value);last=performance.now();document.querySelector("#play").textContent="Pause";requestAnimationFrame(advance);};
+document.querySelector("#start").onclick=()=>{stop();slider.value=0;draw();};slider.addEventListener("input",()=>{playhead=Number(slider.value);draw();});document.querySelectorAll("[data-key]").forEach(b=>b.onclick=()=>{metric=b.dataset.key;document.querySelectorAll("[data-key]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));draw();});window.addEventListener("resize",draw);draw();
+</script></body></html>

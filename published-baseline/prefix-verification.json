@@ -1,0 +1,7 @@
+{
+  "scored_physics_ticks": 5000,
+  "regenerated_source_controller_updates": 2000,
+  "recorded_public_ss_epi_prefix_sha256": "00c2e1bcc5c8666921080d65fc3548915b38aac1743dde32dbd6657cb43d233a",
+  "regenerated_ss_epi_prefix_sha256": "00c2e1bcc5c8666921080d65fc3548915b38aac1743dde32dbd6657cb43d233a",
+  "bit_identical_physics_trace": true
+}

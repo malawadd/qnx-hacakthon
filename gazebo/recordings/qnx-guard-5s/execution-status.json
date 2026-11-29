@@ -1,0 +1,15 @@
+{
+  "guest": "QNX 8.0.0 x86pc",
+  "binary_sha256": "758762c99e5cd7c276ae245861d5ae931d85f94c1bd8718a66f410aab5ab1d23",
+  "requested_seconds": 5,
+  "graded_physics_ticks": 5000,
+  "course_completed_by_field_runner": true,
+  "wall_time_s": 266.529717899999,
+  "command_callbacks_in_physical_window": 1408,
+  "command_callbacks_received_total": 1408,
+  "first_command_ns": 3000000,
+  "last_command_ns": 5000000000,
+  "trailing_time_without_new_message_ms": 1.0,
+  "trailing_identical_applied_effort_physics_ticks": 1,
+  "signed_grade_sha256": "7e92d9dc98833ecf70a6fe9fd45443b9dc5d5d0e3945ec269beac58d72b18132"
+}

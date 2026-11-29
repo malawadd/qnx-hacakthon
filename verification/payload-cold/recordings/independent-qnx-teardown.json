@@ -1,0 +1,24 @@
+{
+  "recording_archive_sha256": "4204dbfddf2343bea92de5e80575cfadf4c2a50fa7ca5a65e2b4242657702506",
+  "platform": "QNX 8.0.0 x86pc",
+  "physics_ticks": 60000,
+  "complete_observations": 24000,
+  "complete_replies": 24000,
+  "final_observation_release_tick_ms": 59998,
+  "final_effort_acknowledgement_release_tick_ms": 59998,
+  "final_held_plant_tick_ms": 60000,
+  "request_sha256": "b1035030d28e555086eafde9ab52ad588915e8ea56d7b4c474e991acdca87f69",
+  "reply_sha256": "f71f5cd7c38764f34e0baab740458e272afa9395b8cef52ae0f5e2f48790df9e",
+  "requests_and_replies_byte_identical_to_complete_windows_course": true,
+  "transport_shutdown_has_separate_protocol_acknowledgement": false,
+  "wrapper": {
+    "live_forwarded_control_frames": 24000,
+    "relay_wall_s": 167.74890000000596,
+    "plant_exit_code": 0,
+    "controller_exit_code": 1,
+    "relay_failure": null,
+    "controller_session_wall_s": 176.61942900001304
+  },
+  "controller_stderr_bytes": 0,
+  "interpretation": "The wrapper returned 1 during teardown after the final scheduled acknowledgement and plant exit 0. The cause of the teardown status was not resolved. All declared causal and physical frames are present and independently graded."
+}

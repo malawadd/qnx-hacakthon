@@ -1,0 +1,157 @@
+{
+  "case": {
+    "mode": "variable-posture",
+    "seconds": 300,
+    "protocol": {
+      "name": "identified-driver-static-hold",
+      "alpha": 0.0451,
+      "beta": 1.848,
+      "ambient_c": 25.0,
+      "cap_c": 35.0
+    },
+    "actuator_policy": "effort-saturation",
+    "startup": {
+      "q_rad": [
+        -0.6,
+        0.6,
+        0.6
+      ],
+      "v_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "temperature_c": [
+        25.0,
+        25.0,
+        25.0
+      ]
+    },
+    "target_m": [
+      0.20960107068765566,
+      -0.16,
+      -0.4427555093430282
+    ]
+  },
+  "urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+  "results": {
+    "60": {
+      "scored_ms": 60000,
+      "hold_samples": 56001,
+      "hold_outside_ms": 26052,
+      "latest_outside_tick_ms": 60000,
+      "first_entry_tick_ms": 307,
+      "peak_tool_error_m": 0.17705466547017185,
+      "largest_source_tool_difference_m": 2.2887833992611187e-16,
+      "largest_source_thermal_difference_c": 0.0,
+      "peak_realized_temperature_c": 34.99999900000001,
+      "temperature_within_0p01c_of_cap_ms": 26057,
+      "temperature_at_or_above_cap_ms": 0,
+      "joint_travel_rad": [
+        13.854366704207013,
+        25.046820972024697,
+        41.28312942494558
+      ],
+      "peak_speed_rad_s": 4.013446832959214,
+      "peak_requested_effort_nm": 2.7,
+      "peak_applied_effort_nm": 2.7,
+      "request_clipped_ms": 0,
+      "thermal_saturation_active_ms": 0,
+      "violations": {
+        "position": {
+          "first_tick_ms": null,
+          "count": 0
+        },
+        "speed": {
+          "first_tick_ms": 34579,
+          "count": 881
+        },
+        "temperature": {
+          "first_tick_ms": null,
+          "count": 0
+        },
+        "requested_torque": {
+          "first_tick_ms": null,
+          "count": 0
+        },
+        "applied_torque": {
+          "first_tick_ms": null,
+          "count": 0
+        },
+        "actuator": {
+          "first_tick_ms": null,
+          "count": 0
+        }
+      },
+      "aggregate_joint_travel_rad": 80.18431710117729,
+      "requested_ms": 60000,
+      "complete": true,
+      "all_limits_and_full_duration_pass": false,
+      "meets_fixed_tip_experiment_tolerance": false,
+      "mean_realized_temperature_c": 29.907406105845862,
+      "tool_rmse_m": 0.039856259690658015,
+      "post_acquisition_rmse_m": 0.04120085270505805,
+      "first_permanent_entry_tick_ms": null,
+      "last_recorded_second_rmse_m": 0.057563024034031095
+    },
+    "300": {
+      "scored_ms": 300000,
+      "hold_samples": 296001,
+      "hold_outside_ms": 187275,
+      "latest_outside_tick_ms": 299996,
+      "first_entry_tick_ms": 307,
+      "peak_tool_error_m": 0.29611796372674104,
+      "largest_source_tool_difference_m": 2.482534153247273e-16,
+      "largest_source_thermal_difference_c": 0.0,
+      "peak_realized_temperature_c": 34.99999900000001,
+      "temperature_within_0p01c_of_cap_ms": 185327,
+      "temperature_at_or_above_cap_ms": 0,
+      "joint_travel_rad": [
+        253.8308393820865,
+        300.32630845116483,
+        327.81454570381396
+      ],
+      "peak_speed_rad_s": 22.7450118150098,
+      "peak_requested_effort_nm": 2.7,
+      "peak_applied_effort_nm": 2.7,
+      "request_clipped_ms": 0,
+      "thermal_saturation_active_ms": 0,
+      "violations": {
+        "position": {
+          "first_tick_ms": null,
+          "count": 0
+        },
+        "speed": {
+          "first_tick_ms": 34579,
+          "count": 26539
+        },
+        "temperature": {
+          "first_tick_ms": null,
+          "count": 0
+        },
+        "requested_torque": {
+          "first_tick_ms": null,
+          "count": 0
+        },
+        "applied_torque": {
+          "first_tick_ms": null,
+          "count": 0
+        },
+        "actuator": {
+          "first_tick_ms": null,
+          "count": 0
+        }
+      },
+      "aggregate_joint_travel_rad": 881.9716935370653,
+      "requested_ms": 300000,
+      "complete": true,
+      "all_limits_and_full_duration_pass": false,
+      "meets_fixed_tip_experiment_tolerance": false,
+      "mean_realized_temperature_c": 31.46306988484281,
+      "tool_rmse_m": 0.05461841449602749,
+      "post_acquisition_rmse_m": 0.0549784762573156,
+      "first_permanent_entry_tick_ms": 299997,
+      "last_recorded_second_rmse_m": 0.08014832062953109
+    }
+  }
+}

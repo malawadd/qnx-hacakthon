@@ -1,0 +1,36 @@
+{
+  "target_center_m": [
+    0.20960107068765566,
+    -0.16,
+    -0.4427555093430282
+  ],
+  "half_width_m": 2.4999999999999998e-05,
+  "outward_closed_target_boxes": 4,
+  "fixed_period_s": 3.04,
+  "thermal_cell_s": 3.125e-05,
+  "thermal_cells_per_target_box": 97280,
+  "mechanical_time_cover_fraction_per_box": "1",
+  "peak_temperature_upper_c": 34.985189589810055,
+  "absolute_speed_upper_rad_s": 1.9999966763839152,
+  "absolute_torque_upper_nm": 0.6520031615223467,
+  "absolute_principal_joint_angle_upper_rad": 1.6898765682369412,
+  "region_report_sha256": "16a0370096ca14a36df4ff0b03c7253fbfc96a31806aab6c68a14a072e13e0f8",
+  "source_urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+  "source_shape_sha256": "da50ca806620129d73d864df96b1357fc548794e2a1c1ca452544f8be07421ea",
+  "geometric_check": {
+    "pinocchio": "4.1.0",
+    "targets_sampled": 9,
+    "samples": 513,
+    "tool_closure_m": 1.2412670766236366e-16,
+    "signed_speed_difference_rad_s": 7.082934239122096e-11,
+    "signed_effort_difference_nm": 7.169323135158834e-09
+  },
+  "signed_source_model_gravity_m_s2": 9.81,
+  "continuous_model": {
+    "ambient_c": 25.0,
+    "alpha_per_s": 0.0451,
+    "beta_c_per_nm_s": 1.848,
+    "limit_c": 35.0,
+    "scope": "steady-periodic positive exponential thermal enclosure"
+  }
+}

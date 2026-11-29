@@ -1,0 +1,7 @@
+{"version": 2, "width": 92, "height": 17, "timestamp": 1795920282, "title": "Live QNX torque monitor on a simulated robot", "env": {"TERM": "xterm-256color"}}
+[0.0006, "o", "QNX 8.0.0 x86pc  |  live native torque replies  |  simulated arm\r\n"]
+[0.0007, "o", "Sequence   Plant time     Joint torques (Nm)             Compute (ms)\r\n"]
+[16.0669, "o", "   1559      3.893 s    -0.2598  -0.2598  +0.0243        0.1533\r\n"]
+[18.8474, "o", "   1619      4.043 s    -0.2598  -0.2598  +0.0243        0.1655\r\n"]
+[43.9246, "o", "   4417     11.038 s    -0.2598  -0.2598  +0.0243        0.1047\r\n"]
+[69.1452, "o", "   7137     17.838 s    -0.2598  -0.2598  +0.0243        0.0853\r\n"]

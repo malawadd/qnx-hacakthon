@@ -1,0 +1,8 @@
+{
+  "live_forwarded_control_frames": 24000,
+  "relay_wall_s": 167.74890000000596,
+  "plant_exit_code": 0,
+  "controller_exit_code": 1,
+  "relay_failure": null,
+  "controller_session_wall_s": 176.61942900001304
+}

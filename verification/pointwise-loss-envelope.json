@@ -1,0 +1,35 @@
+{
+  "method": "Pointwise maximum of both normalized losses at each source 1 ms sample and motor. The value at the continuous rated torque remains the same. This deliberately stronger uncertainty family includes torque-dependent mixing.",
+  "cases": [
+    {
+      "corner": "favorable",
+      "peak_by_motor_c": [
+        35.22702148658229,
+        35.50836845393557,
+        25.957522323132274
+      ],
+      "peak_speed_rad_s": 1.9965228023526254,
+      "closure_m": 3.387999773988765e-16
+    },
+    {
+      "corner": "nominal",
+      "peak_by_motor_c": [
+        35.14137063344904,
+        35.44441204968986,
+        25.97469575305145
+      ],
+      "peak_speed_rad_s": 1.9967649626913975,
+      "closure_m": 3.1401849173675503e-16
+    },
+    {
+      "corner": "adverse",
+      "peak_by_motor_c": [
+        35.14444702354863,
+        35.46993357820278,
+        25.99159389038168
+      ],
+      "peak_speed_rad_s": 1.9982242476065806,
+      "closure_m": 2.5589376332604516e-16
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "qnx-adaptive-static-cold": {
+    "model": "native/adaptive-static/model.json",
+    "evidence": "evidence/qnx/qnx-adaptive-static-cold",
+    "seconds": 300,
+    "wire_policy": "finite-static",
+    "preview_ticks": 3,
+    "startup": {
+      "q_rad": [
+        -0.6,
+        0.6,
+        0.6
+      ],
+      "v_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "temperature_c": [
+        25.0,
+        25.0,
+        25.0
+      ]
+    }
+  },
+  "direct-offset-cold": {
+    "model": "native/direct-offset/model.json",
+    "evidence": "evidence/windows/direct-offset-cold",
+    "seconds": 300,
+    "wire_policy": "direct-phase",
+    "preview_ticks": 3,
+    "startup": {
+      "q_rad": [
+        -0.6,
+        0.6,
+        0.6
+      ],
+      "v_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "temperature_c": [
+        25.0,
+        25.0,
+        25.0
+      ]
+    }
+  },
+  "adaptive-static-cold": {
+    "model": "native/adaptive-static/model.json",
+    "evidence": "evidence/windows/adaptive-static-cold",
+    "seconds": 300,
+    "wire_policy": "finite-static",
+    "preview_ticks": 3,
+    "startup": {
+      "q_rad": [
+        -0.6,
+        0.6,
+        0.6
+      ],
+      "v_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "temperature_c": [
+        25.0,
+        25.0,
+        25.0
+      ]
+    }
+  },
+  "matched-reserve-cold": {
+    "model": "native/matched-reserve/model.json",
+    "evidence": "evidence/windows/matched-reserve-cold",
+    "seconds": 300,
+    "wire_policy": "finite-static",
+    "preview_ticks": 3,
+    "startup": {
+      "q_rad": [
+        -0.6,
+        0.6,
+        0.6
+      ],
+      "v_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "temperature_c": [
+        25.0,
+        25.0,
+        25.0
+      ]
+    }
+  },
+  "adaptive-static-warm": {
+    "model": "native/adaptive-static/model.json",
+    "evidence": "evidence/windows/adaptive-static-warm",
+    "seconds": 60,
+    "wire_policy": "finite-static",
+    "preview_ticks": 3,
+    "startup": {
+      "q_rad": [
+        -0.6,
+        0.6,
+        0.6
+      ],
+      "v_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "temperature_c": [
+        31.0,
+        31.0,
+        27.0
+      ]
+    }
+  },
+  "matched-reserve-warm": {
+    "model": "native/matched-reserve/model.json",
+    "evidence": "evidence/windows/matched-reserve-warm",
+    "seconds": 60,
+    "wire_policy": "finite-static",
+    "preview_ticks": 3,
+    "startup": {
+      "q_rad": [
+        -0.6,
+        0.6,
+        0.6
+      ],
+      "v_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "temperature_c": [
+        31.0,
+        31.0,
+        27.0
+      ]
+    }
+  },
+  "finite-reserved-cold": {
+    "model": "models/finite-reserved.json",
+    "evidence": "evidence/windows/finite-reserved-cold",
+    "seconds": 60,
+    "wire_policy": "finite-static",
+    "preview_ticks": 4,
+    "startup": {
+      "q_rad": [
+        -0.6,
+        0.6,
+        0.6
+      ],
+      "v_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "temperature_c": [
+        25.0,
+        25.0,
+        25.0
+      ]
+    }
+  },
+  "finite-bound-cold": {
+    "model": "models/finite-bound.json",
+    "evidence": "evidence/windows/finite-bound-cold",
+    "seconds": 60,
+    "wire_policy": "finite-static",
+    "preview_ticks": 4,
+    "startup": {
+      "q_rad": [
+        -0.6,
+        0.6,
+        0.6
+      ],
+      "v_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "temperature_c": [
+        25.0,
+        25.0,
+        25.0
+      ]
+    }
+  },
+  "qnx-matched-reserve-cold": {
+    "model": "native/matched-reserve/model.json",
+    "evidence": "evidence/qnx/qnx-matched-reserve-cold",
+    "seconds": 300,
+    "wire_policy": "finite-static",
+    "preview_ticks": 3,
+    "startup": {
+      "q_rad": [
+        -0.6,
+        0.6,
+        0.6
+      ],
+      "v_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "temperature_c": [
+        25.0,
+        25.0,
+        25.0
+      ]
+    }
+  }
+}

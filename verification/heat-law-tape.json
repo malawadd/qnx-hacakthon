@@ -1,0 +1,303 @@
+{
+  "scope": "Identical observed actuator commands for both laws. Dynamics and decisions are frozen. Squared heating is normalized at the 35 C equilibrium torque; its coefficients are hypothetical. The reported 1.03 C calibration RMSE supplies a descriptive scale, not a statistical detection boundary.",
+  "runs": [
+    {
+      "policy": "direct-phase",
+      "physics_ticks": 300000,
+      "native_decisions": 120000,
+      "request_sha256": "d04c4a6ae6dc190595b51b42ee70c6f7b3fe9941584c4b30e60db0fab46caccc",
+      "reply_sha256": "236a3b3d36f020a258b31323ff77aaddf5cad4117ab04ea1ce6877142c912ba3",
+      "alpha": 0.0451,
+      "beta": 1.848,
+      "constant_torque_at_cap_nm": 0.24404761904761904,
+      "max_error_reconstructing_native_observed_heat_c": 4.973799150320701e-12,
+      "peak_absolute_c_by_motor": [
+        34.931804220723755,
+        34.931054592081885,
+        25.933591201642397
+      ],
+      "peak_square_c_by_motor": [
+        45.677056886972096,
+        36.06058552416596,
+        25.089875793878797
+      ],
+      "first_square_cap_exceed_ms": 15211,
+      "first_difference_above_source_fit_rmse_ms": 2932,
+      "first_difference_above_source_fit_rmse_while_both_within_cap_ms": 2932,
+      "largest_model_separation_c": 10.758837462460043,
+      "largest_separation_tick_ms": 299763,
+      "largest_separation_motor": 1,
+      "maximum_feasible_mixture_fraction": 0.00635976974726746,
+      "limiting_fraction_tick_ms": 299893,
+      "limiting_fraction_motor": 1,
+      "snapshots": [
+        {
+          "seconds": 1,
+          "absolute_c": [
+            25.57348535270905,
+            25.295594521749756,
+            25.041431842742135
+          ],
+          "matched_square_c": [
+            26.137226661115697,
+            25.266014159778642,
+            25.00397437899217
+          ]
+        },
+        {
+          "seconds": 5,
+          "absolute_c": [
+            26.69933305778053,
+            26.966441423472563,
+            25.184002367167714
+          ],
+          "matched_square_c": [
+            28.431245280604685,
+            27.186488127300997,
+            25.017293485340666
+          ]
+        },
+        {
+          "seconds": 10,
+          "absolute_c": [
+            28.682885767552698,
+            28.43882956295311,
+            25.339763369399442
+          ],
+          "matched_square_c": [
+            32.604054600551635,
+            28.7328930198279,
+            25.03272820273542
+          ]
+        },
+        {
+          "seconds": 15,
+          "absolute_c": [
+            29.61346275392321,
+            29.819267489686663,
+            25.455255790094057
+          ],
+          "matched_square_c": [
+            34.44025767932007,
+            30.328910621815286,
+            25.043486313735688
+          ]
+        },
+        {
+          "seconds": 20,
+          "absolute_c": [
+            30.537542347424512,
+            30.839594657751213,
+            25.55076501856072
+          ],
+          "matched_square_c": [
+            36.41090246145654,
+            31.469583360993727,
+            25.052637515691103
+          ]
+        },
+        {
+          "seconds": 30,
+          "absolute_c": [
+            31.947136260176546,
+            32.32927340745333,
+            25.687038379196945
+          ],
+          "matched_square_c": [
+            39.22669950956198,
+            33.13078287840948,
+            25.065679108590885
+          ]
+        },
+        {
+          "seconds": 60,
+          "absolute_c": [
+            33.67190781274206,
+            34.26434516338466,
+            25.863691403328104
+          ],
+          "matched_square_c": [
+            42.781957511443125,
+            35.30921882458366,
+            25.082495086132663
+          ]
+        },
+        {
+          "seconds": 120,
+          "absolute_c": [
+            34.319572083307776,
+            34.86045606687598,
+            25.921237909554918
+          ],
+          "matched_square_c": [
+            44.25768864027781,
+            35.9704049978965,
+            25.088015967968634
+          ]
+        },
+        {
+          "seconds": 300,
+          "absolute_c": [
+            34.9192793780528,
+            34.73373127090114,
+            25.933585701820125
+          ],
+          "matched_square_c": [
+            45.58322390934965,
+            35.707409763639774,
+            25.089875793878797
+          ]
+        }
+      ]
+    },
+    {
+      "policy": "adaptive-static",
+      "physics_ticks": 300000,
+      "native_decisions": 120000,
+      "request_sha256": "ab067cfe1b0ec4067329af0790ca04da217a80f92cf57d0e10a8a12aea19482e",
+      "reply_sha256": "363b501529d932f65cae5ba38c132da41c1c7ab223cc7d0b8873a0c6ed6e80f5",
+      "alpha": 0.0451,
+      "beta": 1.848,
+      "constant_torque_at_cap_nm": 0.24404761904761904,
+      "max_error_reconstructing_native_observed_heat_c": 1.1525003174028825e-11,
+      "peak_absolute_c_by_motor": [
+        34.99999785131986,
+        34.99999744669264,
+        26.000196613495334
+      ],
+      "peak_square_c_by_motor": [
+        35.658860636451294,
+        35.610484821232845,
+        25.10003946017594
+      ],
+      "first_square_cap_exceed_ms": 46290,
+      "first_difference_above_source_fit_rmse_ms": null,
+      "first_difference_above_source_fit_rmse_while_both_within_cap_ms": null,
+      "largest_model_separation_c": 0.9001571533193946,
+      "largest_separation_tick_ms": 300000,
+      "largest_separation_motor": 3,
+      "maximum_feasible_mixture_fraction": 0.0073526530026014935,
+      "limiting_fraction_tick_ms": 62185,
+      "limiting_fraction_motor": 1,
+      "snapshots": [
+        {
+          "seconds": 1,
+          "absolute_c": [
+            25.58673548195908,
+            25.298668843295438,
+            25.045576703373314
+          ],
+          "matched_square_c": [
+            26.045797000358007,
+            25.26283064064512,
+            25.005065042809278
+          ]
+        },
+        {
+          "seconds": 5,
+          "absolute_c": [
+            27.245641999915446,
+            27.005531407551437,
+            25.20232229863235
+          ],
+          "matched_square_c": [
+            27.74073078168721,
+            27.087857342844263,
+            25.020576412003194
+          ]
+        },
+        {
+          "seconds": 10,
+          "absolute_c": [
+            28.941683151604913,
+            28.75004862174126,
+            25.362339585269094
+          ],
+          "matched_square_c": [
+            29.475797370063766,
+            28.954732412187855,
+            25.036406826622773
+          ]
+        },
+        {
+          "seconds": 15,
+          "absolute_c": [
+            30.2953156465122,
+            30.142370492406982,
+            25.49005146226118
+          ],
+          "matched_square_c": [
+            30.860576573393566,
+            30.444709677938903,
+            25.049041286355994
+          ]
+        },
+        {
+          "seconds": 20,
+          "absolute_c": [
+            31.37566734047977,
+            31.253600680202037,
+            25.59197997178446
+          ],
+          "matched_square_c": [
+            31.96578686031919,
+            31.63387990625673,
+            25.059125012940942
+          ]
+        },
+        {
+          "seconds": 30,
+          "absolute_c": [
+            32.92607721049863,
+            32.84832419536879,
+            25.738257307288823
+          ],
+          "matched_square_c": [
+            33.55187123160334,
+            33.34045496825851,
+            25.073596142399225
+          ]
+        },
+        {
+          "seconds": 60,
+          "absolute_c": [
+            34.94345388645026,
+            34.92336131058657,
+            25.928591805651664
+          ],
+          "matched_square_c": [
+            35.61566718555255,
+            35.561032115256005,
+            25.09242582067227
+          ]
+        },
+        {
+          "seconds": 120,
+          "absolute_c": [
+            34.9996413359972,
+            34.99829903591457,
+            25.995386999547065
+          ],
+          "matched_square_c": [
+            35.04815769598084,
+            35.04451247382361,
+            25.099525470385128
+          ]
+        },
+        {
+          "seconds": 300,
+          "absolute_c": [
+            34.99999785131986,
+            34.99999744669264,
+            26.000196613495334
+          ],
+          "matched_square_c": [
+            35.000010270810336,
+            35.00000917518435,
+            25.10003946017594
+          ]
+        }
+      ]
+    }
+  ]
+}

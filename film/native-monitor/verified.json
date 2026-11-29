@@ -1,0 +1,8 @@
+{
+  "samples": 4,
+  "first_sequence": 1559,
+  "last_sequence": 7137,
+  "guest": "QNX 8.0.0 x86pc",
+  "binary_sha256": "45caed8b52f39c2bd62b089897262d28b41034079eaa3c2e24323c4d4c1435bf",
+  "all_displayed_packets_byte_identical": true
+}

@@ -1,0 +1,38 @@
+{
+  "policy": "exact stationary until thermal transition reserve, then sustainable static park",
+  "wire_policy": "finite-static",
+  "corner": "adverse",
+  "model_sha256": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+  "transfer_ms": 1000,
+  "reserve_c": 0.005,
+  "latest_transition_temperatures_c": [
+    34.985093136892424,
+    34.985119288548034,
+    35.0
+  ],
+  "switch_temperatures_c": [
+    34.98009313689242,
+    34.98011928854803,
+    34.995
+  ],
+  "static_abs_effort_nm": [
+    0.2598273705874627,
+    0.25982747403851275,
+    0.024281041503245056
+  ],
+  "park_steady_c": [
+    34.999997957624586,
+    34.99999795307724,
+    26.000198047521586
+  ],
+  "peak_route_abs_effort_nm": [
+    0.2598273705874627,
+    0.25982747403851275,
+    0.02440953430479609
+  ],
+  "peak_route_abs_speed_rad_s": [
+    1.476598899402548e-07,
+    0.09029921816638024,
+    0.07710089093635769
+  ]
+}

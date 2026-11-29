@@ -1,0 +1,16 @@
+{
+  "case": "finite-bound-cold",
+  "seconds": 60,
+  "model_sha256": "ee55b76850628cce84677989b6e9069d40a84c7b1343ed162b5621ed54d5e20e",
+  "windows_or_qnx_binary_sha256": "62f524f5509a8b3474261c839f7f8ae707fa653300431fbc35837d7f1308e56d",
+  "physics_decompressed_sha256": "b7161dff5cbb62f8a649a6220bf124cf1d5651e57a16fcfa5348756165922f64",
+  "native_physics_compressed_sha256": "041208f4cb2c1e312b214041b15c5816497a3d19b7a1c403055a6c0760e0109f",
+  "compressed_sha256": {
+    "native.requests.bin.gz": "5ab497fc0eebbe2803f49026ddc81c1818c64539159b4a6a7d333a535b5f93a6",
+    "native.replies.bin.gz": "73dc9737bceb6365a95e792e55a407219261f52a089281545eeba83822a2c6d8"
+  },
+  "wire_policy": "finite-static",
+  "runtime": "Windows",
+  "source_urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+  "warm": false
+}

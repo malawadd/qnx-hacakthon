@@ -1,0 +1,87 @@
+{
+  "full_cover": true,
+  "fraction": 1.0,
+  "true_source_cap_nm": 0.15,
+  "threshold_nm": 0.4099,
+  "uniform_lower_bound_nm": 0.4099002171253175,
+  "levels": [
+    {
+      "depth": 8,
+      "accepted": 0,
+      "open": 256,
+      "speed_boxes_not_immediately_proven": 256
+    },
+    {
+      "depth": 9,
+      "accepted": 11,
+      "open": 501,
+      "speed_boxes_not_immediately_proven": 501
+    },
+    {
+      "depth": 10,
+      "accepted": 121,
+      "open": 881,
+      "speed_boxes_not_immediately_proven": 881
+    },
+    {
+      "depth": 11,
+      "accepted": 304,
+      "open": 1458,
+      "speed_boxes_not_immediately_proven": 1458
+    },
+    {
+      "depth": 12,
+      "accepted": 648,
+      "open": 2268,
+      "speed_boxes_not_immediately_proven": 2268
+    },
+    {
+      "depth": 13,
+      "accepted": 962,
+      "open": 3574,
+      "speed_boxes_not_immediately_proven": 3574
+    },
+    {
+      "depth": 14,
+      "accepted": 2194,
+      "open": 4954,
+      "speed_boxes_not_immediately_proven": 4954
+    },
+    {
+      "depth": 15,
+      "accepted": 6848,
+      "open": 3060,
+      "speed_boxes_not_immediately_proven": 13398
+    },
+    {
+      "depth": 16,
+      "accepted": 4287,
+      "open": 1833,
+      "speed_boxes_not_immediately_proven": 7332
+    },
+    {
+      "depth": 17,
+      "accepted": 2279,
+      "open": 1387,
+      "speed_boxes_not_immediately_proven": 5548
+    },
+    {
+      "depth": 18,
+      "accepted": 2774,
+      "open": 0,
+      "speed_boxes_not_immediately_proven": 0
+    }
+  ],
+  "coverage_digest": "b206b3855ddac7fe70e09821c7bcee83df85a0e3313bec48cc510ce8de39ca78",
+  "first_unresolved_turn_intervals": [],
+  "source_urdf_sha256": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+  "screen_sha256": "0fa13fab7323b814ecad27a94495d9a00798b064a5359b89f4db32e89f842667",
+  "target_m": [
+    0.21180787356516448,
+    -0.16,
+    -0.44713967368259977
+  ],
+  "storage_fourier_order": 8,
+  "squared_speed_order": 1,
+  "centered_lower_bound_enabled": true
+}

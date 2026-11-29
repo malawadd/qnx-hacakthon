@@ -1,0 +1,62 @@
+{
+  "requested_s": 145,
+  "scored_physics_ticks": 145000,
+  "complete_contiguous_requested_horizon": true,
+  "field_clock_origin_ns": 1000000,
+  "first_and_last_scored_physics_clock_ns": [
+    2000000,
+    145001000000
+  ],
+  "first_scored_post_step_q_rad": [
+    -0.5999596573243438,
+    0.5999221051703032,
+    0.6000195590606698
+  ],
+  "whole_course_tool_rmse_mm": 209.6028822522752,
+  "peak_tool_error_mm": 633.1886328277461,
+  "last_recorded_second_rmse_mm": 266.53779148177625,
+  "maximum_joint_speed_rad_s": 31.82650064256313,
+  "maximum_actuator_boundary_effort_nm": 1.594573608776773,
+  "total_absolute_joint_travel_rad": 279.25888112067315,
+  "delivered_effort_thermal_model_peak_c": 42.46945495416024,
+  "delivered_effort_thermal_model_first_cap_crossing_s": 41.074,
+  "observed_thermal_topic_peak_at_control_callbacks_c": 34.999999990009975,
+  "first_received_thermal_topic_cap_crossing_at_control_callbacks_s": null,
+  "joint_effort_source": "Gazebo JointForceCmd before each signed DART physics step",
+  "physics_ticks_with_full_engine_reaction_and_wrench_channels": [
+    0,
+    145000
+  ],
+  "over_temperature_ms": 103927,
+  "over_speed_ms": 46714,
+  "over_effort_ms": 0,
+  "over_position_ms": 0,
+  "source_control_callbacks": 22975,
+  "expected_control_callbacks_over_full_window": 58000,
+  "first_command_elapsed_ms": 3,
+  "last_command_elapsed_ms": 140455,
+  "last_measured_actuator_effort_change_ms": 141743,
+  "scored_physics_ms_after_final_recorded_controller_callback": 4545,
+  "scored_physics_ms_since_last_actuator_effort_change": 3257,
+  "max_sim_command_gap_ms": 62734,
+  "max_sim_command_gap_endpoints_ms": [
+    70560,
+    133294
+  ],
+  "max_joint_state_age_ms": 79.0,
+  "max_thermal_receipt_age_ms": 62733.0,
+  "reported_thermal_state": "Fitted source observer on the asynchronous ROS effort command topic",
+  "source_observer_publications": {
+    "publication_count": 46988,
+    "peak_published_c": 34.999999990009975,
+    "first_published_cap_crossing_s": null,
+    "last_published_sim_ns": 140140000000,
+    "publication_tape_was_live": true
+  },
+  "checkpoint_files_sha256": {
+    "commands.jsonl.gz": "e21f78500c450a822180c4267edc5b745128de515d18a30d85959fab7702b090",
+    "physics-state.bin.gz": "231a11017570ee70b644aacba1480a07d3c14734c999a07a2be3b27105ea9b5c",
+    "physics.bin.gz": "703b93e088d777c472ec0fb1544d81f24893b082d93cf5f8c7a29596f6fa7d94",
+    "temperature.jsonl.gz": "1e385f9042d68f0bc3637920a9bff9f1d6f44d816fc684e0af5848bfe0c669bd"
+  }
+}

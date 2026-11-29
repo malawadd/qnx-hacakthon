@@ -1,0 +1,370 @@
+{
+  "grading_target_m": [
+    0.20960107068765566,
+    -0.16,
+    -0.4427555093430282
+  ],
+  "native_control_target_m": [
+    0.20960107068765566,
+    -0.16,
+    -0.4427555093430282
+  ],
+  "settled_control_target_m": [
+    0.20960107068765566,
+    -0.16,
+    -0.4427555093430282
+  ],
+  "original_target_offset_mm": 0.0,
+  "model_sha256": "ee55b76850628cce84677989b6e9069d40a84c7b1343ed162b5621ed54d5e20e",
+  "windows_binary_sha256": "62f524f5509a8b3474261c839f7f8ae707fa653300431fbc35837d7f1308e56d",
+  "source_tape_sha256": "041208f4cb2c1e312b214041b15c5816497a3d19b7a1c403055a6c0760e0109f",
+  "scored_ticks": 60000,
+  "square_thermal_reconstruction_max_error_c": 3.076650045841234e-12,
+  "startup": {
+    "q_rad": [
+      -0.6,
+      0.6,
+      0.6
+    ],
+    "v_rad_s": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "temperature_c": [
+      25.0,
+      25.0,
+      25.0
+    ]
+  },
+  "thermal_law": {
+    "name": "identified-driver-static-hold",
+    "alpha": 0.0451,
+    "beta": 1.848,
+    "ambient_c": 25.0,
+    "cap_c": 35.0,
+    "driver_load": "square-torque",
+    "matched_rating_nm": 0.24404761904761904
+  },
+  "horizon_metrics": {
+    "5": {
+      "horizon_ms": 5000,
+      "executed_ms": 5000,
+      "missing_ms": 0,
+      "completed": true,
+      "physically_qualified": true,
+      "executed_rmse_mm": 28.2157164374031,
+      "last_second_rmse_mm": 4.202404845154291,
+      "last_ten_seconds_rmse_mm": 28.2157164374031,
+      "endpoint_error_mm": 4.202404845153993,
+      "peak_error_mm": 102.25717125357914,
+      "peak_speed_rad_s": [
+        1.9994076827393379,
+        1.9993304375968708,
+        1.9990784200221634
+      ],
+      "peak_temperature_c": [
+        27.620133561633967,
+        26.975729234709448,
+        25.020619557250008
+      ],
+      "minimum_thermal_headroom_c": 7.379866438366033,
+      "time_at_or_above_temperature_c": {
+        "34.9": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "34.95": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "34.99": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        }
+      },
+      "source_heat_max_disagreement_c": 1.822542117224657e-12,
+      "joint_travel_rad": [
+        0.5911763776911394,
+        1.3249281805042488,
+        1.0611381776998432
+      ],
+      "aggregate_joint_travel_rad": 2.9772427358952314,
+      "peak_applied_torque_nm": [
+        1.0465486316705424,
+        0.6107946075251514,
+        0.07882552748824491
+      ],
+      "peak_requested_torque_nm": [
+        1.0465486316705424,
+        0.6107946075251514,
+        0.07882552748824491
+      ],
+      "limits": {
+        "position": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "speed": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "effort": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "heat": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "torque_clipping": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "any": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        }
+      },
+      "point_error_bands_mm": {
+        "1.0": {
+          "first_entry_ms": null,
+          "final_continuous_entry_ms": null,
+          "time_missing_band_ms": 5000,
+          "time_unexecuted_or_missing_band_ms": 5000,
+          "time_in_band_and_mechanically_thermally_qualified_ms": 0,
+          "departures_after_first_entry_ms": null
+        },
+        "3.5": {
+          "first_entry_ms": null,
+          "final_continuous_entry_ms": null,
+          "time_missing_band_ms": 5000,
+          "time_unexecuted_or_missing_band_ms": 5000,
+          "time_in_band_and_mechanically_thermally_qualified_ms": 0,
+          "departures_after_first_entry_ms": null
+        },
+        "5.0": {
+          "first_entry_ms": 1067,
+          "final_continuous_entry_ms": 1067,
+          "time_missing_band_ms": 1066,
+          "time_unexecuted_or_missing_band_ms": 1066,
+          "time_in_band_and_mechanically_thermally_qualified_ms": 3934,
+          "departures_after_first_entry_ms": 0
+        },
+        "10.0": {
+          "first_entry_ms": 832,
+          "final_continuous_entry_ms": 832,
+          "time_missing_band_ms": 831,
+          "time_unexecuted_or_missing_band_ms": 831,
+          "time_in_band_and_mechanically_thermally_qualified_ms": 4169,
+          "departures_after_first_entry_ms": 0
+        }
+      },
+      "applied_squared_torque_integral_nm2_s": [
+        0.3944027858855437,
+        0.28869610057625944,
+        0.0030499587798856805
+      ],
+      "positive_joint_work_j": [
+        0.030747898861709498,
+        0.1377450437367887,
+        0.026499297093948406
+      ],
+      "absolute_joint_work_j": [
+        0.29789713248882993,
+        0.1799352682067418,
+        0.026499297093948406
+      ],
+      "control_target_rmse_mm": 28.2157164374031,
+      "control_target_final_second_rmse_mm": 4.202404845154291,
+      "original_task_bands_mm": {
+        "8.7": {
+          "raw_time_in_band_ms": 4138,
+          "time_in_band_with_valid_speed_effort_and_heat_ms": 4138
+        },
+        "9.0": {
+          "raw_time_in_band_ms": 4146,
+          "time_in_band_with_valid_speed_effort_and_heat_ms": 4146
+        },
+        "9.128934228745416": {
+          "raw_time_in_band_ms": 4149,
+          "time_in_band_with_valid_speed_effort_and_heat_ms": 4149
+        },
+        "10.0": {
+          "raw_time_in_band_ms": 4169,
+          "time_in_band_with_valid_speed_effort_and_heat_ms": 4169
+        }
+      }
+    },
+    "60": {
+      "horizon_ms": 60000,
+      "executed_ms": 60000,
+      "missing_ms": 0,
+      "completed": true,
+      "physically_qualified": true,
+      "executed_rmse_mm": 9.111940070022284,
+      "last_second_rmse_mm": 6.80015252689156,
+      "last_ten_seconds_rmse_mm": 4.5420760482971305,
+      "endpoint_error_mm": 4.995628787559479,
+      "peak_error_mm": 102.25717125357914,
+      "peak_speed_rad_s": [
+        1.9994076827393379,
+        1.9993304375968708,
+        1.9990784200221634
+      ],
+      "peak_temperature_c": [
+        34.99999999999999,
+        34.974144114742494,
+        25.092958410887572
+      ],
+      "minimum_thermal_headroom_c": 7.105427357601002e-15,
+      "time_at_or_above_temperature_c": {
+        "34.9": {
+          "count_ms": 4117,
+          "first_ms": 55884,
+          "last_ms": 60000
+        },
+        "34.95": {
+          "count_ms": 2715,
+          "first_ms": 57286,
+          "last_ms": 60000
+        },
+        "34.99": {
+          "count_ms": 1525,
+          "first_ms": 58476,
+          "last_ms": 60000
+        }
+      },
+      "source_heat_max_disagreement_c": 3.1604940886609256e-11,
+      "joint_travel_rad": [
+        0.6110549113606937,
+        1.3312096643100482,
+        1.0614488831624087
+      ],
+      "aggregate_joint_travel_rad": 3.0037134588331504,
+      "peak_applied_torque_nm": [
+        1.0465486316705424,
+        0.6107946075251514,
+        0.07882552748824491
+      ],
+      "peak_requested_torque_nm": [
+        1.0465486316705424,
+        0.6107946075251514,
+        0.07882552748824491
+      ],
+      "limits": {
+        "position": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "speed": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "effort": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "heat": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "torque_clipping": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        },
+        "any": {
+          "count_ms": 0,
+          "first_ms": null,
+          "last_ms": null
+        }
+      },
+      "point_error_bands_mm": {
+        "1.0": {
+          "first_entry_ms": null,
+          "final_continuous_entry_ms": null,
+          "time_missing_band_ms": 60000,
+          "time_unexecuted_or_missing_band_ms": 60000,
+          "time_in_band_and_mechanically_thermally_qualified_ms": 0,
+          "departures_after_first_entry_ms": null
+        },
+        "3.5": {
+          "first_entry_ms": null,
+          "final_continuous_entry_ms": null,
+          "time_missing_band_ms": 60000,
+          "time_unexecuted_or_missing_band_ms": 60000,
+          "time_in_band_and_mechanically_thermally_qualified_ms": 0,
+          "departures_after_first_entry_ms": null
+        },
+        "5.0": {
+          "first_entry_ms": 1067,
+          "final_continuous_entry_ms": 59724,
+          "time_missing_band_ms": 1856,
+          "time_unexecuted_or_missing_band_ms": 1856,
+          "time_in_band_and_mechanically_thermally_qualified_ms": 58144,
+          "departures_after_first_entry_ms": 790
+        },
+        "10.0": {
+          "first_entry_ms": 832,
+          "final_continuous_entry_ms": 832,
+          "time_missing_band_ms": 831,
+          "time_unexecuted_or_missing_band_ms": 831,
+          "time_in_band_and_mechanically_thermally_qualified_ms": 59169,
+          "departures_after_first_entry_ms": 0
+        }
+      },
+      "applied_squared_torque_integral_nm2_s": [
+        3.899453474299982,
+        3.7975592251632997,
+        0.03565370535580966
+      ],
+      "positive_joint_work_j": [
+        0.03294720323222383,
+        0.13846035102250842,
+        0.02650344722741857
+      ],
+      "absolute_joint_work_j": [
+        0.30274305190965406,
+        0.18150777235600482,
+        0.026506899300191903
+      ],
+      "control_target_rmse_mm": 9.111940070022284,
+      "control_target_final_second_rmse_mm": 6.80015252689156,
+      "original_task_bands_mm": {
+        "8.7": {
+          "raw_time_in_band_ms": 59024,
+          "time_in_band_with_valid_speed_effort_and_heat_ms": 59024
+        },
+        "9.0": {
+          "raw_time_in_band_ms": 59146,
+          "time_in_band_with_valid_speed_effort_and_heat_ms": 59146
+        },
+        "9.128934228745416": {
+          "raw_time_in_band_ms": 59149,
+          "time_in_band_with_valid_speed_effort_and_heat_ms": 59149
+        },
+        "10.0": {
+          "raw_time_in_band_ms": 59169,
+          "time_in_band_with_valid_speed_effort_and_heat_ms": 59169
+        }
+      }
+    }
+  },
+  "outcome": "complete",
+  "handoff": null,
+  "adaptive_first_reference_departure_from_exact_static_tick": null
+}

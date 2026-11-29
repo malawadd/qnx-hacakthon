@@ -1,0 +1,97 @@
+{
+  "scope": "First five seconds of each public cold source-plant course with recorded native QNX replies",
+  "member_sha256": {
+    "reproduce.py": "55b66a0edc4f158b24efbc26b5ff0da6c83ffbea660d35c50b72d427d1dd990e",
+    "native/orbit_client.py": "6733080791903b227d3b5802372a31ef236eb5e10d16da7b07437a68fb81a1e4",
+    "model/model.json": "ae676f7ca05a08aeef35624ec30a91474bad854ac0f80b7185864f51ff81ebd7",
+    "arm.urdf": "c7536ced7ed3823c83824b428850ac8cfa8c7272583deef232961bb8209730ec",
+    "evidence/direct-phase/native.requests.bin.gz": "67f72bb6ec762232ad960557d6191c58f2c209924e016381b84f845e14b663a6",
+    "evidence/direct-phase/native.replies.bin.gz": "82f8c1025cedfe965f9c590dd19fa3892d1ebcea71093beabb995bae790ee349",
+    "evidence/adaptive-static/native.requests.bin.gz": "0f6839117074395f39ea26aa1030433ddbf36346e3a4331ddff15a1905ddf97d",
+    "evidence/adaptive-static/native.replies.bin.gz": "3fdcee072fbb65255da15009b95d27e97f6bbb892da4241fa2dd33031fd35cda"
+  },
+  "tape_provenance": {
+    "evidence/direct-phase/native.requests.bin.gz": {
+      "complete_tape_sha256": "d04c4a6ae6dc190595b51b42ee70c6f7b3fe9941584c4b30e60db0fab46caccc",
+      "prefix_decompressed_sha256": "a5878c41d03f307116e5abefc7e97c33c9b526dd9916edcb86f20d4e28f9ce3a",
+      "prefix_retained_frames": 2001
+    },
+    "evidence/direct-phase/native.replies.bin.gz": {
+      "complete_tape_sha256": "236a3b3d36f020a258b31323ff77aaddf5cad4117ab04ea1ce6877142c912ba3",
+      "prefix_decompressed_sha256": "6cc87376d81c7bacfffd99af823179136a842502d3eec6d27105f461eb8e27a9",
+      "prefix_retained_frames": 2001
+    },
+    "evidence/adaptive-static/native.requests.bin.gz": {
+      "complete_tape_sha256": "ab067cfe1b0ec4067329af0790ca04da217a80f92cf57d0e10a8a12aea19482e",
+      "prefix_decompressed_sha256": "8fcc6cb61fafa5341bff6b7e890bb2382296b6bb7c2666a2d023e398ee0ff8bf",
+      "prefix_retained_frames": 2002
+    },
+    "evidence/adaptive-static/native.replies.bin.gz": {
+      "complete_tape_sha256": "363b501529d932f65cae5ba38c132da41c1c7ab223cc7d0b8873a0c6ed6e80f5",
+      "prefix_decompressed_sha256": "5f3fab785570764f284e54aa50025dc90031b0aeb5da8eeeffcf2f9975a1b7ef",
+      "prefix_retained_frames": 2002
+    }
+  },
+  "scores": {
+    "direct-phase": {
+      "policy": "direct-phase",
+      "route": "recorded QNX feedback",
+      "pinocchio": "4.1.0",
+      "seconds": 5,
+      "decisions": 2000,
+      "rmse_mm": 17.822916928390082,
+      "peak_temperature_c": [
+        26.759841469415626,
+        26.966441423472798,
+        25.184002367167704
+      ],
+      "last_second_rmse_mm": 0.12614089233658776,
+      "joint_travel_rad": [
+        4.317355399498362,
+        7.3539177392243635,
+        2.7916831970113964
+      ],
+      "peak_speed_rad_s": 1.999555951349441,
+      "peak_effort_nm": 0.7265038946525482,
+      "violations": {
+        "temperature_ms": 0,
+        "speed_ms": 0,
+        "clipping_ms": 0,
+        "position_ms": 0
+      },
+      "regenerated_requests": 2001,
+      "bit_identical_requests": true,
+      "largest_request_value_difference": 0.0
+    },
+    "adaptive-static": {
+      "policy": "adaptive-static",
+      "route": "recorded QNX feedback",
+      "pinocchio": "4.1.0",
+      "seconds": 5,
+      "decisions": 2000,
+      "rmse_mm": 27.851428522631945,
+      "peak_temperature_c": [
+        27.24564199991559,
+        27.005531407551633,
+        25.202322298632314
+      ],
+      "last_second_rmse_mm": 1.85553921847421e-12,
+      "joint_travel_rad": [
+        0.5911764563583746,
+        1.3471204039344657,
+        1.07985143106861
+      ],
+      "peak_speed_rad_s": 1.9999864056386212,
+      "peak_effort_nm": 1.2678161413849052,
+      "violations": {
+        "temperature_ms": 0,
+        "speed_ms": 0,
+        "clipping_ms": 0,
+        "position_ms": 0
+      },
+      "regenerated_requests": 2002,
+      "bit_identical_requests": true,
+      "largest_request_value_difference": 0.0
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "live_forwarded_control_frames": 8547,
+  "relay_wall_s": 148.3920071000466,
+  "plant_exit_code": 1,
+  "controller_exit_code": 4294967295,
+  "relay_failure": "ValueError: Partial controller decision frame",
+  "controller_session_wall_s": 154.5652490000357
+}

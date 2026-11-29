@@ -1,0 +1,6 @@
+{
+  "matched_physics_ticks": 15000,
+  "maximum_q_difference_rad": 2.220446049250313e-16,
+  "maximum_v_difference_rad_s": 1.7763568394002505e-15,
+  "maximum_effort_difference_nm": 2.3314683517128287e-15
+}

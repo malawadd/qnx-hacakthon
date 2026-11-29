@@ -1,0 +1,2 @@
+# Keep the signed JSON, terminal recordings and replay fixtures byte-identical on every platform.
+* -text
