@@ -1448,8 +1448,8 @@
     "sha256": "5c0f13fdcedf77caeaa2b4d0ad18bdf2cd4c277d314da1e866366be81820ab63"
   },
   "station.py": {
-    "bytes": 6390,
-    "sha256": "fcb45358efbd60712ddf12193969c00988fb641f5abe2b02b727157f275b2899"
+    "bytes": 6802,
+    "sha256": "d20b6d484ad2bbf68cfc282dd29d6e57e5237f4b37e192c3e0770468e693d28c"
   },
   "verification/adaptive-static-public.json": {
     "bytes": 2718,

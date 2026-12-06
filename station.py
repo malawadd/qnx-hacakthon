@@ -8,6 +8,7 @@ from pathlib import Path
 import subprocess
 import sys
 from threading import Lock
+from urllib.parse import urlsplit
 from uuid import uuid4
 
 HERE = Path(__file__).resolve().parent
@@ -78,15 +79,25 @@ class Handler(BaseHTTPRequestHandler):
         self.send_bytes(code, "application/json", json.dumps(data,allow_nan=False).encode())
 
     def do_GET(self):
-        if self.path == "/api/status":
+        request_path = urlsplit(self.path).path
+        if request_path == "/api/status":
             with self.server.station.lock:
                 return self.send_json(200,self.server.station.state())
-        names = {"/":"live.html", "/live.html":"live.html", "/replay/":"replay/index.html",
-                 "/replay/index.html":"replay/index.html", "/replay/evidence.js":"replay/evidence.js",
-                 "/replay/comparison.json":"replay/comparison.json"}
-        if self.path not in names:
+        names = {
+            "/": "live.html",
+            "/live.html": "live.html",
+            "/replay/": "replay/index.html",
+            "/replay/index.html": "replay/index.html",
+            "/replay/evidence.js": "replay/evidence.js",
+            "/replay/field-evidence.js": "replay/field-evidence.js",
+            "/replay/sync-evidence.js": "replay/sync-evidence.js",
+            "/replay/comparison.json": "replay/comparison.json",
+            "/gazebo/README.md": "gazebo/README.md",
+            "/gazebo/synchronous/README.md": "gazebo/synchronous/README.md",
+        }
+        if request_path not in names:
             return self.send_error(404)
-        path = HERE / names[self.path]
+        path = HERE / names[request_path]
         self.send_bytes(200,guess_type(str(path))[0] or "application/octet-stream",path.read_bytes())
 
     def do_POST(self):
