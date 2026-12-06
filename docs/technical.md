@@ -1,5 +1,7 @@
 # Hold Position technical notes
 
+This research led to *Holding Still by Moving in a Temperature-Limited Robot Arm*, a manuscript by Mohammed Alawad submitted to *Robotica*. The public study report and this repository provide the evidence and reproduction instructions. [Public study report](../manuscript.md) · [Run guide](run.md)
+
 ## The result
 
 In the published *Keep It Cool* three-joint arm model, many joint poses can place the tool at the same location. The project verified a 3.023-second periodic joint trajectory that maintains an exact fixed tool point with a continuous modeled temperature bound below 35 °C. An interval calculation excludes every stationary posture within 3.50 mm under the fitted absolute-torque heating law. This certificate concerns a trajectory in the model. The cold-start simulations separately measure the cost of getting onto it. [Study report](../manuscript.md) · [Motion witness](../proofs/inputs/fitted-driver-interval-optimized-v1.json) · [Stationary exclusion](../proofs/inputs/fitted-driver-static-tolerance-v1.json) · [Published model](https://ddebenedittis.github.io/keep_it_cool_website/)
