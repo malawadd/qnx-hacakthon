@@ -2,7 +2,7 @@
 
 **A robot arm can hold its tool still by moving its joints.** On the published *Keep It Cool* arm model, a 3.023-second joint cycle holds the tool at one point below 35 °C. Under the fitted heating law, every stationary posture within 3.50 mm eventually exceeds that modeled limit.
 
-[Watch the 2:54 demo](../film/hold-position.mp4) · [Open the recorded replay](../docs/run.md#1-watch-and-replay) · [Run on QNX](../docs/run.md#3-run-fresh-closed-loop-missions-on-qnx) · [Read the technical notes](../docs/technical.md)
+[Try the replay in your browser](https://malawadd.github.io/qnx-hacakthon/) · [Watch the 2:54 demo](../film/hold-position.mp4) · [Run on QNX](../docs/run.md#3-run-fresh-closed-loop-missions-on-qnx) · [Read the technical notes](../docs/technical.md)
 
 ![Four arm poses share one tool position. A 3.50 mm disk rules out sustainable stationary holds, and the temperature traces stay below the modeled 35 °C cap.](../figures/fixed-tip-node73.png)
 

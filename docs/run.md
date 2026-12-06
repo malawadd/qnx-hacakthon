@@ -4,7 +4,7 @@ Start at the repository root for each command. The recorded replay, verification
 
 ## 1. Watch and replay
 
-Play the [captioned film](../film/hold-position.mp4) to see the two controllers, their tradeoff, and a separate recorded native QNX run. Use **Code → Download ZIP** on GitHub or clone the repository. Extract the whole archive before opening an HTML file.
+Open the [recorded mission replay](https://malawadd.github.io/qnx-hacakthon/) for an instant browser comparison. The [2:54 captioned film](../film/hold-position.mp4) shows the scored trial at **0:34**, the joint-travel tradeoff at **0:54**, and a terminal excerpt from a separate native QNX run at **1:11**. For offline access, use **Code → Download ZIP** on GitHub or clone the repository. Extract the whole archive before opening an HTML file.
 
 ```sh
 git clone https://github.com/malawadd/qnx-hacakthon.git
